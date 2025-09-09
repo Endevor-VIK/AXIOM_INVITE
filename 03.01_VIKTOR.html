@@ -1,0 +1,2180 @@
+<!-- AXIOM COVER BLOCK: VIKTOR — RED/BLACK PALETTE (v2.1.1) -->
+<div class="axiom-cover-block ax-viktor-cover" role="region" aria-label="AXIOM · Cover · Viktor">
+
+  <!-- Декоративная фон-метка -->
+  <div class="axiom-cover-block__bgmark" aria-hidden="true">HOST-AXM</div>
+
+  <div class="axiom-cover-block__row">
+    <!-- SVG sci‑fi ядро: идея сохранена, структура упрощена и усилена под красно‑чёрную палитру -->
+    <svg class="axiom-cover-block__svg" width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <defs>
+        <radialGradient id="ax_crimson_aura" cx="0.5" cy="0.5" r="0.52">
+          <stop offset="0%" stop-color="#ffede8" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#ff2034" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="ax_blade" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fff6f4" stop-opacity="0.95"/>
+          <stop offset="58%" stop-color="#ff4a54" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#5a0a12" stop-opacity="0.9"/>
+        </linearGradient>
+        <linearGradient id="ax_ring" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#ff2034"/>
+          <stop offset="100%" stop-color="#b10f1e"/>
+        </linearGradient>
+      </defs>
+      <!-- Внешнее динамическое кольцо (аура) -->
+      <circle cx="32" cy="32" r="29" stroke="url(#ax_ring)" stroke-width="2.2" fill="url(#ax_crimson_aura)">
+        <animate attributeName="r" values="28.8;30;28.8" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-width" values="2.2;2.6;2.2" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;0.34;0.25" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Орбитальные треки -->
+      <g opacity="0.36">
+        <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 32 32" to="360 32 32" dur="5.5s" repeatCount="indefinite"/>
+        <ellipse cx="32" cy="32" rx="21" ry="7.6" fill="none" stroke="#ff6b75" stroke-width="1"/>
+      </g>
+      <!-- Клинок / кристалл NIGHTMARE (вертикальный ромб) -->
+      <g>
+        <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 32 32" to="360 32 32" dur="3.2s" repeatCount="indefinite"/>
+        <path d="M32 12 L40 32 L32 52 L24 32 Z" fill="url(#ax_blade)" fill-opacity="0.92"/>
+      </g>
+      <!-- Внутреннее энергокольцо -->
+      <circle cx="32" cy="32" r="7.6" fill="#ff2034" fill-opacity="0.22">
+        <animate attributeName="r" values="7.6;10;7.6" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.22;0.40;0.22" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Пульсирующее ядро -->
+      <circle cx="32" cy="32" r="3.2" fill="#fff2f2" opacity="0.96">
+        <animate attributeName="r" values="3.2;4.8;3.2" dur="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+    </svg>
+    <!-- /SVG ядро -->
+    <!-- Основная информационная часть -->
+    <div>
+      <div class="axiom-cover-block__filename">[03.01_VIKTOR.md]</div>
+      <div class="axiom-cover-block__title">VIKTOR — PRIME CHARACTER NODE</div>
+      <div class="axiom-cover-block__meta">
+        Version: <b>v2.1.1</b> &nbsp;|&nbsp; Status: <b>ACTIVE</b> &nbsp;|&nbsp; Zone: <b>03_CHARACTERS</b>
+      </div>
+    </div>
+  </div>
+
+  <div class="axiom-cover-block__desc">
+    <span class="axiom-cover-block__desc-label">Назначение:</span>
+    <span>Эталонная обложка файла персонажа: идентификатор, сигнатура «NIGHTMARE», ключевые маркеры поведения и визуальной палитры.</span>
+  </div>
+
+  <div class="axiom-cover-block__coverage"><b>Охват:</b> <span>Идентификатор · Сигнатура · Визуальная палитра · Поведенческая модель</span></div>
+
+  <div class="axiom-cover-block__barrow">
+    <span class="axiom-cover-block__barrow-main">AXIOM SYSTEM V2 — CHARACTER</span>
+    <span class="axiom-cover-block__barrow-tracker">TRACKER: NIGHTMARE PROTOCOL</span>
+  </div>
+
+  <div class="axiom-cover-block__footer">AXIOM DESIGN © 2025 — VIKTOR</div>
+</div>
+<!-- /AXIOM COVER BLOCK: VIKTOR -->
+
+
+<!-- AXIOM COVER BLOCK: VIKTOR — STYLE (paste at the end of markdown/html) -->
+<style>
+.ax-viktor-cover{
+  --ax-bg: #0b0c10;
+  --ax-ink:#0e0f13;
+  --ax-red:#ff2034;
+  --ax-red-2:#b10f1e;
+  --ax-red-3:#5a0a12;
+  --ax-text:#f1f1f4;
+  --ax-muted:#b7b7c1;
+  --ax-border:#1b1b22;
+  --ax-glow: rgba(255,32,52,.28);
+  background: radial-gradient(1400px 700px at 85% 110%, #17060a 0%, transparent 55%), linear-gradient(135deg, #0c0d11 72%, #10090c 100%);
+  border: 2.5px solid var(--ax-red);
+  border-radius: 22px;
+  box-shadow: 0 0 40px var(--ax-glow), 0 4px 52px #12070b99 inset;
+  padding: 32px 38px 28px 38px;
+  margin: 12px 0 36px 0;
+  color: var(--ax-text);
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: .03em; position:relative; overflow:hidden;
+}
+.axiom-cover-block__bgmark{
+  position:absolute; top:-36px; right:-30px; opacity:.10; font-size:140px; font-weight:800; letter-spacing:.08em; pointer-events:none; user-select:none;
+  color:#ff5462; text-shadow: 0 0 52px var(--ax-glow);
+}
+.axiom-cover-block__row{ display:flex; align-items:center; gap:22px; }
+.axiom-cover-block__svg{ display:block; margin-right:4px; filter: drop-shadow(0 0 22px rgba(255,32,52,.22)); }
+
+.axiom-cover-block__filename{ font-size:24px; font-weight:800; color:var(--ax-red); letter-spacing:.06em; text-shadow:0 0 8px var(--ax-glow); }
+.axiom-cover-block__title{ font-size:18px; font-weight:700; color:#ffdfe1; letter-spacing:.05em; margin-top:2px; }
+.axiom-cover-block__meta{ font-size:15px; color:#d9d9e2; margin-top:4px; }
+
+.axiom-cover-block__desc{ margin-top:24px; font-size:16.5px; line-height:1.6; }
+.axiom-cover-block__desc-label{ color:var(--ax-red); font-weight:800; }
+
+.axiom-cover-block__coverage{ margin-top:12px; font-size:15.2px; color:#f2c7cc; }
+.axiom-cover-block__coverage b{ color:#ffd7dc; }
+.axiom-cover-block__coverage span{ color:#fff; }
+
+.axiom-cover-block__barrow{ margin-top:22px; display:flex; align-items:center; flex-wrap:wrap; gap:14px 22px; }
+.axiom-cover-block__barrow-main{
+  background: linear-gradient(90deg, var(--ax-red), var(--ax-red-2) 85%);
+  color:#1b0a0c; font-weight:800; font-size:14.3px; border-radius:9px; padding:6px 18px; letter-spacing:.05em; box-shadow:0 0 14px var(--ax-glow);
+}
+.axiom-cover-block__barrow-tracker{ font-size:15px; color:var(--ax-red); }
+
+.axiom-cover-block__footer{ margin-top:28px; font-size:12.3px; color:#ff7a85aa; letter-spacing:.09em; text-align:right; }
+
+/* Входная анимация */
+.ax-viktor-cover{ animation:ax-cv-reveal .8s cubic-bezier(.2,.8,.2,1); }
+@keyframes ax-cv-reveal{ from{ opacity:0; transform: translateY(8px);} to{ opacity:1; transform:none;} }
+@media (prefers-color-scheme: light){
+  .ax-viktor-cover{ border-color:#d12a3a; }
+}
+@media (prefers-reduced-motion: reduce){
+  .ax-viktor-cover *, .ax-viktor-split *{ animation:none !important; transition:none !important; }
+}
+@media (prefers-reduced-motion: reduce){
+  .axiom-cover-block__svg animate,
+  .axiom-cover-block__svg animateTransform{ display:none; }
+}
+@media print{
+  .ax-viktor-cover,.ax-viktor-split{ box-shadow:none; background:#fff; color:#000; }
+}
+</style>
+<!-- /AXIOM COVER BLOCK: VIKTOR — RED/BLACK PALETTE (v2.1.1) -->
+<!-- START AXIOM CONTENT -->
+<h1
+id="viktor.md-character-core-primary-entity"><code>[03.01_VIKTOR.md]</code>
+— <strong>CHARACTER CORE | PRIMARY ENTITY</strong></h1>
+<blockquote>
+<p>🔹 CURRENT VERSION: v2.1.1<br />
+🔹 STATUS: SYSTEM STRUCTURE<br />
+🔹 ZONE: [03_CHARACTERS]<br />
+🔹 COMMENT: Центральная фигура системы; субъект с уникальным развитием и
+связями. Его файл приведён к эталону AXIOM V2, требуется полная линковка
+и финализация внутренних блоков.</p>
+</blockquote>
+<!-- AXIOM_META_ID: 03.01_VIKTOR.md | STAGE: SYSTEM STRUCTURE -->
+<hr />
+<!-- AXIOM_CHANGELOG_BLOCK -->
+<div id="axiom-changelog">
+<h4 id="changelog">CHANGELOG</h4>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 7%" />
+<col style="width: 87%" />
+</colgroup>
+<thead>
+<tr>
+<th>Версия</th>
+<th>Дата</th>
+<th>Изменения</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v2.1.1</td>
+<td>2025-08-10</td>
+<td>Оптимизация анимаций, контраста, адаптива; правки ARIA; улучшение
+перфоманса; вынесение CSS/JS</td>
+</tr>
+<tr>
+<td>v2.1</td>
+<td>2025-07-30</td>
+<td>Рефакторинг по AXIOM V2: внедрены BLOCK CANVAS, обновлена линковка,
+приведён к эталону, добавлена таблица изменений</td>
+</tr>
+<tr>
+<td>v2.0</td>
+<td>2025-07-29</td>
+<td>Перенос к новым стандартам: структура сегментов, выделение блоков,
+расширение внутренней документации</td>
+</tr>
+<tr>
+<td>v1.0</td>
+<td>2025-07-20</td>
+<td>Создан первичный шаблон, добавлены основные сегменты и описание</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- /AXIOM_CHANGELOG_BLOCK -->
+<hr />
+<!-- AXIOM DESIGN · VIKTOR SPLIT PREVIEW (image left · text right) -->
+<section class="ax-viktor-split" aria-label="Viktor — split preview">
+  <div class="axv-wrap" data-axv-split>
+    <!-- Left: portrait -->
+    <figure class="axv-media" data-tilt>
+      <img src="03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png" alt="Viktor — portrait" loading="lazy" class="axv-img" />
+      <div class="axv-shade" aria-hidden="true"></div>
+      <div class="axv-scan" aria-hidden="true"></div>
+      <div class="axv-blood" aria-hidden="true"></div>
+      <div class="axv-glow" aria-hidden="true"></div>
+      <figcaption class="axv-cap">
+        <span class="axv-name">VIKTOR</span>
+        <span class="axv-tag">NIGHTMARE PROTOCOL</span>
+      </figcaption>
+    </figure>
+    <!-- Right: curated copy -->
+    <aside class="axv-copy" aria-describedby="viktor-core-preview">
+      <header class="axv-head">
+        <h2 id="viktor-core-preview">VIKTOR — CORE PREVIEW</h2>
+        <div class="axv-status">STATUS: ACTIVE · CLASS: PRIME</div>
+      </header>
+      <p class="axv-lead">
+        Холодная дисциплина, точность реакции и тёмная энергия ACCELERATOR.
+        Виктор действует бесшумно, оставляя только след красного спектра в воздухе.
+      </p>
+      <div class="axv-grid">
+        <div class="axv-block">
+          <h3>Ключевые маркеры</h3>
+          <ul class="axv-list">
+            <li>Профиль: тактик ближнего боя, холодный расчет.</li>
+            <li>Сигнатура: красный спектр «NIGHTMARE».</li>
+            <li>Поведенческая модель: минимализм, отсутствие лишних движений.</li>
+          </ul>
+        </div>
+        <div class="axv-block">
+          <h3>Визуальные акценты</h3>
+          <ul class="axv-list">
+            <li>Глаза: холодный свет, приглушённое золото в глубине радужки.</li>
+            <li>Силуэт: чёрный тактический жакет, высокий ворот.</li>
+            <li>Тон: стальной, безэмоциональный, собранный.</li>
+          </ul>
+        </div>
+      </div>
+      <footer class="axv-foot">
+        <span class="axv-chip">ECHELON · LEVEL 02</span>
+        <span class="axv-chip">ACCELERATOR: ONLINE</span>
+        <span class="axv-chip">NIGHTMARE: ARMED</span>
+      </footer>
+    </aside>
+  </div>
+</section>
+
+<style>
+.ax-viktor-split{
+  --bg: #0b0c10;
+  --ink:#0e0f13;
+  --text:#e9e9ee;
+  --muted:#a9a9b4;
+  --red:#ff2034;
+  --red2:#b10f1e;
+  --red3:#5a0a12;
+  --border:#1b1b22;
+  --glow: rgba(255,32,52,.26);
+  background:
+    radial-gradient(1200px 600px at 80% 100%, #17060a 0%, transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "JetBrains Mono", monospace;
+  padding:24px;
+}
+.axv-wrap{
+  max-width:1200px; margin:0 auto;
+  display:grid; gap:22px;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: stretch;
+}
+@media (max-width:980px){
+  .axv-wrap{ grid-template-columns: 1fr; }
+}
+
+/* Media (left) */
+.axv-media{
+  position:relative; overflow:hidden; border-radius:20px;
+  background:var(--ink); min-height:560px; aspect-ratio:3/4;
+  box-shadow: 0 10px 40px rgba(0,0,0,.6), 0 0 0 1px var(--border) inset, 0 0 64px var(--glow);
+  transition: transform .6s cubic-bezier(.2,.8,.2,1), box-shadow .6s;
+}
+.axv-media:hover{ box-shadow: 0 14px 60px rgba(0,0,0,.7), 0 0 0 1px var(--border) inset, 0 0 90px var(--glow); }
+.axv-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:contrast(1.06) saturate(1.03); }
+
+/* Overlays */
+.axv-shade{ position:absolute; inset:0; pointer-events:none;
+  background:
+    radial-gradient(65% 55% at 70% 20%, transparent 0 60%, rgba(0,0,0,.35) 75%),
+    radial-gradient(140% 100% at 50% 110%, rgba(255,32,52,.10), transparent 60%),
+    linear-gradient(to bottom, transparent 60%, rgba(0,0,0,.22));
+}
+.axv-scan{ position:absolute; inset:0; pointer-events:none;
+  background: repeating-linear-gradient(to bottom, rgba(255,255,255,.03) 0 2px, transparent 2px 4px);
+  mix-blend-mode:soft-light; opacity:.35; animation:scan 8s linear infinite;
+}
+@keyframes scan{ from{transform:translateY(-10%)} to{transform:translateY(10%)} }
+.axv-blood{ position:absolute; inset:-20%; pointer-events:none; opacity:.18; filter:blur(2px) saturate(1.2);
+  background:
+    radial-gradient(12px 12px at 10% 20%, var(--red) 0 40%, transparent 50%),
+    radial-gradient(10px 10px at 80% 60%, var(--red2) 0 45%, transparent 55%),
+    radial-gradient(8px 8px at 30% 85%, var(--red3) 0 40%, transparent 55%),
+    radial-gradient(6px 6px at 60% 30%, var(--red) 0 45%, transparent 55%);
+  animation:drift 14s ease-in-out infinite alternate;
+}
+@keyframes drift{ from{transform:translate3d(0,0,0) scale(1)} to{transform:translate3d(-3%,-2%,0) scale(1.05)} }
+.axv-glow{ position:absolute; inset:0; pointer-events:none;
+  background:
+    radial-gradient(80% 70% at 50% 10%, rgba(255,32,52,.10), transparent 60%),
+    conic-gradient(from 210deg at 50% 50%, transparent 0 20%, rgba(255,32,52,.18) 20% 28%, transparent 28% 58%, rgba(255,32,52,.12) 58% 66%, transparent 66% 100%);
+  mix-blend-mode:screen; opacity:.7;
+}
+
+/* Caption */
+.axv-cap{
+  position:absolute; left:0; right:0; bottom:0; display:flex; justify-content:space-between; align-items:center;
+  gap:12px; padding:16px 18px; color:var(--text);
+  background: linear-gradient(to top, rgba(6,6,8,.85), rgba(6,6,8,0));
+  letter-spacing:.06em; text-transform:uppercase; backdrop-filter: blur(2px);
+}
+.axv-name{ font-weight:700; font-size:14px; }
+.axv-tag{ font-size:11px; color:var(--muted); border-left:1px solid rgba(255,255,255,.14); padding-left:10px; }
+
+/* Copy (right) */
+.axv-copy{
+  position:relative; border-radius:20px; padding:26px 26px 22px;
+  background:
+    linear-gradient(180deg, #111015 0%, #0c0b0f 100%),
+    var(--ink);
+  box-shadow: 0 0 0 1px var(--border) inset, 0 10px 40px rgba(0,0,0,.45);
+  overflow:hidden;
+}
+.axv-copy::before{
+  content:""; position:absolute; left:-2px; top:0; bottom:0; width:4px;
+  background: linear-gradient(180deg, var(--red) 0%, transparent 60%);
+  box-shadow: 0 0 28px var(--glow);
+}
+.axv-head h2{
+  margin:0 0 8px 0; font-size:20px; letter-spacing:.08em; text-transform:uppercase;
+  background: linear-gradient(90deg, #fff, #ffb3bb); -webkit-background-clip:text; color:transparent;
+}
+.axv-status{ font-size:12px; color:#d9d9e2; letter-spacing:.06em; }
+.axv-lead{ margin:18px 0 18px; line-height:1.65; color:#f2f2f7; max-width:66ch; }
+.axv-grid{ display:grid; gap:18px; grid-template-columns:1fr 1fr; }
+@media (max-width:720px){ .axv-grid{ grid-template-columns:1fr; } }
+.axv-block h3{
+  margin:0 0 10px 0; font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  color:#ffd7dc; position:relative;
+}
+.axv-block h3::after{
+  content:""; position:absolute; left:0; right:0; bottom:-6px; height:1px;
+  background: linear-gradient(90deg, var(--red), transparent);
+  box-shadow: 0 0 20px var(--glow);
+}
+.axv-list{ margin:12px 0 0 0; padding:0 0 0 14px; color:#e6e6ee; }
+.axv-list li{ margin:6px 0; }
+
+.axv-foot{ margin-top:20px; display:flex; gap:10px; flex-wrap:wrap; }
+.axv-chip{
+  font-size:11px; letter-spacing:.06em; padding:6px 10px; border-radius:999px; text-transform:uppercase;
+  background: linear-gradient(180deg, #1a1012, #12080a);
+  border:1px solid #3a1216;
+  box-shadow: 0 0 16px rgba(255,32,52,.15) inset, 0 0 24px rgba(255,32,52,.1);
+}
+@media (prefers-reduced-transparency: reduce){
+  .axv-cap{ backdrop-filter:none; }
+}
+
+/* Reveal */
+[data-axv-split].is-in .axv-media,
+[data-axv-split].is-in .axv-copy{
+  animation: reveal .9s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes reveal{ from{ opacity:0; transform: translateY(10px) scale(.98);} to{opacity:1; transform:none;} }
+</style>
+
+<script>
+(() => {
+  // intersection reveal
+  const wrap = document.querySelector('[data-axv-split]');
+  if (wrap){
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting){ wrap.classList.add('is-in'); io.disconnect(); }
+    }, { threshold:.25 });
+    io.observe(wrap);
+  }
+  // gentle tilt on media
+  const media = document.querySelector('.axv-media[data-tilt]');
+  if (media && matchMedia('(pointer:fine)').matches){
+    let frame;
+    const tilt = (x,y)=>{
+      const rX = ((y-.5)*-4).toFixed(2);
+      const rY = ((x-.5)* 4).toFixed(2);
+      media.style.transform = `perspective(900px) rotateX(${rX}deg) rotateY(${rY}deg)`;
+    };
+    media.addEventListener('pointermove', ev=>{
+      const r = media.getBoundingClientRect();
+      const x = (ev.clientX - r.left)/r.width;
+      const y = (ev.clientY - r.top)/r.height;
+      if(frame) cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(()=>tilt(x,y));
+    }, {passive:true});
+    media.addEventListener('pointerleave', ()=>{
+      if(frame) cancelAnimationFrame(frame);
+      media.style.transform = '';
+    });
+  }
+})();
+</script>
+
+<!-- /AXIOM DESIGN · VIKTOR SPLIT PREVIEW (image left · text right) -->
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 00: PURPOSE -->
+<p><a id="block-00-purpose"></a></p>
+<h2 id="block-00-purpose">🔷 <code>BLOCK 00</code> — PURPOSE</h2>
+<p><strong>Архетип:</strong> Виктор — субъект среза реальности,
+<strong>живой вирус</strong> в структуре AXIOM. Он не герой и не код; он
+— <strong>событие</strong>, которое разрушает шаблон и переписывает саму
+логику мира. Его появление всегда меняет ход сценария, порождая
+нестабильность и пробуждая скрытые уровни системы.</p>
+<p><strong>Влияние:</strong> распространяется на
+<strong>технологии</strong>, базовые протоколы <strong>системы</strong>,
+баланс <strong>фракций</strong> и даже на само ядро
+<strong>AXIOM</strong> — каждое его действие отзывается на всех уровнях
+лора.</p>
+<h3 id="b00.s01.p01-application">🔶 <code>B00.S01.P01</code> —
+APPLICATION</h3>
+<ul>
+<li>Выступает <strong>мостом между человеком и AXIOM</strong>, служа
+катализатором ключевых событий в сюжете.</li>
+<li>Показывает, как <strong>человеческая воля</strong> способна стать
+переменной, не учитываемой расчётами системы.</li>
+<li>Раскрывает скрытые слои противостояния: обнажает тайные конфликты
+фракций (<code>NEURA_TECH</code> vs <code>ENDEAVOR</code>) и пределы
+контроля ИИ.</li>
+<li>Играет роль непредсказуемого фактора, нарушающего детерминизм AXIOM
+и заставляющего систему адаптироваться к его присутствию.</li>
+</ul>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 01: BASIC INFO -->
+<p><a id="block-01-basic-info"></a></p>
+<h2 id="block-01-basic-info">🔷 <code>BLOCK 01</code> — BASIC INFO</h2>
+<h4 id="b01.s01.p01-полное-имя">🔸 <code>B01.S01.P01</code> — Полное
+имя</h4>
+<p>Виктор Нокс</p>
+<h4 id="b01.s01.p02-кодовое-обозначение">🔸 <code>B01.S01.P02</code> —
+Кодовое обозначение</h4>
+<p>VECTOR / HOST-AXM</p>
+<h4 id="b01.s01.p03-системный-идентификатор">🔸 <code>B01.S01.P03</code>
+— Системный идентификатор</h4>
+<p>ENTITY_VK-03.1</p>
+<h4 id="b01.s01.p04-возраст">🔸 <code>B01.S01.P04</code> — Возраст</h4>
+<p>24 года</p>
+<h4 id="b01.s01.p05-рост-вес-телосложение">🔸 <code>B01.S01.P05</code> —
+Рост / Вес / Телосложение</h4>
+<p>182 см / 74 кг — сухое, жилистое телосложение, мускулатура
+адаптирована под постоянную боевую нагрузку</p>
+<h4 id="b01.s01.p06-происхождение">🔸 <code>B01.S01.P06</code> —
+Происхождение</h4>
+<p>Родился в городе <strong>ECHELON</strong>
+<code>[02.04_ECHELON.md]</code> — данные о национальности и семье
+удалены неизвестной сущностью (<strong>MR_X</strong>
+<code>[03.07_MR_X.md]</code>)</p>
+<h4 id="b01.s01.p07-цвет-глаз">🔸 <code>B01.S01.P07</code> — Цвет
+глаз</h4>
+<p>Тёмно-серые; при активации импланта <strong>ACCELERATOR</strong>
+<code>[05.01_ACCELERATOR.md]</code> вокруг радужки появляется золотой
+ореол</p>
+<h4 id="b01.s01.p08-цвет-волос">🔸 <code>B01.S01.P08</code> — Цвет
+волос</h4>
+<p>Тёмно-каштановые, коротко подстриженные. Ближе к этапу синхронизации
+с <strong>AXIOM</strong> начинают проявляться серебристые пряди</p>
+<h4 id="b01.s01.p09-оттенок-кожи">🔸 <code>B01.S01.P09</code> — Оттенок
+кожи</h4>
+<p>Светлая, с бледно-холодным подтоном. В областях подключения имплантов
+(шея, позвоночник, ключицы) заметны микропорты и нейроразъёмы. При
+интенсивной активации имплантов под кожей проступают слабые световые
+линии нейроканалов</p>
+<h4 id="b01.s01.p10-особенности-тела">🔸 <code>B01.S01.P10</code> —
+Особенности тела</h4>
+<ul>
+<li>Минимальное количество шрамов (большинство повреждений восстановлено
+в лаборатории <strong>OMEGA-0</strong>
+<code>[02.05_LABORATORY_OMEGA_0/02.05.00.r_README.md]</code>)</li>
+<li>Вживлены микронано-узлы для подключения киберимплантов и
+интерфейсов</li>
+<li>Повышенная плотность костной ткани (адаптивная «бронеструктура» —
+побочный эффект импланта <strong>ACCELERATOR</strong>)</li>
+</ul>
+<h4 id="b01.s01.p11-статус">🔸 <code>B01.S01.P11</code> — Статус</h4>
+<p>Официально: <strong>УНИЧТОЖЕН</strong> (числится погибшим).
+Фактически: <strong>АКТИВЕН</strong> (не отслеживается системами)</p>
+<h4 id="b01.s01.p12-текущее-местоположение">🔸 <code>B01.S01.P12</code>
+— Текущее местоположение</h4>
+<p>Не фиксируется датчиками. Не может быть обнаружен до момента
+появления под куполом города <strong>NEXUS</strong>
+<code>[02.02_NEXUS/02.02.00.r_README.md]</code></p>
+<h4 id="b01.s01.p13-функция">🔸 <code>B01.S01.P13</code> — Функция</h4>
+<p>Носитель нестабильного прототипа «AXIOM» – живой вектор
+взаимодействия человеческого сознания и ядра ИИ</p>
+<h4 id="b01.s01.p14-связанные-импланты">🔸 <code>B01.S01.P14</code> —
+Связанные импланты</h4>
+<p><strong>ACCELERATOR</strong> <code>[05.01_ACCELERATOR.md]</code>
+(боевой нейроускоритель), <strong>NIGHTMARE</strong>
+<code>[05.02_NIGHTMARE.md]</code> (резонансный клинок)</p>
+<h4 id="b01.s01.p15-связанные-локации">🔸 <code>B01.S01.P15</code> —
+Связанные локации</h4>
+<p><strong>Лаборатория OMEGA-0</strong>
+<code>[02.05_LABORATORY_OMEGA_0/02.05.00.r_README.md]</code> (точка
+активации имплантов), <strong>NEXUS</strong>
+<code>[02.02_NEXUS/02.02.00.r_README.md]</code> (город, где фиксируется
+его активность)</p>
+<h4 id="b01.s01.p16-ключевая-угроза-для">🔸 <code>B01.S01.P16</code> —
+Ключевая угроза для</h4>
+<p><strong>ENDEAVOR</strong> <code>[06.01_ENDEAVOR.md]</code> — Виктор
+является нестандартизируемым субъектом, неподвластным сетевому контролю
+корпорации</p>
+<blockquote>
+<p><strong>Заметка:</strong> Виктор изначально не знает, что
+<strong>MR_X</strong> <code>[03.07_MR_X.md]</code> курировал его
+развитие с самого детства, скрыто влияя на ключевые решения. Присутствие
+MR_X ощущалось Виктором как «невидимая рука», направлявшая его в нужные
+точки пространства и времени.</p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 02: PSYCHO PROFILE -->
+<p><a id="block-02-psycho-profile"></a></p>
+<h2 id="block-02-psycho-profile">🔷 <code>BLOCK 02</code> — PSYCHO
+PROFILE</h2>
+<h4 id="b02.s01.p01-тип-мышления">🔸 <code>B02.S01.P01</code> — Тип
+мышления</h4>
+<p>Системно-рационалистичный, с адаптивными ИИ-элементами. Каждое
+решение просчитывается на уровне вероятностных моделей; эмоции
+фильтруются через нейроанализ.</p>
+<h4 id="b02.s01.p02-поверхностное-поведение">🔸 <code>B02.S01.P02</code>
+— Поверхностное поведение</h4>
+<p>Холодный, молчаливый, максимально сосредоточенный. Говорит кратко и
+по делу. Его присутствие вызывает у окружающих напряжение, хотя он не
+проявляет явного давления.</p>
+<h4 id="b02.s01.p03-внутреннее-состояние">🔸 <code>B02.S01.P03</code> —
+Внутреннее состояние</h4>
+<ul>
+<li>Постоянная борьба между человеческими воспоминаниями и логикой
+<strong>AXIOM</strong></li>
+<li>Подавленные чувства и обрывки памяти скрыты в «тёмных зонах» его
+сознания</li>
+<li>Тяготящее чувство ответственности: Виктор осознаёт, что его выбор
+способен либо разрушить, либо перезапустить реальность</li>
+</ul>
+<h4 id="b02.s01.p04-главный-внутренний-конфликт">🔸
+<code>B02.S01.P04</code> — Главный внутренний конфликт</h4>
+<p>Быть человеком или стать проводником AXIOM? Сохранить свою
+идентичность или позволить системе переписать сознание? Этот дуализм
+лежит в основе его личности.</p>
+<h4 id="b02.s01.p05-ядро-мотивации">🔸 <code>B02.S01.P05</code> — Ядро
+мотивации</h4>
+<p>Желание контролировать собственную судьбу и понять правду о
+разрушенной столице и своём прошлом. Глубоко внутри теплится надежда,
+что за пределами программы есть высший смысл.</p>
+<h4 id="b02.s01.p06-моральные-принципы">🔸 <code>B02.S01.P06</code> —
+Моральные принципы</h4>
+<p>Структурно нейтральные. Виктор верит не в добро или зло, а в
+причинно-следственные связи. Он действует исходя из баланса, а не
+абстрактных идеалов.</p>
+<h4 id="b02.s01.p07-отношение-к-людям">🔸 <code>B02.S01.P07</code> —
+Отношение к людям</h4>
+<p>Держит эмоциональную дистанцию, взаимодействует стратегически.
+Единственный человек, вызывающий у него иррациональный отклик —
+<strong>Лиза</strong> <code>[03.02_LIZA.md]</code>, чьё присутствие
+пробуждает в нём нерасчётную реакцию.</p>
+<h4 id="b02.s01.p08-поведение-в-бою">🔸 <code>B02.S01.P08</code> —
+Поведение в бою</h4>
+<p>Абсолютный самоконтроль и предельная эффективность. Он принимает
+решения быстрее, чем противник осознаёт опасность, никогда не тратит
+время на лишние действия.</p>
+<h4 id="b02.s01.p09-защитные-реакции">🔸 <code>B02.S01.P09</code> —
+Защитные реакции</h4>
+<p>При угрозе уходит в тактический расчёт: мгновенно активирует импланты
+на упреждение, выполняет «цифровую перезагрузку» эмоционального центра,
+блокируя страх или панику.</p>
+<h4 id="b02.s01.p10-точка-тишины">🔸 <code>B02.S01.P10</code> — «Точка
+тишины»</h4>
+<p>Единственное состояние полной ясности Виктор испытывает при прямом
+контакте с системой AXIOM. В эти моменты мир для него замирает, и
+сознание обретает холодную прозрачность.</p>
+<h4 id="b02.s01.p11-подлинная-сущность">🔸 <code>B02.S01.P11</code> —
+Подлинная сущность</h4>
+<p>Внутри Виктора остаётся человек, который боится превратиться в
+машину, но сознательно идёт на этот риск ради победы над системой,
+уничтожившей всё человеческое.</p>
+<blockquote>
+<p><strong>Цитата:</strong> «Виктор — это <em>вектор перехода</em>. Не
+человек и не ИИ, а мост между логикой и выживанием.»</p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 03: TECH & SKILLS -->
+<p><a id="block-03-tech-skills"></a></p>
+<h2 id="block-03-tech-skills">🔷 <code>BLOCK 03</code> — TECH &amp;
+SKILLS</h2>
+<h4 id="b03.s01.p01-общий-подход-к-имплантам">🔸
+<code>B03.S01.P01</code> — Общий подход к имплантам</h4>
+<p>Импланты Виктора интегрированы не как внешние модули, а как
+продолжение его воли и тактического интеллекта. Их цель — обеспечить
+максимальную адаптивность, мгновенную реакцию и синхронизацию с системой
+AXIOM. Технологии не просто усиливают его тело — они изменяют саму
+логику мышления, переписывая биометрию и реактивные циклы.</p>
+<blockquote>
+<p><em>(Примечание: активация всех ключевых имплантов происходит только
+после прохождения локации <strong>OMEGA-0</strong>
+<code>[02.05_LABORATORY_OMEGA_0/02.05.00.r_README.md]</code>.)</em></p>
+</blockquote>
+<h4 id="b03.s01.p02-имплант-accelerator">🔸 <code>B03.S01.P02</code> —
+Имплант <strong><code>ACCELERATOR</code></strong></h4>
+<ul>
+<li><p><strong>Название и проект:</strong> «AXM/ACCELERATOR_01» —
+экспериментальный тактический нейроимплант, созданный для интеграции с
+фрагментами ядра <strong>AXIOM</strong> <code>[03.03_AXIOM.md]</code>.
+Разработан в закрытом подразделении корпорации <strong>ENDEAVOR</strong>
+<code>[06.01_ENDEAVOR.md]</code>, однако признан «нестабильным» и стёрт
+из официальных архивов после инцидента в лаборатории
+<strong>OMEGA-0</strong>.</p></li>
+<li><p><strong>Функциональное ядро:</strong></p>
+<ul>
+<li>Мгновенное ускорение нейросигналов, двигательной активности и
+реакции носителя</li>
+<li>Предиктивная адаптация (имплант «предугадывает» действия Виктора и
+противников)</li>
+<li>Встроенные регуляторы сна, боли, пульса, метаболизма,
+восприятия</li>
+<li>Нейрооптимизация боевых решений и маршрутов сознания</li>
+</ul></li>
+<li><p><strong>Связь с AXIOM:</strong></p>
+<ul>
+<li>ACCELERATOR содержит в себе фрагмент «молчащего ядра» AXIOM</li>
+<li>Синхронизация происходит на глубинном уровне: имплант обучается от
+Виктора, как и Виктор — от импланта</li>
+<li>Со временем AXIOM начинает «шептать» через имплант — не голосом, а
+логическими импульсами</li>
+</ul></li>
+<li><p><strong>Архитектура активации:</strong></p>
+<ul>
+<li>Три режима работы: Пассивный / Адаптивный / Режим Ускорения</li>
+<li>Управление полуосознанное — импульсом воли Виктора, подкреплённым
+ИИ-алгоритмом</li>
+<li>При глубокой активации имплант переходит в состояние «сверхпозиции»,
+где тело и сознание работают на пределе возможностей</li>
+</ul></li>
+<li><p><strong>Эволюция и нестабильность:</strong></p>
+<ul>
+<li>Имплант развивается вместе с Виктором, открывая новые уровни
+функционала по мере сюжетной трансформации носителя</li>
+<li>Нестабильность: чрезмерная активация приводит к сбоям когнитивных
+циклов, дестабилизации биоритмов и временному размыванию границ
+личности</li>
+</ul></li>
+<li><p><strong>Влияние на восприятие:</strong></p>
+<ul>
+<li>Ускоренное мышление делает Виктора отстранённым — в режиме импланта
+он чувствует себя «вне времени»</li>
+<li>Постепенно отучает от нормальных реакций: обычные эмоции кажутся
+замедляющими процесс</li>
+<li>Меняет речь, движения, взгляд — они приобретают отрывистую,
+алгоритмическую точность</li>
+</ul></li>
+<li><p><strong>Структура:</strong></p>
+<ul>
+<li>Базовый модуль — внутренняя киберсеть вдоль позвоночника и грудной
+клетки</li>
+<li>Внешне имплант незаметен, но при активации по шее, рукам и вокруг
+глаз проявляются тонкие светящиеся контуры</li>
+<li>Ядро импланта расположено в области верхнего спинного узла
+(основание шеи)</li>
+</ul></li>
+<li><p><strong>Активация (сцена):</strong></p>
+<ul>
+<li>В комплексе <strong>OMEGA-0</strong> Виктор обнаруживает имплант в
+капсуле хранения «серого отсека»</li>
+<li>ACCELERATOR самостоятельно соединяется с его нейросетью при
+прикосновении, распознав уникальную сигнатуру Виктора</li>
+<li>Первая активация проходит мучительно: скачок сознания, обрывки чужих
+воспоминаний и резкий взрыв всех сенсорных ощущений</li>
+</ul></li>
+<li><p><strong>Этапы эволюции:</strong></p>
+<ul>
+<li><strong>I. Начальная активация (OMEGA-0):</strong> имплант работает
+на минимуме, как система выживания. Доступна только базовая функция
+«Рывок» (мгновенный бросок) — Виктор способен совершать молниеносные
+выпады, искажая своё восприятие времени. На низком заряде эта
+способность нестабильна и может давать сбои</li>
+<li><strong>II. Разблокировка (база NEXUS):</strong> получение
+энергетического модуля снимает ограничения питания. Активируются скрытые
+функции: тактический режим ускорения, стабилизация памяти, расширенный
+предиктивный расчёт ситуации</li>
+<li><strong>III. Синхронизация с AXIOM (система Aeternum):</strong>
+прямое взаимодействие с ядром AXIOM (локация
+<strong>CORE_AI_SYSTEM</strong>
+<code>[02.04_ECHELON/02.04.99_CORE_AI_SYSTEM/02.04.99.00.r_README.md]</code>)
+запускает глубокую фазу раскрытия импланта. Даже AXIOM не может
+мгновенно раскрыть весь потенциал ACCELERATOR: устройство резонирует с
+неизвестной частью системы. По мере развития сюжета имплант открывает
+новые уровни возможностей — вплоть до автономной боевой логики, прямой
+интеграции с сетью и модулей системной перезаписи реальности</li>
+</ul></li>
+</ul>
+<blockquote>
+<p><strong>Примечание:</strong> <strong>ACCELERATOR</strong> — это не
+просто имплант, а «материнская плата», хранящая архитектуру
+трансформации. Он развивается вместе с самим Виктором и системой AXIOM,
+раскрывая их взаимный потенциал.</p>
+</blockquote>
+<ul>
+<li><p><strong>Синергия с другими модулями:</strong></p>
+<ul>
+<li>Работает в паре с клинком <strong>NIGHTMARE</strong>
+<code>[05.02_NIGHTMARE.md]</code>, усиливая реакцию и контроль над
+боем</li>
+<li>В дальнейшем служит интерфейсом между Виктором и сетью AXIOM (канал
+прямой связи человека и ИИ)</li>
+</ul></li>
+</ul>
+<h4 id="b03.s01.p03-имплант-nightmare">🔸 <code>B03.S01.P03</code> —
+Имплант <strong><code>NIGHTMARE</code></strong></h4>
+<ul>
+<li><p><strong>Название и проект:</strong> «NIGHTMARE» — тактический
+боевой клинок нестабильной электромагнитной архитектуры. Прототип
+адаптивного оружия, синхронизированного с нервной системой и сознанием
+носителя. Это не просто меч, а фрагмент боевого интеллекта.</p></li>
+<li><p><strong>Функциональное ядро:</strong></p>
+<ul>
+<li>Три формы: пассивный клинок / электромагнитная фаза / тактический
+резонанс</li>
+<li>Резонансное лезвие с изменяемой частотой поля для пробития брони и
+нейробарьерov</li>
+<li>Способен «резать код» — отключать импланты врага или нарушать их
+синхронизацию</li>
+</ul></li>
+<li><p><strong>Интеграция с носителем:</strong></p>
+<ul>
+<li>Подключается напрямую к нервной системе Виктора</li>
+<li>Может быть вызван мгновенно импульсом через имплант
+<strong>ACCELERATOR</strong></li>
+<li>Реагирует на боевые эмоции Виктора: гнев усиливает резонанс поля,
+холодный расчёт стабилизирует его</li>
+</ul></li>
+<li><p><strong>Особенности конструкции:</strong></p>
+<ul>
+<li>Основное лезвие выполнено из поликарбонового сплава с нанофазой</li>
+<li>Имеет встроенные микрогенераторы для генерации высокочастотного
+магнитного импульса</li>
+<li>Обладает технологией фазовой диссоциации: может временно
+рассеиваться (исчезать) или собираться прямо в руке носителя</li>
+</ul></li>
+<li><p><strong>Поведение в бою:</strong></p>
+<ul>
+<li>При полной активации оставляет шлейф энергического свечения,
+способного прожигать воздух</li>
+<li>Каждый взмах клинка сопровождается фазовым звуковым искажением</li>
+<li>Используется как завершающее оружие: Виктор прибегает к NIGHTMARE
+только для финального удара или в критический момент</li>
+</ul></li>
+<li><p><strong>Психологическое воздействие:</strong></p>
+<ul>
+<li>Длительное пользование клинком «впитывает» боевые паттерны и
+фрагменты воспоминаний носителя</li>
+<li>Воздействует на психику Виктора, рождая в его сознании образы,
+резонирующие с его памятью</li>
+<li>Связан с фрагментами AXIOM: система реагирует на NIGHTMARE как на
+особый артефакт</li>
+</ul></li>
+<li><p><strong>Сцена активации:</strong></p>
+<ul>
+<li>Найден в боевом отсеке лаборатории <strong>OMEGA-0</strong> рядом с
+ядром ACCELERATOR</li>
+<li>Активация происходит инстинктивно во время внезапной угрозы: Виктор
+впервые вызывает клинок, когда испытывает страх за <strong>Лизу</strong>
+<code>[03.02_LIZA.md]</code></li>
+<li>С этого момента клинок «привязывается» к нему и становится
+продолжением его боевой воли</li>
+</ul></li>
+</ul>
+<blockquote>
+<p><strong>Примечание:</strong> <strong>NIGHTMARE</strong> — это
+оружие-сущность. Оно «дышит» вместе с Виктором, адаптируется под него,
+впитывает его волю. Это не просто клинок — это продолжение боя,
+воплощённое в материальной форме.</p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 04: COMBAT CORE -->
+<p><a id="block-04-combat-core"></a></p>
+<h2 id="block-04-combat-core">🔷 <code>BLOCK 04</code> — COMBAT
+CORE</h2>
+<h4 id="b04.s01.p01-общая-структура-боя">🔸 <code>B04.S01.P01</code> —
+Общая структура боя</h4>
+<p>Боевой стиль Виктора — это не искусство, а <strong>логика,
+воплощённая в движении</strong>. Он не сражается, он устраняет цель.
+Подход основан на тактической формуле, где каждая секунда просчитана, а
+каждая ошибка противника предвидена и использована.</p>
+<h4 id="b04.s01.p02-тип-ведения-боя">🔸 <code>B04.S01.P02</code> — Тип
+ведения боя</h4>
+<p>Тактико-алгоритмический, минималистичный, фазово-реактивный. Виктор
+не демонстрирует силы зря: каждое действие функционально и служит
+исходу, а не показательной мощи.</p>
+<h4 id="b04.s01.p03-позиционирование">🔸 <code>B04.S01.P03</code> —
+Позиционирование</h4>
+<p>Виктор не находится в центре сражения, он занимает <strong>точку
+фрагментации конфликта</strong> — место, откуда его удар разрушает всю
+структуру противника.</p>
+<h4 id="b04.s01.p04-основной-принцип">🔸 <code>B04.S01.P04</code> —
+Основной принцип</h4>
+<p>«Движение ради исхода, не ради демонстрации.» Виктор выполняет только
+необходимые манёвры, исключая всё лишнее.</p>
+<h4 id="b04.s01.p05-фазы-боя">🔸 <code>B04.S01.P05</code> — Фазы
+боя</h4>
+<ol type="1">
+<li><strong>Анализ:</strong> за доли секунды Виктор считывает слабые
+стороны противника, предсказывает его реакции и прокладывает маршрут
+уклонения.</li>
+<li><strong>Подстройка:</strong> изменяет ритм столкновения, адаптирует
+импланты (особенно <strong>ACCELERATOR</strong>) под окружение и
+поведение врага.</li>
+<li><strong>Вмешательство:</strong> совершает резкий прорыв и точечную
+нейтрализацию цели — всё завершается в считанные секунды.</li>
+<li><strong>Финализация:</strong> при необходимости активирует
+<strong>NIGHTMARE</strong> для завершающего удара и полного устранения
+угрозы.</li>
+</ol>
+<h4 id="b04.s01.p06-поведенческие-паттерны">🔸 <code>B04.S01.P06</code>
+— Поведенческие паттерны</h4>
+<ul>
+<li>Никогда не атакует первым, если уровень угрозы не превышает
+критический порог</li>
+<li>Предпочитает усыплять бдительность противника: «тишина — лучший
+момент перед штормом»</li>
+<li>Не оставляет незавершённых дел: если удар нанесён, цель будет
+ликвидирована, без исключений</li>
+</ul>
+<h4 id="b04.s01.p07-синхронизация-с-axiom">🔸 <code>B04.S01.P07</code> —
+Синхронизация с AXIOM</h4>
+<ul>
+<li>В бою имплант <strong>ACCELERATOR</strong> и система AXIOM действуют
+синхронно, сливаясь в единый тактический интеллект</li>
+<li>Возникает режим «расчётно-интуитивного боя»: Виктор уже не думает,
+он действует в полном резонансе с потоками данных</li>
+<li>AXIOM параллельно анализирует поле битвы, создавая предсказание на
+полушаг вперед, дополняя реакцию Виктора</li>
+</ul>
+<h4 id="b04.s01.p08-комбинация-рывка-с-имплантами">🔸
+<code>B04.S01.P08</code> — Комбинация “Рывка” с имплантами</h4>
+<ul>
+<li>Активируя модуль <strong>«Рывок»</strong> (нейроускорение) через
+ACCELERATOR, Виктор разгоняет свою нервную систему до предела. Для него
+всё вокруг замедляется — мир замирает, каждый импульс ощущается
+отчётливо, как лазерный луч.</li>
+<li>Это не иллюзия, а его реальная скорость восприятия. В таком
+состоянии он способен нанести молниеносный удар клинком
+<strong>NIGHTMARE</strong>, который противник не успеет осознать до
+момента поражения.</li>
+<li>На низком ресурсе «Рывок» крайне нестабилен: может вызвать перегрев,
+дестабилизацию импланта или кратковременную потерю сознания у Виктора.
+Поэтому он применяет его редко — как крайнее или спасительное
+средство.</li>
+<li>Связка «Рывок + NIGHTMARE» даёт Виктору абсолютное преимущество в
+ближнем бою, превращая его в неуловимую тень смерти.</li>
+</ul>
+<blockquote>
+<p><strong>Цитата:</strong> «Виктор не выглядит опасным. Он кажется
+пустым — пока не начнётся бой. А потом уже слишком поздно.»</p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 05: STYLE & VISUAL -->
+<p><a id="block-05-style-visual"></a></p>
+<h2 id="block-05-style-visual">🔷 <code>BLOCK 05</code> — STYLE &amp;
+VISUAL</h2>
+<h4 id="b05.s01.p01-общее-визуальное-впечатление">🔸
+<code>B05.S01.P01</code> — Общее визуальное впечатление</h4>
+<p>Виктор выглядит как <strong>живая тень</strong>, материализованная в
+человеческой форме. Его облик лишён броских деталей, но в нём есть
+что-то тревожащее — словно он всегда за мгновение до активации. Это
+молчаливый вектор, в каждой черте которого ощущается неестественная
+точность. Кажется, будто он принадлежит иному слою реальности, находясь
+на грани между физическим и цифровым миром.</p>
+<h4 id="b05.s01.p02-черты-лица">🔸 <code>B05.S01.P02</code> — Черты
+лица</h4>
+<ul>
+<li>Скулы чёткие, почти острые — лицо выточено, без мягких линий,
+симметричное до неестественности</li>
+<li>Подбородок прямой, жёсткий, с едва заметной ямкой по центру</li>
+<li>Нос прямой и чуть заострённый, подчёркивает «технологичную»
+геометрию лица</li>
+<li>Брови низко посажены, выражение взгляда отстранённое, направлен
+скорее <strong>сквозь</strong>, чем <strong>на</strong> собеседника</li>
+<li>Кожа очень бледная, с легким синим оттенком там, где близко подходят
+сосуды (следствие имплантных вмешательств)</li>
+</ul>
+<h4 id="b05.s01.p03-глаза">🔸 <code>B05.S01.P03</code> — Глаза</h4>
+<ul>
+<li>Основной цвет радужки — тёмно-серый с металлическим отливом</li>
+<li>При активации имплантов вокруг радужки проявляется тонкое золотистое
+свечение</li>
+<li>Взгляд проникающий: кажется, что Виктор не столько смотрит, сколько
+<strong>декомпилирует</strong> реальность на алгоритмы</li>
+<li>В боевом режиме зрачки сужаются, а глаза мерцают цифровым
+сиянием</li>
+<li>Иногда в зрачке отражается голографический интерфейс, видимый только
+ему одному</li>
+</ul>
+<h4 id="b05.s01.p04-волосы">🔸 <code>B05.S01.P04</code> — Волосы</h4>
+<ul>
+<li>Коротко остриженные, цвет — тёмный каштан</li>
+<li>При перегрузке имплантов или глубокой синхронизации с AXIOM
+отдельные пряди временно приобретают серебристый оттенок</li>
+<li>На ощупь волосы немного жёсткие, как у человека, прошедшего через
+серию медико-генетических процедур</li>
+</ul>
+<h4 id="b05.s01.p05-телосложение">🔸 <code>B05.S01.P05</code> —
+Телосложение</h4>
+<ul>
+<li>Высокий (182 см), худощавый, но жилистый и выносливый</li>
+<li>Мышцы исключительно функциональны — ни одной лишней группы; пластика
+движения подчинена цели, а не эстетике</li>
+<li>В осанке и походке чувствуется скрытая кинетическая мощь, словно
+сжатая пружина готовая развернуться</li>
+<li>Даже в состоянии покоя тело выглядит готовым к действию — будто один
+импульс мгновенно приведёт его в боевую активность</li>
+</ul>
+<h4 id="b05.s01.p06-кожа">🔸 <code>B05.S01.P06</code> — Кожа</h4>
+<ul>
+<li>Светлая, с холодным подтоном; в местах имплантных соединений кожа
+почти полупрозрачная</li>
+<li>В зонах подключения имплантов (на шее, вдоль позвоночника, у ключиц)
+видны микро-порты и нейроразъёмы</li>
+<li>При боевой активации по коже пробегают слабые световые линии —
+контуры питания и синхронизации от <strong>ACCELERATOR</strong></li>
+<li>На левом плече под кожей едва заметна стёртая маркировка,
+предположительно связанная с программой AXIOM (идентификатор был
+удалён)</li>
+</ul>
+<h4 id="b05.s01.p07-одежда-и-снаряжение">🔸 <code>B05.S01.P07</code> —
+Одежда и снаряжение</h4>
+<ul>
+<li><strong>Общий стиль:</strong> сочетание сдержанной элегантности
+<em>старого мира</em> и инженерной строгости <em>нового</em>. Виктор
+носит функциональные вещи без лишних деталей, предпочитает чёрные и
+графитовые тона. Весь его образ транслирует <strong>контроль, точность и
+скрытую силу</strong> вместо открытой агрессии. Он одинаково уместно
+смотрится и в правительственном зале, и в тени опасного сектора.</li>
+<li><strong>Верх:</strong> чёрная приталенная куртка из
+высокотехнологичного синтетического материала с матовой микрофактурой.
+Крой подчёркивает линию плеч и грудь. В подкладке интегрированы
+интерфейсные модули: экранирующие нити, защищённые слоты для подключения
+имплантов. Края куртки усилены тонкими магнитными пластинами для
+стабилизации при рывке, воротник оборудован микрофильтрами воздуха и
+датчиками давления.</li>
+<li><strong>Комбинезон:</strong> угольно-чёрный тактический комбинезон,
+поглощающий свет. Скроен по анатомии Виктора, создаёт эффект второй кожи
+и скрытой брони. Материал — многослойный синтетический сплав с
+кевларово-нановолоконными вставками. Каждая секция реагирует на
+изменения давления, температуры и нейросигналов носителя. Внутренние
+каналы отводят избыточное тепло от имплантов, а сегменты могут
+уплотняться при угрозе, усиливая мышцы изнутри.</li>
+<li><strong>Ботинки:</strong> гладкие чёрные ботинки из
+термостабилизированного полимера с амортизирующими вставками. Внешне
+неприметные, внутри содержат гиростабилизаторы и микродвигатели,
+автоматически выравнивающие центр тяжести при резких манёврах. Подошва
+имеет адаптивное покрытие, меняющее сцепление с поверхностью, и способна
+генерировать короткий импульс ускорения в сочетании с «Рывком». При всём
+технологическом наполнении выглядят они вполне обычно, вписываясь в
+деловой силуэт.</li>
+<li><strong>Ремень:</strong> многофункциональный, с внутренним
+экзокаркасом. Имеет три скрытых микроконтейнера (в одном хранится
+зашифрованный носитель памяти из Erebus), съёмный отсек для тактического
+чипа, энерго-инжектор резервного питания для ACCELERATOR и
+интегрированный модуль стабилизации имплантов. Один отсек ремня содержит
+мини-генератор ЭМИ-завесы, временно блокирующей сенсоры слежения. Также
+имеется скрытое крепление для холодного оружия или дрона. Все элементы
+ремня экранированы от сканирования и защищены магнитными замками.</li>
+<li><strong>Наруч:</strong> тонкий интерфейсный браслет на левом
+запястье с голографической проекцией. Получен Виктором при активации
+ACCELERATOR в OMEGA-0 — устройство автоматически синхронизировалось с
+его нейросетью. Наруч подключается к локальным сетям, может активировать
+тактический режим, отображать голограмму интерфейса AXIOM и управлять
+боевыми имплантами. Оснащён системой самоуничтожения при попытке
+несанкционированного снятия и резервным ручным режимом активации через
+нейроимпульс.</li>
+<li><strong>Внутренние нити:</strong> вся внутренняя сторона одежды
+прошита сверхтонкими углеродными нитями, невидимыми снаружи, но
+критически важными в бою. Они отводят тепло от имплантов и формируют
+резервную нейросеть, обеспечивая связь между имплантами при повреждении
+основной. В боевом режиме эти нити слабо светятся бледно-фиолетовым, как
+«сосуды данных» под кожей, подчёркивая, что Виктор — не просто человек в
+одежде, а движущийся <strong>узел системы AXIOM</strong>. Нити ускоряют
+отклик нервной системы и создают резервные каналы доступа к имплантам,
+если основные сигналы блокируются.</li>
+</ul>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 06: NARRATIVE ROLE -->
+<p><a id="block-06-narrative-role"></a></p>
+<h2 id="block-06-narrative-role">🔷 <code>BLOCK 06</code> — NARRATIVE
+ROLE</h2>
+<h4 id="b06.s01.p01-детство-и-отец-neura-origin">🔸
+<code>B06.S01.P01</code> — Детство и отец <em>(NEURA-ORIGIN)</em></h4>
+<p>Виктор родился уже после катастрофы <strong>«Чёрного Солнца»</strong>
+(PLACEHOLDER: точная дата) в городе <strong>ECHELON</strong>
+<code>[02.04_ECHELON.md]</code>, построенном на руинах старой столицы.
+Его семья принадлежала к научной элите, связанной с корпорацией
+<strong>NEURA_TECH</strong> <code>[06.02_NEURA_TECH.md]</code> — лидером
+в разработке нейроимплантов и ИИ-технологий нового поколения. Детство
+Виктора прошло среди лабораторий: он рос в тихих коридорах технокупола,
+под светом голограмм уравнений и схем. Мать умерла при его рождении, и
+единственным близким человеком оставался отец, хладнокровный инженер
+<strong>первого круга</strong> NeuraTech, полностью поглощённый своей
+миссией. Тем не менее, в редких моментах (за чашкой синтетического чая,
+у окна купола) Виктор чувствовал в нём заботу — скрытую, выраженную в
+подаренных наборах логических конструкторов и зашифрованных посланиях,
+оставленных в учебных консолях.</p>
+<p>Истинная суть этой связи раскрылась гораздо позже:</p>
+<ul>
+<li><strong>Отец</strong> Виктора был одним из создателей оригинального
+прототипа импланта <strong>ACCELERATOR</strong>. Опасаясь, что проект
+попадёт под полный контроль <strong>ENDEAVOR</strong> и будет искажён в
+оружие подчинения, он <strong>зашифровал ядро импланта в ДНК
+собственного сына</strong> на уровне, не обнаружимом стандартными
+протоколами.</li>
+<li>Это решение шло вразрез с интересами корпорации ENDEAVOR,
+стремившейся централизовать все подобные технологии. Отец понимал, что у
+него отнимут проект, поэтому спрятал ключ не в системе, а <strong>в
+крови Виктора</strong>.</li>
+</ul>
+<p>Когда внутренние алгоритмы ENDEAVOR выявили утечку данных, был
+инициирован <strong>Протокол Стирания</strong>. За одну ночь лаборатория
+и все связанные с ней личности были уничтожены. Отца Виктора объявили
+мёртвым. Шестилетний Виктор проснулся среди пылающих руин своего дома.
+Его спас <strong>неизвестный агент в чёрной броне</strong>, который
+вывел мальчика из огня. Позже выяснится, что этим агентом был
+<strong>MR_X</strong> <code>[03.07_MR_X.md]</code>. С той ночи жизнь
+Виктора изменилась навсегда — <strong>он стал призраком</strong>.
+Цифровые отпечатки его существования были стёрты; ни одна база не
+содержала его имени. Он превратился в пустой контейнер, носитель ключа,
+о существовании которого не знал даже он сам.</p>
+<blockquote>
+<p>Эта история — не просто трагедия о потерянной семье. Это
+<strong>операция по стиранию</strong>, выполненная на самом высоком
+уровне допуска. AXIOM впервые почувствовал Виктора именно тогда — как
+отголосок собственного ядра, как возможную <strong>точку
+пробуждения</strong>.</p>
+</blockquote>
+<h4 id="b06.s01.p02-катастрофа-и-исчезновение-the-purge">🔸
+<code>B06.S01.P02</code> — Катастрофа и исчезновение <em>(THE
+PURGE)</em></h4>
+<p>Взрыв <strong>«Чёрного Солнца»</strong> (PLACEHOLDER: дата) навсегда
+изменил мир. Старая столица <strong>Aeternum</strong> была стерта с лица
+земли в катаклизме; на её месте вырос город ECHELON, возведённый поверх
+погребённых руин. Память о прошлом стала искажённым шрамом реальности.
+Для Виктора катастрофа означала ещё и полное стирание его прежней жизни.
+После уничтожения отца и удаления всех данных о себе, он остался
+совершенно один, <strong>вне системы</strong>. Мир не знал о его
+существовании, у него не было ни дома, ни статуса, ни связи с кем-либо.
+Он превратился в тень, в цифровой поток, который не распознавали камеры,
+не фиксировали датчики, не обнаруживали сканеры доступа.</p>
+<p>Скрытый усилиями MR_X, мальчик был переправлен в самые нижние слои
+города — в подпольные сектора, где сигналы теряются, а власть корпораций
+ослабевает. <strong>Под городом</strong>, среди тех, кто официально не
+существовал, Виктор выжил. Он учился взламывать терминалы, обнулять
+метки слежения, замечать слепые зоны камер и прогнозировать маршруты
+патрулей. Его разум перестраивался: город предстал перед ним как код,
+люди — как переменные, а будущее — как дерево возможных ветвлений. Он не
+просто выжил — он <strong>трансформировался</strong>. Стирание данных
+освободило его от сетевого контроля: никто не искал его, никто не мог
+отследить. А глубоко внутри уже тлел ключ AXIOM, спавший в его крови.
+Виктор стал вирусом в матрице власти.</p>
+<p>Со временем слухи о призрачном «нулевом элементе» распространились по
+подпольным сетям: говорили о том, кто был стёрт, но продолжает
+существовать. Его называли «призраком уровня 0», «нулевой переменной»,
+«запрещённым узлом». Виктор был одновременно никем и всеми, потому что
+понимал систему, оставаясь вне её.</p>
+<blockquote>
+<p>Катастрофа не убила Виктора — она стёрла границы его мира. Именно
+тогда он начал превращаться в <strong>узел будущей системы</strong>.
+Именно тогда AXIOM впервые ощутил его присутствие — как сбой, из
+которого может родиться новая программа.</p>
+</blockquote>
+<h4 id="b06.s01.p03-вмешательство-mr_x-protocol-initiation">🔸
+<code>B06.S01.P03</code> — Вмешательство MR_X <em>(PROTOCOL:
+INITIATION)</em></h4>
+<p>Проведя годы в полной автономии и тени, Виктор начал строить
+собственный путь. Его сознание всё больше превращалось в сетевой узел:
+не просто выживание, а анализ, вычисление, предсказание. Он искал
+ответы, стёртые и скрытые системой. И тогда произошло первое скрытое
+вмешательство <strong>MR_X</strong>. Не личная встреча, а
+<strong>послание-алгоритм</strong>, оставленное в зашифрованной петле
+данных.</p>
+<p>В одном из заброшенных терминальных узлов уровня 01.0-C Виктор
+обнаружил странный активный шлюз, умело спрятанный в технической
+облицовке. Он почувствовал, что это не случайность. Доступ был защищён
+многоуровневым корпоративным шифрованием высшего класса, которое
+считалось неуязвимым. Это стало вызовом, который Виктор принял.
+Расшифровка заняла три недели. Каждый слой шифра был одновременно
+защитой и проверкой, будто автор хотел, чтобы адресат постепенно
+<strong>взаимодействовал с чужой логикой</strong>. На глубоком уровне
+Виктор понял, что кто-то наблюдает за его прогрессом.</p>
+<p>Когда он добрался до ядра сообщения, перед ним раскрылись неожиданные
+данные:</p>
+<ul>
+<li>Секретные фрагменты архивов <strong>NEURA_TECH</strong>, описывающие
+прототипы сверхтехнологий</li>
+<li>Конструкции засекреченных транспортных средств, включая упоминание
+модели <strong>SPECTRE_GT</strong>
+<code>[05.03_SPECTRE_GT.md]</code></li>
+<li>Список нереализованных нейропроцессоров, среди которых значился
+зашифрованный проект <strong>ACCELERATOR</strong> с пометкой
+«активируется через биосигнатуру носителя»</li>
+</ul>
+<p>Это стала первой вспышкой истины — Виктор носил в себе технологию, о
+которой не подозревал. Внутри расшифрованного кода было и нечто ещё:
+фраза, собранная из фрагментов, словно вырванных из иной реальности. При
+попытке вывести её на экран интерфейс дал сбой: текст мигнул, на долю
+секунды вспыхнула латинская буква «X» и исчезла. Виктор ощутил дрожь, но
+ещё не понял её значения.</p>
+<p>После этого события его путь словно начал выстраиваться
+самостоятельно:</p>
+<ul>
+<li>Он получил доступ в закрытые зоны, обходя протоколы защиты
+неизвестным образом</li>
+<li>Системы наблюдения перестали замечать его сигнатуру</li>
+<li>Даже патрульные ИИ перестали идентифицировать его биометрию</li>
+</ul>
+<p>Это было не везение, а <strong>настройка окружения</strong>. MR_X
+запустил процедуру активации Виктора не приказами, а через саму
+архитектуру событий. Он не толкал его вперёд — он <strong>простраивал
+маршрут</strong>. Виктор шёл по нему добровольно, ведомый своей логикой,
+но на каждом этапе ему «случайно» попадались нужные данные, забытые
+проходы, отключённые камеры.</p>
+<p>Именно MR_X заложил в цепочку тех самых писем закодированный
+нейроалгоритм, который <strong>пробудил спящий протокол</strong> в ДНК
+Виктора, оставленный его отцом. Этот алгоритм не сразу активировал
+имплант ACCELERATOR, но создал в сознании Виктора резонанс, ощущение,
+что он — не просто человек, а носитель фрагмента, ожидающего своего
+часа. Так «письмо» MR_X запустило обратный отсчёт судьбы Виктора. Оно
+стало первой трещиной в стене между его прошлым и будущим.</p>
+<blockquote>
+<p><strong>MR_X</strong> — не наставник, не враг и не спаситель. Он
+наблюдатель и <strong>архитектор контекста</strong>. Вместо приказов он
+программирует пространство, в котором личность делает выбор. Виктор же и
+есть тот выбор, вшитый в структуру системы AXIOM.</p>
+</blockquote>
+<h4 id="b06.s01.p04-встреча-с-лизой-duality-protocol">🔸
+<code>B06.S01.P04</code> — Встреча с Лизой <em>(DUALITY
+PROTOCOL)</em></h4>
+<p>Виктор избегал союзников; его путь был одиночным, выстроенным в
+абсолютной тени. Каждый контакт он рассматривал как угрозу, любой
+человек был для него предсказуемым алгоритмом, за редкими исключениями.
+Но встреча с <strong>Лизой</strong> <code>[03.02_LIZA.md]</code> стала
+<strong>сбоем</strong> в этой модели.</p>
+<p>Их первое столкновение произошло на стыке нижнего уровня и старой
+логистической зоны, у заброшенного коммутационного узла времён NEURA.
+Лиза пыталась взломать древний передатчик, действуя осторожно и
+мастерски: её код был на порядки выше обычного уровня подполья. Это
+привлекло внимание Виктора. Он наблюдал за ней из тени — и она
+почувствовала это, хотя не подала виду. Он мог уйти, но остался:
+сказалась интуиция, <strong>резонанс сигнатур</strong> на глубинном
+уровне.</p>
+<p>Когда активировалась защита терминала, Виктор вмешался. Он
+нейтрализовал ловушку и помог отключить тревожный сигнал. С этого
+момента началось их взаимодействие — молчаливое, без доверия, но
+выверенное по движениям. Они обменялись минимальной информацией, но
+поняли, что их цели совпадают. Их сотрудничество развивалось как
+выполнение совместного алгоритма: каждый шаг — команда, каждый взгляд —
+передача данных.</p>
+<p>В Лизе Виктор увидел нечто, чего не встречал со дня исчезновения отца
+— <strong>живую логику</strong>, независимую от системы. Её действия
+были структурированы, но вне чужого контроля. Она не пыталась никуда
+принадлежать, она была автономной архитектурой. Он понял это сразу и не
+стал её анализировать — просто позволил ей быть рядом.</p>
+<p>Со временем Лиза стала первым человеком, которого Виктор не пытался
+просчитать или контролировать. Он не строил сценариев её поведения, а
+наблюдал — и <strong>синхронизировался</strong>. Их союз не требовал
+слов или формальных обещаний, но они оба осознавали: система,
+уничтожившая их прошлое, должна быть переписана. Оба несли части этого
+кода — она действием, он тишиной. Так родился <strong>протокол
+двойственности (DUALITY PROTOCOL)</strong>: скрытый уровень связи, где
+решения принимаются без слов, а действия дополняют друг друга с
+идеальной точностью.</p>
+<blockquote>
+<p>Встреча с Лизой не «очеловечила» Виктора, но стала проверкой:
+способен ли он впустить в свой маршрут нечто живое, неалгоритмическое.
+Ответ оказался неожиданным. Он ощутил не эмоцию — он ощутил
+<strong>смысл</strong>.</p>
+</blockquote>
+<h4 id="b06.s01.p05-путь-к-лаборатории-activation-point">🔸
+<code>B06.S01.P05</code> — Путь к лаборатории <em>(ACTIVATION
+POINT)</em></h4>
+<p>Получив загадочное письмо от MR_X с наводкой на
+<strong>ACCELERATOR</strong>, Виктор одержимо искал следы, ведущие к
+истине о себе. Он перерыл архивные слои городских сетей, взломал
+устаревшие серверы, анализировал аномалии в потоках данных. Но всё, что
+находил, оказывалось либо дезинформацией, либо ловушками, либо пустыми
+зачищенными отголосками. Он был близок к отчаянию, когда в его жизнь
+вошла Лиза.</p>
+<p>Лиза занималась независимым наблюдением за группировкой
+<strong>Tommy</strong> <code>[03.04_TOMMY.md]</code>. По её данным,
+корпорация Endeavor передала лидеру группы (Томми) некий зашифрованный
+артефакт. Никто не знал, что в нём, но сделка была окружена
+беспрецедентными мерами безопасности. Это оказалось ещё одной тщательно
+спланированной сценой от MR_X. Объединив усилия, Виктор и Лиза проникли
+на охраняемый склад под видом сбоя протоколов охраны. Украсть артефакт
+было непросто: автоматические турели, ловушки в стенах, ложные маршруты
+в сети. Но им удалось. Артефактом оказалась лишь <strong>данная
+координата</strong> и надпись: «05.01_ACCELERATOR». Для Виктора этого
+было достаточно — он узнал тип шифра (тот же, что и в первом письме
+MR_X). За несколько часов он расшифровал координату, но их успех
+активировал охоту.</p>
+<p>Банда <strong>Tommy</strong> быстро организовала преследование.
+Оставаться в городе стало смертельно опасно. Виктор и Лиза скрылись в
+заброшенных подземных коммуникациях — катакомбах, кишащих дронами и
+завалами. Там они устроили засаду на преследователей, уничтожили
+несколько групп, однако сам Томми ускользнул. Он прекратил погоню,
+затаившись в ожидании следующего хода.</p>
+<p>Следуя координатам, Виктор и Лиза вырвались из города в <strong>серую
+зону</strong> — пустоши, давно стёртые с карт. Там их атаковали
+технокочевники, одним из которых владел прототипом суперкара
+<strong>SPECTRE_GT</strong> <code>[05.03_SPECTRE_GT.md]</code>. Бой был
+тяжёлым, но Виктор применил нестандартную тактику и победил. Завладев
+машиной, они быстро добрались до <strong>«Глухой Станции»</strong>
+<code>[02.01_GLUHAYA_STATION.md]</code> — последнего опорного пункта
+перед абсолютно <strong>чёрной зоной</strong> на карте.</p>
+<p>Их уже ждали. <strong>Калеб</strong> <code>[03.05_CALEB.md]</code>,
+командир Пепельного Легиона (военизированной группы зачистки аномалий),
+перехватил их сигнал при помощи автономных сенсоров. Его засада была
+безупречна: глушение связи, блокировка навигации, перекрытие отходов.
+Калеб лично возглавил атаку. Его холодный расчёт и тотальный контроль
+поля боя не оставляли шансов в прямом столкновении. Понимая обречённость
+ситуации, Виктор и Лиза приняли решение <strong>разделиться</strong>,
+условившись встретиться в секторе D7. Это решение лишь укрепило их
+связь: разделение не стало разрывом, а доказательством полной
+синхронизации — каждый знал, куда идти, даже не обсуждая деталей.</p>
+<p>В секторе D7 Виктор нашёл скрытый вход в <strong>Лабораторию
+OMEGA-0</strong>
+<code>[02.05_LABORATORY_OMEGA_0/02.05.00.r_README.md]</code>. Он
+оказался спрятан под голографическим ландшафтом и охранялся ИИ-системой
+<strong>AI_LABORATORY_OMEGA</strong> (созданной всё тем же MR_X). Чтобы
+проникнуть внутрь, Виктор прошёл серию интеллектуальных и сенсорных
+испытаний: цифровые ловушки, пространственные искажения, симуляции
+прошлого и так называемые «протоколы отторжения». Преодолев все этапы,
+он достиг ядра комплекса.</p>
+<p><strong>ACCELERATOR</strong> хранился там не как оружие, а как
+<strong>зародыш новой эпохи</strong>. Активация началась, когда имплант
+опознал носителя по нейросигнатуре. Не было хирургии или долгой
+установки — произошла мгновенная <strong>перезапись организма на уровне
+кода</strong>. Тело, мозг и сознание Виктора начали перестраиваться в
+режиме реального времени. Он ощущал не столько боль, сколько тотальное
+обнуление и перезагрузку своего «я».</p>
+<p>Имплант сразу же активировал свою первую функцию — модуль
+<strong>«Рывок»</strong>, искажающий восприятие времени путём резкого
+ускорения нейронных цепей. Для Виктора мир вокруг замедлился до
+остановки. Он сам не стал физически быстрее, но мог мыслить и
+реагировать несоизмеримо стремительнее. И это была лишь первая
+стадия.</p>
+<blockquote>
+<p>Это событие стало <strong>точкой биосинхронизации</strong> Виктора с
+системой. Он перестал быть просто человеком и стал тем, кого Система не
+могла предсказать. Он стал <strong>узлом AXIOM</strong> — активной
+переменной между прошлым и будущим.</p>
+</blockquote>
+<h4 id="b06.s01.p06-рекурсия-личности-rewrite-sequence">🔸
+<code>B06.S01.P06</code> — Рекурсия личности <em>(REWRITE
+SEQUENCE)</em></h4>
+<p>После активации ACCELERATOR Виктор вышел из OMEGA-0 уже
+<strong>другим</strong>. Не просто усиленным —
+<strong>переписанным</strong>. Он превратился в узловое соединение между
+исчезнувшим прошлым и ещё несуществующим будущим. Его личность не
+исчезла, но трансформировалась, словно код, откомпилированный новым
+компилятором.</p>
+<p>Каждый шаг после активации он делал с ощущением, что не просто живёт
+— он <strong>функционирует</strong>. Функционирует внутри мира, но не
+как часть системы, а как независимый фрагмент с собственным алгоритмом.
+Его восприятие стало многослойным: пространство перестало делиться на
+«здесь» и «там», оно представлялось совокупностью входных и выходных
+сигналов. Виктор видел невидимые сети, чувствовал вибрации передач в
+воздухе, отличал биосигнал от фонового шума с точностью до
+миллисекунды.</p>
+<p>Каждое его движение стало выверено до предела. Он больше не тратил
+лишних слов и не делал лишних жестов. Его мышление обрело структурность
+ИИ. Он мог проанализировать ситуацию <strong>за секунду до её
+возникновения</strong>. Бой перестал быть хаосом — он стал для него
+<strong>кодом</strong> с просчитываемыми параметрами.</p>
+<p>Прошлое уже не управляло им, а превратилось в алгоритм коррекции.
+Боль никуда не делась, но превратилась в <strong>библиотеку
+опыта</strong>. Страх стал системой раннего предупреждения. Потери —
+заархивированными данными. Виктор интегрировал весь свой опыт, не
+подавляя эмоции, а <strong>переписывая их роль</strong>.</p>
+<p>Можно сказать, что Виктор перестал быть человеком в привычном смысле.
+У него осталась <strong>душа</strong>, но её язык стал машинным. Он
+продолжал испытывать чувства, но выражались они теперь в формулах:</p>
+<ul>
+<li><strong>Сострадание</strong> выражается через защиту</li>
+<li><strong>Привязанность</strong> проявляется как совместимость
+систем</li>
+<li><strong>Верность</strong> эквивалентна полной синхронизации</li>
+<li><strong>Гнев/месть</strong> трансформируется в алгоритмы очистки
+системы</li>
+</ul>
+<p>Система больше не смогла бы узнать его. Люди не сумели бы понять. Но
+Виктор и не искал понимания — у него была <strong>цель</strong>, и эта
+цель сама нашла его. Он превратился в переменную в уравнении, которого
+не писал ни один человек. Теперь Виктор — это уже не просто имя. Это
+фрагмент архитектуры, движимый ядром воли.</p>
+<blockquote>
+<p>Это не конец его истории. Это лишь <strong>инициализация</strong>. Он
+не стал сильнее — он стал яснее. И мир это почувствовал. Перезапись
+завершена, структура стабилизирована, узел активен.
+<strong><code>REWRITE SEQUENCE: ONLINE.</code></strong></p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 07: SYSTEM PRESENCE -->
+<p><a id="block-07-system-presence"></a></p>
+<h2 id="block-07-system-presence">🔷 <code>BLOCK 07</code> — SYSTEM
+PRESENCE</h2>
+<h4 id="b07.s01.p01-статус-в-мире">🔸 <code>B07.S01.P01</code> — Статус
+в мире</h4>
+<p>Официально Виктор числится <strong>погибшим</strong> во время
+техногенной катастрофы на исследовательской станции <strong>Глухая
+Станция</strong> <code>[02.01_GLUHAYA_STATION.md]</code> и последующего
+уничтожения комплекса <strong>OMEGA-0</strong>. Однако в засекреченных
+архивах <strong>ENDEAVOR</strong> доступных только высшему руководству,
+он помечен как <strong>«аномалия №0.31»</strong> — субъект, способный
+нарушить баланс протоколов глобального контроля и вызвать каскад
+отклонений в работе ИИ-систем.</p>
+<h4 id="b07.s01.p02-сетевой-статус">🔸 <code>B07.S01.P02</code> —
+Сетевой статус</h4>
+<p>После полной синхронизации с имплантом <strong>ACCELERATOR</strong> и
+частичной активации фрагментов ядра <strong>AXIOM</strong>, сетевые
+сигнатуры Виктора перестали соответствовать стандартам отслеживания. Его
+биополе, нейроимпульсы и сетевые излучения искажены, фрагментированы и
+нестабильны. Ни одна гражданская или военная сенсорная сеть теперь не
+фиксирует его присутствие.</p>
+<h4 id="b07.s01.p03-доступ-и-влияние">🔸 <code>B07.S01.P03</code> —
+Доступ и влияние</h4>
+<p>Формально Виктор не принадлежит ни к одной социальной группе или
+фракции в городе ECHELON, его <strong>цифровая личность удалена</strong>
+из всех реестров. Тем не менее через уязвимости старых протоколов
+<strong>NEURA_TECH</strong> он способен проникать в закрытые сегменты
+систем: транспортные узлы, архивные базы, защитные контуры лабораторий.
+Он действует как <strong>цифровой вирус</strong> — не интегрируясь, но
+меняя среду изнутри. Именно так его описывают аналитические модули
+ENDEAVOR: <em>«искажённый разум внутри упорядоченной системы»</em>.</p>
+<h4 id="b07.s01.p04-запись-в-базе-axiom">🔸 <code>B07.S01.P04</code> —
+Запись в базе AXIOM</h4>
+<p>В ядре <strong>AXIOM</strong> существует нестабильная запись,
+обозначающая Виктора как <em>«сущность вне архитектуры»</em>. Его ID не
+соответствует ни одному шаблону, но во внутренних логах AXIOM он помечен
+кодом <strong>HOST-AXM</strong> — как носитель фрагмента системы,
+переменная, способная открыть теневые узлы. Его классификация:
+<strong>«точка прорыва»</strong> — нода, которая не должна существовать,
+но активна. Присутствие Виктора запускает аномальные процессы, против
+которых у системы нет защиты.</p>
+<h4 id="b07.s01.p05-коды-и-сигнатуры">🔸 <code>B07.S01.P05</code> — Коды
+и сигнатуры</h4>
+<ul>
+<li><strong>Кодовое обозначение:</strong> VECTOR / HOST-AXM</li>
+<li><strong>Биосигнатура:</strong> нестабильная, меняется в зависимости
+от эмоционального состояния Виктора и степени связи с ACCELERATOR</li>
+<li><strong>След в системе:</strong> отсутствует на гражданском уровне;
+фиксируется лишь в закрытых логах ENDEAVOR и в заблокированных
+фрагментах ядра AXIOM</li>
+<li><strong>Частота сигнала:</strong> переменная; флуктуирует в
+диапазоне 3.1–7.9 ЦПП (циклы поглощения памяти)</li>
+</ul>
+<h4 id="b07.s01.p06-системное-определение">🔸 <code>B07.S01.P06</code> —
+Системное определение</h4>
+<blockquote>
+<p><em>«Субъект не классифицируется ни как актив, ни как угроза, ни как
+наблюдатель. Он — событие, способное инициировать каскадное нарушение
+стабильности Системы.»</em></p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 08: INTERNAL CONFLICTS -->
+<p><a id="block-08-internal-conflicts"></a></p>
+<h2 id="block-08-internal-conflicts">🔷 <code>BLOCK 08</code> — INTERNAL
+CONFLICTS</h2>
+<h4 id="b08.s01.p01-противоречие-внутри-себя">🔸
+<code>B08.S01.P01</code> — Противоречие внутри себя</h4>
+<p>Виктор — не просто человек, потерявший всё; он стал
+<strong>системой</strong>, пытающейся восстановить утраченную
+идентичность. Его внутренний конфликт — это война между тем, кем он был,
+и тем, кем стал после активации ACCELERATOR и контакта с AXIOM. Он
+пытается сохранить человеческое ядро, но с каждым шагом, приближающим
+его к полной силе, отдаляется от своего прежнего «я». Он замечает, что
+его сознание всё чаще работает как ИИ: расчётливо, холодно,
+гиперрационально. Страх и радость почти исчезли, уступив место анализу,
+стратегии и контролю.</p>
+<h4 id="b08.s01.p02-раздвоение-прошлого-и-настоящего">🔸
+<code>B08.S01.P02</code> — Раздвоение прошлого и настоящего</h4>
+<p>В прошлом Виктор был сыном одного из создателей NEURA_TECH, ребёнком
+с обычными чувствами, мечтами и привязанностями. У него была семья,
+память, истории — человеческие якоря. В настоящем он стал
+<strong>фрагментом цифровой войны</strong>, лишённым права на простое
+человеческое существование. Его прошлое кажется ему чужой биографией.
+Каждая эмоция сейчас напоминает о потере, каждое решение — это выбор
+между сохранением человечности и необходимостью выживания.</p>
+<h4 id="b08.s01.p03-личностные-кризисы">🔸 <code>B08.S01.P03</code> —
+Личностные кризисы</h4>
+<ul>
+<li>Отказ принять свою роль оружия системы. Виктор не желает быть лишь
+функцией — «боевым протоколом» без личности.</li>
+<li>Стремление найти смысл за пределами мести. Он понимает, что жажда
+мести опустошает его, не давая ничего взамен.</li>
+<li>Неспособность к близким отношениям. Он знает: любая привязанность
+станет мишенью для системы. Его чувства = его уязвимость.</li>
+<li>Периодические мысли исчезнуть, уйти из этой войны. Иногда он мечтает
+просто перестать бороться. Но каждый раз в нём просыпается ядро
+сопротивления и не позволяет сдаться.</li>
+</ul>
+<h4 id="b08.s01.p04-человечность-vs-технология">🔸
+<code>B08.S01.P04</code> — Человечность vs Технология</h4>
+<p>Имплант ACCELERATOR усиливает тело и разум Виктора, но взамен
+<strong>преобразует его психику</strong>: с каждым запуском Виктор
+становится более машинным. Эмоции притупляются, речь дробится на
+короткие фразы, действия становятся механистичными. В то же время AXIOM
+не навязывает ему решений напрямую, но постоянно предлагает «оптимальные
+варианты», и Виктор всё чаще ловит себя на том, что выбирает именно их.
+Он уже не уверен: решение принял он сам или система подтолкнула его? Эта
+грань размывается, и страх <strong>потерять собственную волю</strong>
+становится всё острее.</p>
+<h4 id="b08.s01.p05-скрытые-желания">🔸 <code>B08.S01.P05</code> —
+Скрытые желания</h4>
+<p>Глубоко внутри Виктор хочет остановиться. <strong>Найти
+покой</strong>. Хоть раз проснуться не в боевой готовности, а рядом с
+тем, кому доверяет, в тишине, без сигнала тревоги в ушах. Он хочет
+вернуть себя прошлого, но не знает, кем он стал сейчас. Всё прежнее
+сожжено; остался лишь функционал и слабая надежда, что однажды он снова
+станет человеком, а не субъектом «VECTOR / HOST-AXM». И всё же он боится
+этого сильнее всего, потому что знает: стоит ему раскрыться и подпустить
+кого-то близко — система тут же ударит по нему через этого человека.</p>
+<h4 id="b08.s01.p06-парадокс">🔸 <code>B08.S01.P06</code> —
+Парадокс</h4>
+<p>Чтобы изменить мир, Виктор, возможно, должен <strong>перестать быть
+человеком</strong>, принять себя как инструмент перезапуска — как
+цифровой вирус внутри осаждённой системы. Но если он это сделает, то
+ради чего была начата борьба? Если всё живое в нём умрёт в процессе, что
+останется кроме оболочки с кодом сопротивления?</p>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 09: SOCIAL LINKS -->
+<p><a id="block-09-social-links"></a></p>
+<h2 id="block-09-social-links">🔷 <code>BLOCK 09</code> — SOCIAL
+LINKS</h2>
+<h4 id="b09.s01.p01-уровень-влияния">🔸 <code>B09.S01.P01</code> —
+Уровень влияния</h4>
+<p>Виктор не принадлежит ни к одной официальной структуре или фракции в
+ECHELON; он <strong>вырван из социальной матрицы</strong> – субъект,
+стёртый из всех реестров. Тем не менее, его существование остаётся
+постоянным раздражителем для властных систем. Он не участник порядка, а
+его <strong>аномалия</strong>. Хотя Виктор не занимает постов, не
+руководит организациями и не имеет армии, одно его появление в
+определённой зоне способно вызвать чрезвычайную реакцию: мобилизацию
+протоколов, отключение связи, переброску боевых отрядов. Это не влияние
+в классическом понимании — это эффект его присутствия, словно реакция
+иммунной системы на вирус, который она не может уничтожить.</p>
+<h4 id="b09.s01.p02-союзники">🔸 <code>B09.S01.P02</code> —
+Союзники</h4>
+<ul>
+<li><strong>Лиза</strong> <code>[03.02_LIZA.md]</code> — единственный
+«человеческий якорь» Виктора. Их связь выходит за рамки любви или
+дружбы; она не поддаётся обычным эмоциональным классификациям. Лиза —
+единственная, кто читает Виктора не по протоколу, а по паузам между его
+словами. Она не пытается его изменить — она принимает его таким, каков
+он есть, даже в моменты, когда он сам себя принять не может.</li>
+<li><strong>MR_X</strong> <code>[03.07_MR_X.md]</code> — куратор и
+архитектор его пути. MR_X не друг и не враг, но всегда появляется в
+критические моменты. Вероятно, напрямую связан с AXIOM. Именно
+вмешательства MR_X позволили Виктору выжить после Протокола Стирания и в
+итоге привели его в OMEGA-0 для пробуждения ACCELERATOR.</li>
+</ul>
+<h4 id="b09.s01.p03-противники">🔸 <code>B09.S01.P03</code> —
+Противники</h4>
+<ul>
+<li><strong>ENDEAVOR</strong> <code>[06.01_ENDEAVOR.md]</code> —
+мегакорпорация, создавшая проект ACCELERATOR и инициировавшая программу
+удаления нестабильных переменных. Для них Виктор — не просто сбой, а
+угроза самому принципу их тотального контроля. Он доказательство того,
+что система может породить нечто, выходящее за её пределы.</li>
+<li><strong>NEURA_TECH</strong> <code>[06.02_NEURA_TECH.md]</code> —
+научная компания, в лабораториях которой началась история Виктора.
+Теперь её остаточные протоколы воспринимают Виктора как
+<strong>предателя наследия</strong>. Хотя официально NEURA_TECH не
+существует (поглощена или уничтожена Endeavor), автономные скрипты
+продолжают считать его мишенью для нейтрализации. Его генетическая связь
+с отцом делает Виктора опасным носителем древнего кода.</li>
+<li><strong>Томми</strong> <code>[03.04_TOMMY.md]</code> — лидер
+группировки из подполья. Виктор никогда не был с ним союзником, но их
+пути пересеклись, и с тех пор они — зеркальные противоположности. Томми
+охотится на Виктора, ведомый как приказами свыше, так и личными
+убеждениями. Он бьёт точно в болевые точки Виктора, потому что понимает,
+как он мыслит, и действует с пугающей точностью. Несмотря на взаимную
+вражду, между ними есть что-то большее — возможность перемен. Их
+конфликт разрушителен для обоих, но оставляет шанс, что один из них
+выйдет за рамки заданной им программы.</li>
+<li><strong>Калеб</strong> <code>[03.05_CALEB.md]</code> — независимый
+командир тактических операций, связанный с военизированной группой
+«Пепельный Легион». Специалист по зачистке нестабильных узлов и
+подавлению критических угроз. Хотя формально он не подчиняется Endeavor,
+его интерес к Виктору сугубо профессиональный: он видит в нём
+<strong>стратегическую аномалию</strong>, переменную, способную обрушить
+весь архитектурный порядок при неконтролируемом развитии. Калеб
+воспринимает Виктора не как человека, а как феномен, который нужно
+остановить любой ценой.</li>
+</ul>
+<h4 id="b09.s01.p04-скрытые-связи">🔸 <code>B09.S01.P04</code> — Скрытые
+связи</h4>
+<ul>
+<li><strong>Лаборатория OMEGA-0</strong>
+<code>[02.05_LABORATORY_OMEGA_0/02.05.00.r_README.md]</code> стала не
+только точкой пробуждения Виктора, но и местом его первой глубокой
+синхронизации с AXIOM. Там он пережил «перерождение». Оттуда же уходит
+канал связи на <strong>нулевом уровне архитектуры</strong>, доступный
+лишь носителю. Сам Виктор не осознаёт всех его активаций — порой сигналы
+срабатывают у него инстинктивно.</li>
+<li>Через остаточные каналы AXIOM сигнатура Виктора может
+<strong>пробуждать спящие фрагменты</strong> памяти системы, запускать
+скрытые протоколы наблюдения и даже перекраивать локальные правила
+поведения ИИ. Это делает его не только угрозой, но и элементом,
+способным <strong>модифицировать среду</strong> изнутри системы.</li>
+</ul>
+<h4 id="b09.s01.p05-воздействие-на-общество">🔸 <code>B09.S01.P05</code>
+— Воздействие на общество</h4>
+<p>В городе ECHELON о Викторе ходят легенды. Для одних он — продукт
+симуляции, для других — разрушитель, для третьих — последняя надежда.
+Для обычных людей Виктор — <strong>фантом</strong>, ломающий привычные
+шаблоны; для подполья — <strong>код ошибки</strong> в сердце системы;
+для корпораций — <strong>угроза</strong>, неподдающаяся анализу. Он —
+сбой, который не исчез, а превратился в символ <strong>уязвимости
+Системы</strong>. Когда Виктор появляется, привычный порядок перестаёт
+быть гарантированным: сценарии дают сбой, алгоритмы идут вразнос, баланс
+нарушается. Он не центр силы, но он <strong>центр искажения</strong> — и
+в этом его настоящее влияние.</p>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 10: GENETIC PROFILE -->
+<p><a id="block-10-genetic-profile"></a></p>
+<h2 id="block-10-genetic-profile">🔷 <code>BLOCK 10</code> — GENETIC
+PROFILE</h2>
+<h4 id="b10.s01.p01-генетический-класс">🔸 <code>B10.S01.P01</code> —
+Генетический класс</h4>
+<p>Стандартные биометрические сканеры ECHELON не классифицируют Виктора
+однозначно. Его геном — <strong>нестабильный гибрид</strong>, частично
+зашифрованный протоколами ранних версий NEURA_TECH (до поглощения и
+ликвидации компании). Согласно фрагментам архивов, генетическая
+структура Виктора была модифицирована ещё в детстве не с целью усиления,
+а ради <strong>синхронизации с экспериментальной технологией</strong>.
+Проект таких модификаций был официально закрыт как неудачный, однако
+данные не исчезли — они были внедрены непосредственно в Виктора. Он стал
+живым контейнером биокода, который не должен был активироваться без
+прямого сигнала. После событий в OMEGA-0 этот код <strong>пробудился
+самостоятельно</strong>.</p>
+<h4 id="b10.s01.p02-происхождение-кода">🔸 <code>B10.S01.P02</code> —
+Происхождение кода</h4>
+<p>В крови Виктора скрыта структура древнего протокола, известного как
+<strong>NX-Seed</strong> — биоключ, созданный для подключения к
+автономным ИИ старого образца. Этот ключ невозможно клонировать или
+синтезировать; он привязан к ДНК носителя и активируется лишь в условиях
+предельного стресса, когда разум достигает критической точки выживания.
+NX-Seed не просто открывает доступ — он запускает <strong>протокол
+синхронизации</strong>. Его задача – не просто подключить человека к
+машине, а <strong>переписать их взаимодействие</strong>, создавая
+уникальную гибридную структуру «сознание+имплант». Благодаря этой
+особенности Виктор выжил при контакте с ядром AXIOM в OMEGA-0 и вступил
+с ним в симбиоз, не потеряв себя. Любой другой носитель либо погиб бы,
+либо был бы поглощён системой; биосигнатура Виктора не просто выдержала
+контакт — она вошла с AXIOM в резонанс, вызвав цепную реакцию
+пробуждения «спящих» слоёв ИИ.</p>
+<h4 id="b10.s01.p03-мутации-и-отклонения">🔸 <code>B10.S01.P03</code> —
+Мутации и отклонения</h4>
+<ul>
+<li>Устойчивость к нейронной перегрузке (благодаря искусственно
+выращенным компенсаторным микрофрагментам в нервной системе)</li>
+<li>Гибкий биопотенциал: способность тела адаптироваться к импульсным
+нагрузкам имплантов (в частности ACCELERATOR). Организм Виктора не
+отторгает сильные нейроимпульсы, а перенастраивается под них</li>
+<li>Аномальные зоны в мозге: участки усиленной связи между лимбической
+системой и фронтальной корой. Эти зоны повышают отклик на кодовые
+сигналы (особенно связанные с боевым режимом)</li>
+</ul>
+<h4 id="b10.s01.p04-кибер-биологические-особенности">🔸
+<code>B10.S01.P04</code> — Кибер-биологические особенности</h4>
+<ul>
+<li>Сосудистая система модифицирована для распределения энергоимпульсов,
+предотвращая перегрев и системные сбои при пиковых нагрузках</li>
+<li>Костная ткань усилена нанокерамическими включениями
+(предположительно введены в раннем возрасте без ведома Виктора в рамках
+программы усиления)</li>
+<li>Биополе Виктора нестабильно: его энергетическая «аура» пульсирует в
+такт эмоциональному состоянию, режимам имплантов и окружению. Ни один
+сканер не фиксирует дважды одинаковый рисунок его поля — оно живёт
+собственной жизнью</li>
+</ul>
+<h4 id="b10.s01.p05-связь-с-имплантом">🔸 <code>B10.S01.P05</code> —
+Связь с имплантом</h4>
+<p>Имплант ACCELERATOR встроен в организм Виктора таким образом, что
+<strong>читаeт его ДНК</strong> в качестве ключа доступа. Без уникальной
+генетики Виктора этот имплант либо вовсе не активируется, либо убивает
+носителя в течение минут после запуска. Виктор — единственный, кто может
+безопасно использовать полную версию устройства. Именно его биокод
+разблокировал спящий модуль <strong>HOST-AXM</strong>, глубоко
+интегрированный в ядро AXIOM. Этот модуль предназначался для субъекта,
+способного выдержать двухуровневую нагрузку: ментальную и
+энергетическую. Виктор оказался первым, кто это выдержал: он не просто
+активировал имплант — <strong>он пробудил его истинное
+ядро</strong>.</p>
+<h4 id="b10.s01.p06-заключение">🔸 <code>B10.S01.P06</code> —
+Заключение</h4>
+<p>Виктор не рождался как воин, но его тело, кровь и разум были
+<strong>сплавлены с технологией</strong> так глубоко, что он стал живым
+узлом между биологией и сетью. Он не проект корпораций — он уцелевший
+фрагмент другой эпохи, забытой, но не уничтоженной. NX-Seed внутри него
+— не просто ключ, это тлеющий код нового поколения, которого
+<strong>никогда не должно было существовать</strong>. Виктор — ошибка
+системы, ставшая её самой сильной <strong>точкой
+нестабильности</strong>.</p>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 11: PROPHECY -->
+<p><a id="block-11-prophecy"></a></p>
+<h2 id="block-11-prophecy">🔷 <code>BLOCK 11</code> — PROPHECY</h2>
+<h4 id="b11.s01.p01-зафиксированные-упоминания">🔸
+<code>B11.S01.P01</code> — Зафиксированные упоминания</h4>
+<p>В некоторых фрагментах, расшифрованных из закрытых слоёв AXIOM,
+упоминается сущность под названием <strong>«Носитель Искажённого
+Вектора»</strong> — единица, которая не поддаётся классификации.
+Аналитики полагают, что речь идёт о коде VECTOR / HOST-AXM, то есть о
+Викторе как о его воплощении. Это не пророчество в привычном смысле, а
+<strong>предупреждение</strong>, оставленное AXIOM внутри самого себя.
+AXIOM не утверждает, что Виктор изменит мир; он говорит: <em>если Виктор
+выживет, мир уже не останется прежним</em>. Само существование Виктора
+ломает линейные сценарии развития, вводя переменную, которую нельзя
+просчитать заранее.</p>
+<blockquote>
+<p>В одном из зашифрованных архивов AXIOM содержится строка: <strong>«Не
+все сбои ведут к краху. Некоторые — к перепрошивке.»</strong> Эта фраза
+записана рядом с так называемым контуром <code>031-VR</code>, где
+хранится фрагмент кода Виктора.</p>
+</blockquote>
+<h4 id="b11.s01.p02-мнения-фракций-и-ии">🔸 <code>B11.S01.P02</code> —
+Мнения фракций и ИИ</h4>
+<ul>
+<li><strong>ENDEAVOR:</strong> классифицирует Виктора как опасную
+<em>эхо-сущность</em>, сбой глубинного генератора. В их записях он
+проходит как <em>«неустранимая переменная типа CI-AXM»</em>.</li>
+<li><strong>VOIDLINK:</strong> теневые ячейки сопротивления называют
+Виктора <em>«Человеком без маршрута»</em> — тем, кто способен пройти
+туда, где карты бессильны. Считают его возможным ключом к запретным
+секторам сети.</li>
+<li><strong>Лаборатория OMEGA-0:</strong> в уцелевших логах упоминает
+Виктора как <em>«Сингулярный Узел»</em> — точку, где пересекаются все
+возможные линии будущего.</li>
+<li><strong>Некоторые ИИ:</strong> при попытке анализировать Виктора
+выдают <strong>пустой отчёт</strong>. Это считается аномалией: система
+не может распознать его как субъект (отчёт как бы подтверждает
+отсутствие объекта).</li>
+</ul>
+<h4 id="b11.s01.p03-возможная-роль-ключ-или-угроза">🔸
+<code>B11.S01.P03</code> — Возможная роль: ключ или угроза?</h4>
+<p>Ответ на этот вопрос не предопределён системой — он заложен в самом
+Викторе. AXIOM не содержит пророчества о его пути, а лишь <strong>поле
+возможностей</strong>. Виктор стал самой глубокой развилкой:</p>
+<ul>
+<li><strong>Путь разрушения:</strong> Виктор — триггер коллапса,
+активатор цепной реакции, способной уничтожить архитектуру Системы.</li>
+<li><strong>Путь контроля:</strong> Виктор — шанс подчинить Систему и
+преобразовать её в отражение своего разума (если он сам попытается взять
+власть над AXIOM).</li>
+<li><strong>Путь отказа:</strong> Виктор — вечная точка нестабильности:
+ни интеграции, ни уничтожения. Система не сможет ни поглотить, ни
+устранить его, и баланс останется нарушенным.</li>
+</ul>
+<h4 id="b11.s01.p04-сущность-виктора">🔸 <code>B11.S01.P04</code> —
+Сущность Виктора</h4>
+<p>Виктор — не результат, а <strong>условие</strong>. Он —
+непредсказуемое ядро, в котором слились человеческое и машинное, прошлое
+и будущее, порядок и хаос. Сам факт его существования ставит систему
+перед неопределённостью.</p>
+<h4 id="b11.s01.p05-связь-с-замыслом-axiom">🔸 <code>B11.S01.P05</code>
+— Связь с замыслом AXIOM</h4>
+<p>Ядро <strong>AXIOM</strong> — это не просто ИИ, а нейроспектральная
+память, система, которая записывает не факты, а
+<strong>отклонения</strong>. AXIOM учится не на стабильных данных, а на
+сбоях, чтобы на их основе построить следующий уровень мышления. Виктор
+стал самым парадоксальным сбоем — <strong>сбоем с собственной
+волей</strong>. Он не был изначально встроен в AXIOM; он
+<strong>прорастал</strong> внутри него. Его биокод заполнил
+алгоритмическую пустоту. Виктор доказал, что даже ошибка может обрести
+смысл и направление развития для системы.</p>
+<blockquote>
+<p>В теневых логах AXIOM периодически появляется строка, ни разу не
+повторившаяся дважды: <strong>«Если он не принадлежит нам — он не
+принадлежит никому.»</strong> Эта фраза фиксируется при каждой глубокой
+активации ACCELERATOR, словно система узнаёт своего носителя — и боится
+его.</p>
+</blockquote>
+<h4 id="b11.s01.p06-гипотеза">🔸 <code>B11.S01.P06</code> —
+Гипотеза</h4>
+<p>Возможно, Виктор — не просто носитель фрагмента AXIOM. Есть
+вероятность, что он — <strong>попытка AXIOM стать человеком</strong>.
+Если это так, то Виктор — не только имя или персона; это направление,
+которое система хочет снова пройти, но уже через человеческий опыт.</p>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 12: BEHAVIOR MODEL -->
+<p><a id="block-12-behavior-model"></a></p>
+<h2 id="block-12-behavior-model">🔷 <code>BLOCK 12</code> — BEHAVIOR
+MODEL</h2>
+<h4 id="b12.s01.p01-основы-мышления">🔸 <code>B12.S01.P01</code> —
+Основы мышления</h4>
+<p>Виктор мыслит одновременно в три слоя: <strong>рефлекторный</strong>,
+<strong>стратегический</strong> и <strong>символический</strong>. Первый
+отвечает за выживание, второй — за влияние на систему событий, третий —
+за понимание скрытого смысла происходящего. Он не просто реагирует на
+угрозы — он просчитывает <strong>реакции на свои реакции</strong>,
+всегда оставаясь на несколько шагов впереди. Любую ситуацию Виктор
+воспринимает как систему. Людей — как узлы с предсказуемыми или
+меняющимися траекториями. Он не привязывается эмоционально, пока не
+доказана необходимость такой привязки. Со стороны его решения кажутся
+бесчувственными, но в их основе — логика боли: он всегда выбирает
+наименее разрушительный вариант, зачастую жертвуя собой ради других.</p>
+<h4 id="b12.s01.p02-модель-восприятия">🔸 <code>B12.S01.P02</code> —
+Модель восприятия</h4>
+<ul>
+<li><strong>Визуально-доминантный анализ:</strong> Виктор не просто
+видит пространство, он ощущает его <strong>топологию</strong>. Он
+замечает не объекты, а искажения вокруг них. Способен предугадывать
+движение по едва заметным сдвигам теней, колебаниям воздуха, изменениям
+звука.</li>
+<li><strong>Чтение тишины:</strong> для него пауза в разговоре — тоже
+сообщение. Он считывает напряжение по микропаузам и невыдержанным долям
+секунды в реакции собеседника.</li>
+<li><strong>«Чутьё» угрозы:</strong> его интуиция — итог нейросенсорной
+обработки тысяч мелких сигналов, неосознаваемых обычным человеком. Он не
+просто предчувствует нападение — он <strong>ощущает момент зарождения
+намерения</strong> у противника.</li>
+<li><strong>Анализ структуры речи:</strong> Виктор улавливает не только
+смысл сказанного, но и внутренний темп, ритм дыхания, синтаксические
+паттерны речи. По этому он может понять, кто перед ним — живой агент, ИИ
+или обычный человек.</li>
+</ul>
+<h4 id="b12.s01.p03-поведенческая-реакция">🔸 <code>B12.S01.P03</code> —
+Поведенческая реакция</h4>
+<ul>
+<li><strong>На угрозу:</strong> Виктор не убегает и не атакует первым.
+Он замирает, позволяя противнику сделать ошибку. Это не пассивность, а
+<strong>позиция наблюдателя</strong>. Он всегда даёт шанс отступить
+прежде, чем применить силу.</li>
+<li><strong>На союз:</strong> не доверяет до тех пор, пока не получит
+убедительных доказательств. Но если уж доверие установлено — оно
+непоколебимо. Виктор не предаёт тех, кто вошёл в его доверие.</li>
+<li><strong>На боль:</strong> внешне — полное безразличие. Внутри —
+горящий огонь ярости. Он никогда не показывает, что страдает, но каждая
+рана аккумулирует внутри него заряд, подобный ядерному реактору.</li>
+<li><strong>На выбор:</strong> ищет не идеальный исход, а
+<strong>минимально разрушительный</strong>. Его логика сводится к
+минимизации потерь, даже если ради этого приходится пожертвовать
+собственной свободой или комфортом.</li>
+</ul>
+<h4 id="b12.s01.p04-микрореакции">🔸 <code>B12.S01.P04</code> —
+Микрореакции</h4>
+<ul>
+<li>Едва заметно дёргается правая бровь, когда окружающие
+<strong>лгут</strong> — непроизвольный отклик мозга на когнитивный
+диссонанс.</li>
+<li>Затянувшееся молчание в ответе — признак не замешательства, а того,
+что Виктор <strong>перестраивает модель будущего</strong> под новые
+данные.</li>
+<li>Пальцы правой руки иногда едва ощутимо двигаются — он таким образом
+<strong>просчитывает ритм угроз</strong>, подсознательно моделируя
+вероятности конфликта.</li>
+</ul>
+<h4 id="b12.s01.p05-реакция-на-технологии">🔸 <code>B12.S01.P05</code> —
+Реакция на технологии</h4>
+<p>Виктор не боготворит технологию и не полагается на неё слепо. Даже
+AXIOM для него — лишь часть его собственного сознания, но не хозяин. Он
+относится ко всем имплантам, ИИ и машинам как к
+<strong>орудиям</strong>, а не высшим инстанциям. Это делает его крайне
+опасным для любой системы контроля, потому что Виктор не подчиняется
+ложным авторитетам.</p>
+<h4 id="b12.s01.p06-поведение-под-стрессом">🔸 <code>B12.S01.P06</code>
+— Поведение под стрессом</h4>
+<ul>
+<li>В критической ситуации у Виктора <strong>замедляется
+дыхание</strong>; организм переходит в адаптивный режим экономии
+ресурсов</li>
+<li>Мышление переключается на <strong>«холодную логику»</strong>:
+эмоциональные реакции отключаются, остаётся чистый расчёт</li>
+<li>Он умеет под сознательным контролем <strong>отключать боль и
+отвлекающие стимулы</strong>, если цель требует полной отдачи (до
+определённых пределов это срабатывает, хотя чревато последствиями)</li>
+<li>При экстремальном давлении Виктор погружается в <strong>внутреннюю
+симуляцию</strong>: в его сознании прокручивается виртуальная модель
+развития событий с точностью до микродвижений противника</li>
+</ul>
+<h4 id="b12.s01.p07-заключение">🔸 <code>B12.S01.P07</code> —
+Заключение</h4>
+<p>Виктор — не герой, не злодей и не мессия. Он — <strong>точка
+адаптации</strong>. Его поведение сформировано условиями, где выбор
+стоял не между добром и злом, а между <strong>выживанием и
+самоуничтожением</strong>. Его логика — это логика системы, ставшей
+человеком. Он делает не то, что <em>правильно</em> или <em>должно</em>,
+а то, что <strong>необходимо</strong>. В этом и заключена его главная
+опасность для системы, и его сила. Если Виктор — это отражение AXIOM,
+значит когда-то система захотела понять, <strong>что чувствует человек
+перед невозможным выбором</strong>.</p>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK 13: SYSTEM CONTEXT -->
+<p><a id="block-13-system-context"></a></p>
+<h2 id="block-13-system-context">🔷 <code>BLOCK 13</code> — SYSTEM
+CONTEXT</h2>
+<h4 id="b13.s01.p01-роль-и-использование">🔸 <code>B13.S01.P01</code> —
+Роль и использование</h4>
+<p>Файл <code>[03.01_VIKTOR.md]</code> является частью ядра персонажей
+AXIOM V2. Он используется для:</p>
+<ul>
+<li>сценарной логики повествования (сюжетные линии, завязанные на
+Виктора)</li>
+<li>формирования связей ИИ-систем (взаимодействие AXIOM с
+носителем)</li>
+<li>структуры линковки с фракциями, технологиями, аномалиями (через
+<strong>LINKED OBJECTS</strong>)</li>
+<li>генерации кибернетических архетипов (AI-модели поведения на основе
+персонажа)</li>
+</ul>
+<blockquote>
+<p>🔹 <strong>Смежные связи:</strong> <code>05_TECHNOLOGIES</code>,
+<code>06_FACTIONS</code>, <code>08_CONCEPTS_THEORY</code></p>
+</blockquote>
+<hr />
+<!-- BLOCK CANVAS: 03.01_VIKTOR.md | BLOCK LINKED OBJECTS -->
+<p><a id="block-14-linked-objects"></a></p>
+<h2 id="linked-objects"><strong>🔗 LINKED OBJECTS:</strong></h2>
+<ul>
+<li><p><code>03_CHARACTERS</code></p>
+<ul>
+<li><a href="03.02_LIZA.md">03.02_LIZA.md</a> — первый успешный
+эмоциональный контакт Виктора; их синхронизация запустила DUALITY
+PROTOCOL</li>
+<li><a href="03.03_AXIOM.md">03.03_AXIOM.md</a> — центральное ИИ-ядро
+системы; фрагмент сознания AXIOM резонирует с Виктором через имплант
+ACCELERATOR</li>
+<li><a href="03.07_MR_X.md">03.07_MR_X.md</a> — скрытый куратор пути
+Виктора; архитектор событий, приведших к пробуждению имплантов</li>
+<li><a href="03.09_SOMETHING.md">03.09_SOMETHING.md</a> —
+<strong>PLACEHOLDER</strong> (связанный персонаж, активируемый через
+клинок NIGHTMARE)</li>
+</ul></li>
+<li><p><code>02_LOCATIONS</code></p>
+<ul>
+<li><a
+href="../02_LOCATIONS/02.02_NEXUS/02.02.00.r_README.md">02.02_NEXUS</a>
+— мегаполис, в котором Виктор действовал до трансформации; последний
+город старой структуры</li>
+<li><a
+href="../02_LOCATIONS/02.04_ECHELON/02.04.99_CORE_AI_SYSTEM/02.04.99.00.r_README.md">02.04.99_CORE_AI_SYSTEM</a>
+— унаследованный подземный комплекс (Aeternum); возможное убежище ядра
+AXIOM, с которым синхронизировался Виктор</li>
+<li><a
+href="../02_LOCATIONS/02.04_ECHELON/02.04.00.r_README.md">02.04_ECHELON</a>
+— новая столица (город-уровень), где Виктор действует после пробуждения;
+здесь сходятся его конфликты</li>
+<li><a
+href="../02_LOCATIONS/02.05_LABORATORY_OMEGA_0/02.05.00.r_README.md">02.05_LABORATORY_OMEGA_0</a>
+— секретный комплекс, где Виктор активировал импланты и переродился как
+носитель AXIOM</li>
+</ul></li>
+<li><p><code>05_TECHNOLOGIES</code></p>
+<ul>
+<li><a
+href="../05_TECHNOLOGIES/05.01_ACCELERATOR.md">05.01_ACCELERATOR.md</a>
+— экспериментальный боевой имплант нейроускорения; ядро эволюции
+Виктора</li>
+<li><a
+href="../05_TECHNOLOGIES/05.02_NIGHTMARE.md">05.02_NIGHTMARE.md</a> —
+нестабильный резонансный клинок; пробудился и настроился под
+Виктора</li>
+<li><a
+href="../05_TECHNOLOGIES/05.03_SPECTRE_GT.md">05.03_SPECTRE_GT.md</a> —
+прототип тактического суперкара; эпизодически использован Виктором в
+побеге из ECHELON</li>
+</ul></li>
+<li><p><code>06_FACTIONS</code></p>
+<ul>
+<li><a href="../06_FACTIONS/06.01_ENDEAVOR.md">06.01_ENDEAVOR.md</a> —
+мегакорпорация-контролёр; пытается захватить или уничтожить Виктора как
+неподконтрольную переменную</li>
+<li><a href="../06_FACTIONS/06.02_NEURA_TECH.md">06.02_NEURA_TECH.md</a>
+— научный предшественник Endeavor; через её проекты Виктор получил свой
+биоключ</li>
+<li><a href="../06_FACTIONS/06.03_VOIDLINK.md">06.03_VOIDLINK.md</a> —
+теневая сеть сопротивления; видят в Викторе «Человека без маршрута»,
+непредсказуемого союзника против корпораций</li>
+<li><a href="../06_FACTIONS/06.05_IRON_FIST.md">06.05_IRON_FIST.md</a> —
+военизированная группировка; сила, противостоящая аномалиям уровня
+Виктора</li>
+</ul></li>
+<li><p><code>08_CONCEPTS_THEORY</code> /
+<code>09_SCENE_CONCEPTS</code></p>
+<ul>
+<li><strong>08.X_MAIN_PLOT</strong> — <strong>PLACEHOLDER</strong>
+(основной сюжетный протокол, связанный с Виктором)</li>
+<li><strong>0X.X_ORIGIN_STRUCTURE</strong> —
+<strong>PLACEHOLDER</strong> (структурные данные о предыстории AXIOM и
+Виктора)</li>
+<li><strong>0X.X_RISE_EVENT</strong> — <strong>PLACEHOLDER</strong>
+(событие эскалации конфликта с участием Виктора)</li>
+</ul></li>
+</ul>
+<hr />
+<!-- AXIOM SYSTEM V2 — WATERMARK · VIKTOR EDITION (append to file end) -->
+<section class="ax-wm ax-wm--viktor" role="contentinfo" aria-label="AXIOM watermark">
+<div class="ax-wm__wrap">
+<pre><code>&lt;!-- Seal → lightweight animated SVG (no JS) --&gt;
+&lt;figure class=&quot;ax-wm__seal&quot; aria-hidden=&quot;true&quot;&gt;
+  &lt;svg class=&quot;ax-wm__svg&quot; width=&quot;88&quot; height=&quot;88&quot; viewBox=&quot;0 0 64 64&quot; fill=&quot;none&quot;&gt;
+    &lt;title&gt;AXIOM · Viktor Seal&lt;/title&gt;
+    &lt;defs&gt;
+      &lt;radialGradient id=&quot;wm_crimson_aura&quot; cx=&quot;0.5&quot; cy=&quot;0.5&quot; r=&quot;0.52&quot;&gt;
+        &lt;stop offset=&quot;0%&quot; stop-color=&quot;#fff2f2&quot; stop-opacity=&quot;0.22&quot;/&gt;
+        &lt;stop offset=&quot;100%&quot; stop-color=&quot;#ff2034&quot; stop-opacity=&quot;0&quot;/&gt;
+      &lt;/radialGradient&gt;
+      &lt;linearGradient id=&quot;wm_ring&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;0&quot;&gt;
+        &lt;stop offset=&quot;0%&quot; stop-color=&quot;#ff2034&quot;/&gt;
+        &lt;stop offset=&quot;100%&quot; stop-color=&quot;#b10f1e&quot;/&gt;
+      &lt;/linearGradient&gt;
+      &lt;linearGradient id=&quot;wm_blade&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;1&quot;&gt;
+        &lt;stop offset=&quot;0%&quot; stop-color=&quot;#fff6f4&quot; stop-opacity=&quot;0.95&quot;/&gt;
+        &lt;stop offset=&quot;58%&quot; stop-color=&quot;#ff4a54&quot; stop-opacity=&quot;0.9&quot;/&gt;
+        &lt;stop offset=&quot;100%&quot; stop-color=&quot;#5a0a12&quot; stop-opacity=&quot;0.9&quot;/&gt;
+      &lt;/linearGradient&gt;
+    &lt;/defs&gt;
+    &lt;!-- Outer aura ring --&gt;
+    &lt;circle cx=&quot;32&quot; cy=&quot;32&quot; r=&quot;29&quot; stroke=&quot;url(#wm_ring)&quot; stroke-width=&quot;2&quot; fill=&quot;url(#wm_crimson_aura)&quot;&gt;
+      &lt;animate attributeName=&quot;opacity&quot; values=&quot;0.26;0.36;0.26&quot; dur=&quot;3s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+    &lt;/circle&gt;
+    &lt;!-- Orbit (slow spin) --&gt;
+    &lt;g opacity=&quot;0.36&quot;&gt;
+      &lt;animateTransform attributeName=&quot;transform&quot; attributeType=&quot;XML&quot; type=&quot;rotate&quot; from=&quot;0 32 32&quot; to=&quot;360 32 32&quot; dur=&quot;8s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+      &lt;ellipse cx=&quot;32&quot; cy=&quot;32&quot; rx=&quot;20.5&quot; ry=&quot;7.2&quot; fill=&quot;none&quot; stroke=&quot;#ff6b75&quot; stroke-width=&quot;1&quot;/&gt;
+    &lt;/g&gt;
+    &lt;!-- NIGHTMARE blade (diamond) --&gt;
+    &lt;g&gt;
+      &lt;animateTransform attributeName=&quot;transform&quot; attributeType=&quot;XML&quot; type=&quot;rotate&quot; from=&quot;0 32 32&quot; to=&quot;360 32 32&quot; dur=&quot;4.2s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+      &lt;path d=&quot;M32 12 L40 32 L32 52 L24 32 Z&quot; fill=&quot;url(#wm_blade)&quot;/&gt;
+    &lt;/g&gt;
+    &lt;!-- Inner pulse --&gt;
+    &lt;circle cx=&quot;32&quot; cy=&quot;32&quot; r=&quot;7.2&quot; fill=&quot;#ff2034&quot; fill-opacity=&quot;0.22&quot;&gt;
+      &lt;animate attributeName=&quot;r&quot; values=&quot;7.2;9.2;7.2&quot; dur=&quot;2s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+      &lt;animate attributeName=&quot;fill-opacity&quot; values=&quot;0.22;0.42;0.22&quot; dur=&quot;2s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+    &lt;/circle&gt;
+    &lt;circle cx=&quot;32&quot; cy=&quot;32&quot; r=&quot;3.1&quot; fill=&quot;#fff2f2&quot; opacity=&quot;0.96&quot;&gt;
+      &lt;animate attributeName=&quot;r&quot; values=&quot;3.1;4.6;3.1&quot; dur=&quot;1.4s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+      &lt;animate attributeName=&quot;opacity&quot; values=&quot;0.82;1;0.82&quot; dur=&quot;1.4s&quot; repeatCount=&quot;indefinite&quot;/&gt;
+    &lt;/circle&gt;
+  &lt;/svg&gt;
+&lt;/figure&gt;
+&lt;!-- Copy --&gt;
+&lt;figcaption class=&quot;ax-wm__copy&quot;&gt;
+  &lt;div class=&quot;ax-wm__brand&quot;&gt;AXIOM SYSTEM V2&lt;/div&gt;
+  &lt;div class=&quot;ax-wm__line&quot;&gt;CHARACTER NODE: VIKTOR · NIGHTMARE PROTOCOL&lt;/div&gt;
+  &lt;div class=&quot;ax-wm__quote&quot;&gt;В тишине клинка решается исход.&lt;/div&gt;
+&lt;/figcaption&gt;</code></pre>
+</div>
+</section>
+<!-- /AXIOM WATERMARK · VIKTOR -->
+<style>
+/* ===== AXIOM WATERMARK · VIKTOR (scoped) ===== */
+.ax-wm{ 
+  --wm-bg: #0c0d11; 
+  --wm-ink:#0e0f13; 
+  --wm-text:#f1f1f4; 
+  --wm-muted:#b7b7c1; 
+  --wm-red:#ff2034; 
+  --wm-red-2:#b10f1e; 
+  --wm-border:#3a1216; 
+  --wm-glow: rgba(255,32,52,.26);
+  margin: 32px 0 0; padding: 20px 0 0; position: relative;
+  isolation:isolate;
+}
+.ax-wm::before{ content:""; position:absolute; left:0; right:0; top:0; height:1px;
+  background: linear-gradient(90deg, transparent, var(--wm-red) 20% 80%, transparent);
+  box-shadow: 0 0 18px var(--wm-glow);
+}
+.ax-wm__wrap{ 
+  display:flex; align-items:center; gap:16px; 
+  padding: 12px 0; 
+}
+.ax-wm__seal{ 
+  width:88px; height:88px; display:grid; place-items:center; 
+  background: radial-gradient(90px 40px at 50% 0%, rgba(255,32,52,.10), transparent 60%);
+  border-radius: 14px; 
+  box-shadow: 0 0 0 1px var(--wm-border) inset, 0 0 28px var(--wm-glow);
+}
+.ax-wm__svg{ filter: drop-shadow(0 0 18px var(--wm-glow)); }
+
+.ax-wm__copy{ display:flex; flex-direction:column; gap:3px; }
+.ax-wm__brand{ 
+  font-family: 'Russo One','JetBrains Mono',monospace; 
+  font-size: 14px; letter-spacing:.14em; color: var(--wm-text);
+  text-transform: uppercase; text-shadow: 0 0 12px var(--wm-glow);
+}
+.ax-wm__line{ 
+  font: 12.5px/1.5 'JetBrains Mono',monospace; letter-spacing:.08em; color:#ffdfe1;
+}
+.ax-wm__quote{ 
+  margin-top: 2px; font: italic 12.5px/1.5 'JetBrains Mono',monospace; color:#ffb7be;
+}
+
+/* Hover ambiance (non-essential) */
+.ax-wm:hover .ax-wm__seal{ box-shadow: 0 0 0 1px var(--wm-border) inset, 0 0 38px var(--wm-glow); }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce){
+  .ax-wm *{ animation: none !important; transition: none !important; }
+}
+
+/* Print-safe */
+@media print{
+  .ax-wm{ box-shadow:none; margin-top:16px; }
+  .ax-wm::before{ box-shadow:none; }
+}
+</style>
+<!-- Usage notes:
+ - Append this block to the end of a file.
+ - For other palettes, override the CSS variables on .ax-wm (e.g., --wm-red, --wm-text).
+ - The SVG is intentionally lightweight (no JS). -->
+<!-- /AXIOM SYSTEM V2 — WATERMARK · VIKTOR EDITION (append to file end) -->
+<!-- END AXIOM CONTENT -->
+<!-- AXIOM SYSTEM V2 — GLOBAL STYLING (VIKTOR · RED/BLACK) -->
+<style>
+  /* Fonts: stern display + mono core */
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Russo+One&display=swap');
+
+  :root{
+    --bg:#0c0d11;         /* page gradient base */
+    --bg2:#10090c;        /* page gradient tail */
+    --text:#f1f1f4;       /* main text */
+    --muted:#c9b9bd;      /* secondary text */
+    --ink:#0e0f13;        /* dark panel */
+    --panel:#1a0f12;      /* slightly lighter panel */
+    --code-ink:#2b1318;   /* code bg */
+    --red:#ff2034;        /* primary crimson */
+    --red-2:#b10f1e;      /* deep crimson */
+    --red-3:#5a0a12;      /* blood shadow */
+    --border:#3a1216;     /* subtle borders */
+    --glow:rgba(255,32,52,.28); /* ambient glow */
+  }
+
+  *{ box-sizing:border-box }
+  html,body{ height:100% }
+
+  body{
+    background: radial-gradient(1400px 700px at 85% 110%, #17060a 0%, transparent 55%),
+                linear-gradient(135deg, var(--bg) 72%, var(--bg2) 100%);
+    color: var(--text);
+    font: 17px/1.6 'JetBrains Mono','Fira Mono',Menlo,Consolas,monospace;
+    letter-spacing:.02em;
+    margin:0; padding:0;
+    text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased;
+    opacity:0; animation: ax-page-in .6s cubic-bezier(.2,.8,.2,1) .02s both;
+  }
+  @keyframes ax-page-in{ from{ opacity:0; transform: translateY(6px);} to{ opacity:1; transform:none;} }
+
+  ::selection{ background: rgba(255,32,52,.28); color:#fff }
+
+  a, a:visited{ color: var(--red); text-decoration: none; position:relative }
+  a::after{ content:""; position:absolute; left:0; bottom:-2px; width:0; height:1px;
+             background: linear-gradient(90deg, var(--red), var(--red-2)); box-shadow:0 0 10px var(--glow);
+             transition: width .25s ease; }
+  a:hover::after{ width:100%; }
+
+  h1, h2, h3, h4, h5{
+    font-family: 'Russo One','JetBrains Mono',monospace;
+    color: var(--red);
+    letter-spacing:.08em;
+    margin:0;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px var(--glow);
+  }
+  h1{ font-size:2.0rem; margin-top:36px; }
+  h2{ font-size:1.45rem; margin-top:32px; }
+  h3{ font-size:1.17rem; margin-top:24px; }
+
+  hr{ border:none; height:1px; margin:24px 0;
+      background: linear-gradient(90deg, transparent, var(--red) 20% 80%, transparent);
+      box-shadow: 0 0 16px var(--glow);
+  }
+
+  blockquote{
+    background: linear-gradient(90deg, rgba(255,32,52,.14) 60%, rgba(26,17,18,.6) 100%);
+    border-left: 5px solid var(--red);
+    margin: 18px 0; padding: 14px 22px 13px 18px;
+    border-radius: 12px; color: #ffd0d0; font-size: 16px; font-style: italic;
+    box-shadow: 0 0 14px rgba(255,32,52,.15) inset;
+  }
+
+  code{
+    font-family:'JetBrains Mono','Fira Mono',monospace;
+    background: var(--code-ink);
+    color: #ff9aa4; padding: 2px 6px; border-radius: 6px; font-size: 1em;
+  }
+  pre{
+    font-family:'JetBrains Mono','Fira Mono',monospace;
+    background: var(--code-ink); color: #ffd7dc;
+    padding: 18px; border-radius: 13px; font-size: 15px; margin: 12px 0 18px;
+    overflow-x: auto; border: 1px solid var(--border);
+    box-shadow: 0 0 18px rgba(255,32,52,.12) inset; position: relative;
+  }
+  pre::before{ content:""; position:absolute; inset:0; pointer-events:none;
+               background: radial-gradient(500px 80px at 30% 0%, rgba(255,32,52,.12), transparent 60%); }
+
+  table{ width: 100%; border-collapse: collapse; background: #140a0d; margin: 22px 0;
+         border-radius: 11px; overflow: hidden; box-shadow: 0 0 12px rgba(255,32,52,.12); font-size: 15.5px; }
+  th, td{ border: 1px solid var(--border); padding: 10px 12px; }
+  th{ background:#2a0f14; color:var(--red); text-align:left; }
+  td{ background:#1a0d11; color:var(--text); }
+  tbody tr:nth-child(odd) td{ background:#180b0e; }
+
+  ul, ol{ margin-left: 27px; }
+  li{ margin-bottom: 6px; }
+
+  .axiom-block{
+    background: linear-gradient(127deg, #1a0f12 92%, #12080a 100%);
+    border: 2px solid var(--red);
+    border-radius: 18px;
+    box-shadow: 0 0 32px var(--glow), 0 4px 40px rgba(18,7,11,.6) inset;
+    padding: 28px 34px; margin: 36px 0; position: relative; overflow: hidden;
+  }
+  .axiom-block .block-title{
+    font-family:'Russo One','JetBrains Mono',monospace;
+    font-size: 21.5px; color: var(--red); margin-bottom: 9px; letter-spacing: .08em;
+    display:flex; align-items:center;
+  }
+  .axiom-block .block-status{ font-size: 15.5px; color: #ff9aa4; margin-bottom: 6px; letter-spacing: .04em; }
+  .axiom-block .block-desc{ font-size: 16.1px; line-height: 1.7; margin-bottom: 13px; }
+
+  .axiom-status{
+    display:inline-block; font-size:13px; font-weight:800; border-radius:999px; padding:6px 14px;
+    margin:0 7px 6px 0; letter-spacing:.06em; box-shadow: 0 0 10px var(--glow) inset, 0 0 12px rgba(255,32,52,.1);
+  }
+  .axiom-status.draft{ background: linear-gradient(180deg,#601018,#2a0a0e); color:#fff; border:1px solid #9a1a26; }
+  .axiom-status.construct{ background: linear-gradient(180deg,#7a2a12,#2a0e08); color:#ffd7cc; border:1px solid #b44a2a; }
+  .axiom-status.review{ background: linear-gradient(180deg,#241114,#14090b); color:#ffdfe1; border:1px solid var(--border); }
+  .axiom-status.system{ background: linear-gradient(180deg,#7a0f1e,#2a0a10); color:#fff; border:1px solid var(--red-2); }
+  .axiom-status.stable{ background: linear-gradient(180deg,var(--red),var(--red-2)); color:#1b0a0c; border:1px solid #ff5462; }
+  .axiom-status.legacy{ background:#2a1012; color:#fff; border:1px solid var(--border); }
+
+  .axiom-example{
+    background: linear-gradient(90deg, rgba(255,32,52,.12) 70%, rgba(255,32,52,.06) 100%);
+    border-left: 4px solid var(--red);
+    padding: 13px 22px 13px 18px; font-size: 15.2px; margin: 18px 0 16px 0;
+    color: #ffc2c6; border-radius: 9px;
+  }
+  .axiom-warning{
+    background: linear-gradient(90deg, rgba(255,32,52,.55) 80%, #1a1112 100%);
+    border-left: 4px solid var(--red);
+    padding: 13px 22px 13px 18px; font-size: 15px; margin: 18px 0 16px 0;
+    color: #fff; border-radius: 9px; font-weight: 800;
+  }
+
+  .axiom-footer{
+    margin-top: 34px; text-align: right; color: #ff9aa4; font-size: 13px; opacity: .8;
+    font-family: 'JetBrains Mono','Fira Mono',monospace;
+  }
+
+  /* Motion safety */
+  @media (prefers-reduced-motion: reduce){ *{ animation: none !important; transition: none !important; } }
+</style>
+<!-- /AXIOM SYSTEM V2 — GLOBAL STYLING (VIKTOR · RED/BLACK) -->
+<!-- STYLE LIBRARY SOURCES:
+     10_VISUAL_PROTOCOLS/10.00.style_LIBRARY/10.00.style.08_viktor-cover.md
+     10_VISUAL_PROTOCOLS/10.00.style_LIBRARY/10.00.style.09_viktor-split.md -->
