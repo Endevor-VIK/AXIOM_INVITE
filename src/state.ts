@@ -16,6 +16,9 @@ const fresh = ():Progress => ({
   checkpoint:'00', locale:'ru', skip:false, audio:false, compared:false, anomaly:false, boot:false, selected:null,
   dialogue:[], legacyOrder:false, journal:[], pulse:'idle', access:null, coreQuestion:null, ending:null,
 })
+export function newRun(previous:Progress):Progress {
+  return {...fresh(), locale:previous.locale, skip:previous.skip, audio:previous.audio}
+}
 const owner = (record:object,value:unknown): value is string => typeof value === 'string' && Object.hasOwn(record,value)
 function journalId(value:unknown): value is JournalId {
   if (typeof value !== 'string') return false

@@ -13,6 +13,7 @@ from playwright.sync_api import sync_playwright
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--screenshots", type=Path)
+parser.add_argument("--engine", choices=("chromium","firefox","webkit"), default="chromium")
 args = parser.parse_args()
 root = Path("dist").resolve()
 manifest = [row.split("\t") for row in Path("docs/r3/LEGACY_SHA256.tsv").read_text().splitlines()[1:]]
@@ -24,6 +25,12 @@ class MountedSite(SimpleHTTPRequestHandler):
         if len(parts) != 3 or parts[1] not in ("AXIOM_INVITE","invite"):
             return str(root/"missing")
         return super().translate_path("/"+parts[2])
+
+    def end_headers(self):
+        path=urlsplit(self.path).path
+        if path.endswith(("/reconstruction/","/reconstruction/index.html","/legacy/","/legacy/index.html","/legacy/fallback.html")):
+            self.send_header("Content-Security-Policy","default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'")
+        super().end_headers()
 
     def log_message(self, *_):
         pass
@@ -75,10 +82,12 @@ def command(page, value):
 
 def play(browser, base, tag, locale, motion, stance, core_question, outcome, explore, shots=False):
     width,height = (1440,940) if tag=="desktop" else (390,844)
-    page = browser.new_page(viewport={"width":width,"height":height},reduced_motion=motion,is_mobile=tag=="mobile",has_touch=tag=="mobile")
+    mobile = {"is_mobile":True,"has_touch":True} if tag=="mobile" and args.engine!="firefox" else {}
+    page = browser.new_page(viewport={"width":width,"height":height},reduced_motion=motion,**mobile)
     external=[]; errors=[]; bad=[]
     page.on("request",lambda req:external.append(req.url) if not req.url.startswith(base) else None)
     page.on("pageerror",lambda err:errors.append(str(err)))
+    page.on("console",lambda msg:errors.append(msg.text) if "content security policy" in msg.text.lower() else None)
     page.on("response", lambda res:bad.append(res.url) if res.status>=400 else None)
     page.goto(base+"reconstruction/")
     assert page.locator(".chapter-rail li").count()==8
@@ -135,7 +144,6 @@ def play(browser, base, tag, locale, motion, stance, core_question, outcome, exp
         page.get_by_role("link",name="LEGACY / 2025").click()
         page.frame_locator("iframe").get_by_role("link",name="01 — INIT_BOOT").wait_for()
         assert page.locator("iframe").get_attribute("sandbox")=="allow-scripts allow-modals"
-        assert not page.locator("iframe").evaluate("el=>Boolean(el.contentDocument)")
         external.clear()  # Legacy carries historical font references, outside reconstruction.
         page.get_by_role("link",name="RETURN TO RECONSTRUCTION").click()
         route(page,"resume")
@@ -147,6 +155,7 @@ def play(browser, base, tag, locale, motion, stance, core_question, outcome, exp
         page.get_by_role("link",name="← К передаче").click();route(page,"02")
     else:
         action(page,"question:trust")
+    assert "PROTOTYPE" not in page.locator("#scene").inner_text()
     shot("02")
     action(page,"next:03",True); route(page,"03")
     if stance:
@@ -178,6 +187,9 @@ def play(browser, base, tag, locale, motion, stance, core_question, outcome, exp
         action(page,"map")
         action(page,"object:record")
         assert page.locator('.dossier .relation[data-kind="interpretation"]').count()==1
+        action(page,"object:echelon")
+        assert "орбитальный" in page.locator(".dossier").inner_text()
+        assert page.locator(".echelon-portrait img").evaluate("img=>img.complete && img.naturalWidth>0") or page.locator(".echelon-portrait img").evaluate("img=>img.decode().then(()=>true)")
     shot("05")
     action(page,"next:06",True); route(page,"06")
     if core_question:
@@ -207,29 +219,71 @@ def play(browser, base, tag, locale, motion, stance, core_question, outcome, exp
         assert "Служебная карточка" in page.locator('[data-panel="archive"] p').text_content()
         page.locator('a[href="#08"]').first.click();route(page,"08")
         assert page.locator(".verdict").get_attribute("data-ending")==outcome
+    if explore:
+        restart(page)
     assert not errors and not bad and not external,(errors,bad,external)
     print(f"{tag} {locale}: 00–08, {outcome}, keyboard/motion/persistence, sources and network PASS")
     page.close()
 
+def restart(page):
+    action(page,"audio")
+    before=page.evaluate("(key)=>localStorage.getItem(key)",save)
+    page.evaluate("localStorage.setItem('different-app-sentinel','untouched')")
+    action(page,"restart")
+    dialog=page.get_by_role("dialog")
+    assert dialog.is_visible()
+    page.keyboard.press("Escape")
+    assert not dialog.is_visible()
+    assert page.evaluate("(key)=>localStorage.getItem(key)",save)==before
+    action(page,"restart")
+    dialog.get_by_role("button",name="Отмена").click()
+    assert not dialog.is_visible()
+    assert page.locator(".verdict").get_attribute("data-ending")=="both"
+    action(page,"restart")
+    action(page,"confirm-restart",True);route(page,"00")
+    saved=page.evaluate("(key)=>JSON.parse(localStorage.getItem(key))",save)
+    assert saved["checkpoint"]=="00" and saved["ending"] is None
+    assert saved["journal"]==[] and saved["dialogue"]==[] and saved["access"] is None
+    assert saved["anomaly"] is False and saved["coreQuestion"] is None and saved["boot"] is False
+    assert saved["locale"]=="ru" and saved["skip"] is True and saved["audio"] is True
+    assert page.evaluate("localStorage.getItem('different-app-sentinel')")=="untouched"
+    page.reload()
+    assert page.locator('a[href="#08"]').count()==0
+    action(page,"start");route(page,"01")
+    assert "Найден голос" not in page.locator(".terminal").inner_text()
+    action(page,"transmit");route(page,"02")
+    assert page.locator(".dialogue-history li").count()==0
+    print("R5: cancel button, Escape, confirmed reset, re-entry and scoped preferences PASS")
+
 def fallback(browser):
     page=browser.new_page()
     page.clock.install()
-    page.goto(bases[0]+"legacy/fallback.html")
+    with page.expect_response("**/generation-2026.json") as request:
+        page.goto(bases[0]+"legacy/fallback.html")
+    assert request.value.ok
     cta=page.locator("#destination")
     assert not cta.is_visible()
     page.clock.run_for(4999)
     assert not cta.is_visible()
     page.clock.run_for(1001)
-    assert cta.is_visible() and page.url.endswith("fallback.html")
+    cta.wait_for()
+    assert page.url.endswith("fallback.html")
     assert page.get_by_role("link",name="Legacy / 2025").get_attribute("href")=="./"
     cta.click();page.wait_for_url("**/reconstruction/#resume")
     page.close()
     page=browser.new_page(reduced_motion="reduce")
     page.goto(bases[1]+"legacy/fallback.html")
-    assert page.locator("#destination").is_visible()
+    page.locator("#destination").wait_for()
     assert page.url.endswith("fallback.html")
     page.close()
-    print("R3-01/02: automatic fallback, timing, manual navigation, modern destination and separate Legacy PASS")
+    page=browser.new_page(reduced_motion="reduce")
+    page.route("**/generation-2026.json", lambda net:net.fulfill(status=200,json={"schema":1,"generation":"2025","entry":"./"}))
+    page.goto(bases[1]+"legacy/fallback.html")
+    page.get_by_text("Generation II could not be verified.",exact=False).wait_for()
+    assert not page.locator("#destination").is_visible()
+    assert page.get_by_role("link",name="Direct reconstruction URL").is_visible()
+    page.close()
+    print("R3-01/02 + R5: verified marker, automatic fallback, timing, manual navigation, modern destination and separate Legacy PASS")
 
 def migration(browser):
     page=browser.new_page()
@@ -267,6 +321,7 @@ def legacy_play(browser):
     page.add_init_script("const delay=setTimeout.bind(window);window.setTimeout=(cb,ms,...a)=>delay(cb,Math.min(ms||0,15),...a)")
     page.on("dialog",lambda modal:modal.dismiss())
     page.goto(bases[0]+"legacy/")
+    assert not page.locator("iframe").evaluate("el=>Boolean(el.contentDocument)")
     frame = page.frame_locator("iframe")
     frame.get_by_role("link",name="01 — INIT_BOOT").click()
     for name in ("PROCEED DEEPER","ACCEPT TEMPORARY IDENTITY","INITIATE MEMORY TRACE","CONTINUE TO INNER CORE","ACCESS INNER CORE"):
@@ -290,11 +345,14 @@ def legacy_play(browser):
 try:
     parity_checks()
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_BIN"),args=["--no-sandbox"])
-        print("Chromium",browser.version)
+        engine = getattr(pw,args.engine)
+        options = {"executable_path":os.environ.get("CHROMIUM_BIN"),"args":["--no-sandbox"]} if args.engine=="chromium" else {}
+        browser = engine.launch(**options)
+        print(args.engine,browser.version)
         play(browser,bases[0],"desktop","ru","no-preference","observer","witness","both",True,True)
         play(browser,bases[1],"mobile","en","reduce","source","control","protocol",False,True)
         play(browser,bases[0],"desktop","en","reduce",None,None,"voice",False)
+        play(browser,bases[1],"mobile","ru","reduce","observer","witness","both",False)
         print("R3-05/06: 4 line styles, 4 meanings, all 8 expanded dossiers PASS")
         fallback(browser)
         migration(browser)

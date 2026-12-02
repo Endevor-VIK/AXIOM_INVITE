@@ -25,6 +25,7 @@ export function chapter(stage:Stage,state:Progress,ui:UI):string {
   if (stage==='06') return wrap('threshold-scene', `
   <img class="threshold-image" src="../r4-assets/threshold.webp" alt="" width="960" height="540">
   ${head('06','CORE GATEWAY',loc('Перед порогом','At the threshold'))}
+  <p class="threshold-rule">${loc('АРХИВ → ПРЯМОЙ КАНАЛ','ARCHIVE → DIRECT CHANNEL')}</p>
   <p class="lede">${loc('В тракте становится тихо. За порогом голос сможет ответить напрямую. В архиве сохранится один итоговый слепок этого сеанса.', 'The receiver falls quiet. Beyond the threshold the voice can answer directly. The archive will keep one final snapshot of this session.')}</p>
   <p>${loc('Какой вопрос передать в ядро?', 'Which question should cross the threshold?')}</p>
   ${options('core-question',coreQuestions,state.coreQuestion)}
@@ -48,7 +49,7 @@ export function chapter(stage:Stage,state:Progress,ui:UI):string {
   ${head('08','INVITE WRAP MODULE',loc('Свидетельство сохранено','Testimony preserved'))}
   <p class="eyebrow closing-marker">CREATOR_SIGNATURE / ${loc('СВЯЗЬ ПРЕРВАНА','CONTACT INTERRUPTED')}</p>
   <div class="verdict" data-ending="${state.ending ?? 'both'}"><small>${loc('ИТОГОВЫЙ СЛЕПОК','FINAL SNAPSHOT')}</small><h2>${t(outcome.label)}</h2><p>${t(outcome.result)}</p></div>
-  <blockquote>${t(outcome.last)}</blockquote>
-  <div class="actions">${link('07',loc('Пересмотреть слепок','Revisit the snapshot'),'quiet')}${link('04',loc('К архивным копиям','Open the archive copies'),'quiet')}${link('05',loc('К атласу','Open the atlas'),'quiet')}</div>
+  <p class="epilogue-line">${t(outcome.last)}</p>
+  <div class="actions">${link('07',loc('Пересмотреть слепок','Revisit the snapshot'),'quiet')}${link('04',loc('К архивным копиям','Open the archive copies'),'quiet')}${link('05',loc('К атласу','Open the atlas'),'quiet')}${button('restart',loc('Новое прохождение','New playthrough'),'quiet')}</div>
   ${original}`)
 }

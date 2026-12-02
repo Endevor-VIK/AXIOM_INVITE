@@ -1,6 +1,6 @@
 import './styles.css'
 import {chapters, dialogue, dossiers, questions, relationKinds, relations, type ObjectId, type Pair, type Question} from './story'
-import {JOURNAL_LIMIT, SAVE, readProgress, writeProgress, type JournalId, type Pulse, type Screen} from './state'
+import {JOURNAL_LIMIT, SAVE, newRun, readProgress, writeProgress, type JournalId, type Pulse, type Screen} from './state'
 import {access,chapterIds,coreQuestions,endings,events,type Access,type Chapter,type CoreQuestion,type Ending} from './narrative'
 import {chapter} from './chapters'
 import {cue} from './audio'
@@ -11,7 +11,8 @@ let state = readProgress()
 let saveAvailable = writeProgress(state)
 let screen:Screen = '00'
 let object:ObjectId = 'record'
-let graphView = matchMedia('(min-width: 700px)').matches
+const wideGraph = matchMedia('(min-width: 700px)')
+let graphView = wideGraph.matches
 let copy:'A'|'B' = 'A'
 let archiveMode = false
 let feedback:Pair|null = null
@@ -75,15 +76,17 @@ function gateway() {
   return `<main id="scene" tabindex="-1"><section class="gateway"><div class="hero-copy"><p class="eyebrow">GENERATION II / 2026</p>
   <h1>${loc('Сигнал без<br>владельца','A signal without<br>an owner')}</h1>
   <p class="lede">${loc('Архивная копия сохранила голос. Голос утверждает, что помнит тебя.', 'An archive copy preserved a voice. The voice claims to remember you.')}</p>
-  <div class="actions">${state.checkpoint==='00' ? button('start',loc('Открыть канал →','Open the channel →'),'primary') : link(state.checkpoint,loc('Продолжить →','Resume →'),'primary') + link('01',loc('Вернуться к запуску','Return to boot'),'quiet')}</div>
+  <div class="actions">${state.checkpoint==='00' ? button('start',loc('Открыть канал →','Open the channel →'),'primary') : link(state.checkpoint,loc('Продолжить →','Resume →'),'primary') + link('01',loc('Вернуться к запуску','Return to boot'),'quiet') + button('restart',loc('Новое прохождение','New playthrough'),'quiet')}</div>
   <p class="hint">${loc('Интерактивная история. Прогресс хранится в этом браузере.', 'An interactive story. Progress stays in this browser.')}</p></div>
   <img class="gateway-image" src="${asset('terminal.webp')}" alt="" width="506" height="504"></section>
   <a class="original" href="../legacy/"><span><small>GENERATION I / 2025</small><strong>ORIGINAL EXPERIENCE / 2025</strong></span><span aria-hidden="true">→</span></a></main>`
 }
 function boot() {
-  return `<main id="scene" tabindex="-1"><div class="narrative-grid"><section class="story-panel">
+  return `<main id="scene" tabindex="-1"><div class="narrative-grid"><section class="story-panel boot-scene">
   <p class="eyebrow">01 / EXPERIENCE</p><h1>INIT_BOOT</h1>
-  ${signal()}<p class="lede">${loc('Терминал включается. Поверх машинного журнала появляется запись, для которой в журнале нет источника.', 'The terminal wakes. A message appears over the machine log, where its source should have been listed.')}</p>
+  <div class="receiver-well">
+  ${signal()}
+  <div class="receiver-strip"><span>INVITE / 2025</span><strong>${state.boot?loc('НЕОПРЕДЕЛЁННЫЙ СИГНАЛ','UNIDENTIFIED SIGNAL'):loc('АРХИВНЫЙ ТРАКТ','ARCHIVE RECEIVER')}</strong><span>◉ ◉ ◉</span></div></div><p class="lede">${loc('Терминал включается. Поверх машинного журнала появляется запись, для которой в журнале нет источника.', 'The terminal wakes. A message appears over the machine log, where its source should have been listed.')}</p>
   ${state.boot?`<blockquote>${loc('«Я помню ожидание. Самого ответа в записи нет».','“I remember waiting. The reply itself is missing from the record.”')}</blockquote>`:''}
   <div class="actions">${button('inspect-boot',loc('Прочитать расшифровку','Read the transcript'), 'quiet')}${button('transmit',loc('Открыть передачу →','Open transmission →'),'primary')}</div>
   </section>${terminal()}</div></main>`
@@ -92,7 +95,7 @@ function transmission() {
   const selected = state.selected
   const active = selected ? dialogue[selected] : null
   return `<main id="scene" tabindex="-1"><div class="narrative-grid">
-  <section class="story-panel"><p class="eyebrow">02 / EXPERIENCE</p><h1>TRANSMISSION GATEWAY</h1>
+  <section class="story-panel transmission-scene"><p class="eyebrow">02 / EXPERIENCE</p><h1>TRANSMISSION GATEWAY</h1>
   ${signal()}
   <div class="dialogue"><p class="eyebrow">DIRECT AXIOM DIALOGUE</p><blockquote>${active ? t(active.reply) : loc('Запись утверждает, что тебя уже ждали. Прежде чем продолжить, ты можешь задать вопрос.', 'The record says you were expected. You can ask a question before we continue.')}</blockquote>
   ${active && selected ? (followed(selected) ? `<p class="follow-up">${t(active.answer)}</p>` : button('follow',t(active.follow),'quiet')) : ''}
@@ -104,20 +107,22 @@ function transmission() {
     const item = dialogue[turn.id]
     return `<li><b>${t(turn.kind==='ask'?item.choice:item.follow)}</b><br>${t(turn.kind==='ask'?item.reply:item.answer)}</li>`
   }).join('')}</ol></details>
-  <section class="exploration"><p class="eyebrow">EXPLORATION / PROTOTYPE</p><div class="actions">${link('memory','MEMORY RECONSTRUCTION','quiet')}${link('graph','OBJECT / GRAPH EXPLORER','quiet')}</div></section>
+  <section class="exploration"><p class="eyebrow">EXPLORATION</p><div class="actions">${link('memory','MEMORY RECONSTRUCTION','quiet')}${link('graph','OBJECT / GRAPH EXPLORER','quiet')}</div></section>
   <details data-panel="archive" ${archiveMode?'open':''}><summary>CLASSIFIED ARCHIVE</summary>
-  ${state.anomaly?`<p>${loc('Служебная карточка. Поле свидетеля снято с машинной копии. В этой реконструкции причина остаётся открытой.', 'Maintenance slip. The witness field is absent from the machine copy. The reason remains open in this reconstruction.')}</p>`:`<p>${loc('Материал скрыт в архивном слое. Подсказка: сопоставь обе копии записи.','An artifact is hidden in the archive layer. Hint: compare both copies of the record.')}</p>`}</details>
+  ${state.anomaly?`<p>${loc('Служебная карточка. В машинной копии нет отметки о свидетеле. Состояние поля не позволяет установить причину.', 'Maintenance slip. The machine copy lacks a witness mark. The field alone does not establish why.')}</p>`:`<p>${loc('Материал скрыт в архивном слое. Подсказка: сопоставь обе копии записи.','An artifact is hidden in the archive layer. Hint: compare both copies of the record.')}</p>`}</details>
   <div class="actions">${button('next:03',loc('Открыть доступ →','Open access →'),'primary')}</div>
   </section>${terminal()}</div></main>`
 }
 function memory() {
   const first = copy === 'A'
-  return `<main id="scene" tabindex="-1" class="chapter-04"><div class="narrative-grid"><section class="story-panel memory-scene"><p class="eyebrow">04 / MEMORY ECHO${screen==='memory'?' · PROTOTYPE':''}</p><h1>${loc('Реконструкция памяти','Memory reconstruction')}</h1>
+  return `<main id="scene" tabindex="-1" class="chapter-04"><div class="narrative-grid"><section class="story-panel memory-scene"><p class="eyebrow">04 / MEMORY ECHO</p><h1>${loc('Реконструкция памяти','Memory reconstruction')}</h1>
   <div class="archive-tabs" aria-label="${loc('Копии записи','Record copies')}">${(['A','B'] as const).map(item=>`<button type="button" data-action="copy:${item}" aria-pressed="${copy===item}">142-${item}</button>`).join('')}</div>
   <div class="memory-card"><img src="${asset('film.webp')}" alt="" width="505" height="504"><div><p class="eyebrow">ARCHIVE / 142-${copy}</p>
   <h2>${first?loc('Свидетель указан','Witness recorded'):loc('Подпись отсутствует','Signature missing')}</h2>
   <p>${first?loc('Поле наблюдателя отмечено машинной меткой.','The observer field carries a machine mark.'):loc('Вторая копия оставляет то же поле пустым.','The second copy leaves the same field blank.')}</p></div></div>
-  ${state.compared?`<p class="finding">${loc('Только одна копия подтверждает присутствие. Две записи можно сохранить как отдельные свидетельства.', 'Only one copy confirms a presence. The copies can be preserved as separate accounts.')}</p>`:''}
+  ${state.compared?`<div class="comparison">
+  <dl><div><dt>142-A</dt><dd>${loc('Есть отметка свидетеля','Witness mark recorded')}</dd></div><div><dt>142-B</dt><dd>${loc('Поле пустое','Field blank')}</dd></div></dl>
+  <p class="finding">${loc('В A есть отметка. Пустое поле в B оставляет вопрос открытым: по нему нельзя установить, был ли свидетель.', 'A contains a mark. The blank field in B leaves the question open: it cannot establish whether a witness was present.')}</p></div>`:''}
   <div class="actions">${button('compare',loc('Сопоставить копии','Compare copies'),'quiet')}${state.compared ? button('seal',state.anomaly?loc('Карточка найдена ✓','Artifact found ✓'):loc('Сохранить расхождение →','Preserve the disagreement →'),'primary'):''}</div>
   <details><summary>${loc('Архивное изображение памяти','Archive illustration of memory')}</summary><img class="extra-art" src="${asset('W02_memory_spheres-960w.webp')}" alt="${loc('Сферы в тёмном пространстве, атмосферная иллюстрация','Spheres in a dark space, atmospheric illustration')}" loading="lazy" width="960" height="582"><p class="hint">${loc('Художественная интерпретация из публичной витрины.','Atmospheric artwork from the public showcase.')}</p></details>
   <div class="actions">${screen==='04'?button('next:05',loc('Открыть атлас свидетельств →','Open the evidence atlas →'),'primary'):prototypeReturn()}</div>
@@ -130,18 +135,20 @@ function prototypeReturn() {
 function graph() {
   const entry = dossiers[object]
   const related = relations.filter(edge=>edge.from===object || edge.to===object)
-  return `<main id="scene" tabindex="-1" class="chapter-05"><div class="narrative-grid"><section class="story-panel graph-scene"><p class="eyebrow">05 / TRACE OUTPUT${screen==='graph'?' · PROTOTYPE':''}</p><h1>${loc('Атлас свидетельств','Evidence atlas')}</h1>
+  return `<main id="scene" tabindex="-1" class="chapter-05"><div class="narrative-grid"><section class="story-panel graph-scene"><p class="eyebrow">05 / TRACE OUTPUT</p><h1>${loc('Атлас свидетельств','Evidence atlas')}</h1>
   <p>${loc('Проследи путь от записи к голосу. Архив хранит разные типы связей. У каждой связи есть источник и свой способ обозначения.', 'Follow the record to the voice. The archive stores several kinds of links, each with a source and its own line style.')}</p>
   <div class="archive-tabs"><button type="button" data-action="map" aria-pressed="${graphView}">${loc('Карта','Map')}</button><button type="button" data-action="list" aria-pressed="${!graphView}">${loc('Список','List')}</button></div>
   ${graphView ? `<div class="graph"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${relations.map(({from,to,kind})=>`<line data-kind="${kind}" x1="${coords[from][0]}" y1="${coords[from][1]}" x2="${coords[to][0]}" y2="${coords[to][1]}"/>`).join('')}</svg>
-  ${Object.entries(dossiers).map(([id,node])=>`<button type="button" data-action="object:${id}" aria-pressed="${id===object}" style="--x:${coords[id as ObjectId][0]}%;--y:${coords[id as ObjectId][1]}%">${node.name}</button>`).join('')}</div>
+  ${Object.entries(dossiers).map(([id,node])=>`<button type="button" data-action="object:${id}" aria-pressed="${id===object}" data-object="${id}">${node.name}</button>`).join('')}</div>
   <ul class="graph-legend">${Object.entries(relationKinds).map(([kind,label])=>`<li data-kind="${kind}"><i aria-hidden="true"></i>${t(label)}</li>`).join('')}</ul>`:
   `<ul class="object-list">${Object.entries(dossiers).map(([id,node])=>`<li><button type="button" data-action="object:${id}" aria-pressed="${id===object}">${node.name} <span>${t(node.type)}</span></button></li>`).join('')}</ul>`}
   <article class="dossier">
+  ${object==='echelon'? `<figure class="echelon-portrait"><img src="../r5-assets/echelon.webp" alt="${loc('Художественный вид Эшелона','Illustrated view of Echelon')}" width="1280" height="720" loading="eager"><figcaption>${loc('Визуальная модель публичного узла Эшелона','Public Echelon visual model')}</figcaption></figure>`:''}
   ${object==='viktor'?`<img class="portrait" src="../r4-assets/viktor.webp" alt="Viktor Knox" width="512" height="768">`:''}
   <p class="eyebrow">${t(entry.type)}</p><h2>${entry.name}</h2><p>${t(entry.body)}</p><p class="dossier-examine">${t(entry.examine)}</p>
   ${related.map(({from,to,kind,label})=>`<p class="relation" data-kind="${kind}"><b>${t(relationKinds[kind])}</b><br>${dossiers[from].name} · ${t(label)} · ${dossiers[to].name}</p>`).join('')}
   ${entry.source==='legacy'?'<a href="../legacy/" title="Chapter 07 / 2025">ORIGINAL EXPERIENCE / 2025 ↗</a>':''}
+  ${object==='echelon'?`<a href="https://endevor-vik.github.io/content-html/echelon-node-v2.html" target="_blank" rel="noopener noreferrer">${loc('Узел ECHELON ↗','ECHELON node ↗')}</a>`:''}
   ${entry.source==='public'?`<a href="https://endevor-vik.github.io/#world-guide" target="_blank" rel="noopener noreferrer">${loc('Публичный атлас AXS ↗','Public AXS atlas ↗')}</a>`:''}</article>
   <div class="actions">${screen==='05'?button('next:06',loc('К вратам ядра →','Approach the core gateway →'),'primary'):prototypeReturn()}</div>
   </section>${terminal()}</div></main>`
@@ -162,6 +169,11 @@ function render(focus?:string) {
   document.documentElement.dataset.motion = noMotion() ? 'off' : 'on'
   app.innerHTML = `<a class="skip-link" href="#scene">${loc('К содержанию','Skip to content')}</a><div class="shell">${header()}${hud()}
   ${scene()}
+  <dialog id="restart-dialog" aria-labelledby="restart-title" aria-describedby="restart-description">
+    <h2 id="restart-title">${loc('Начать новое прохождение?', 'Start a new playthrough?')}</h2>
+    <p id="restart-description">${loc('Текущий прогресс, журнал и итоговый слепок будут сброшены. Язык, звук и настройки движения сохранятся.', 'Your current progress, journal and final snapshot will be cleared. Language, audio and motion preferences will stay.')}</p>
+    <form method="dialog" class="actions"><button type="submit" class="quiet" autofocus>${loc('Отмена', 'Cancel')}</button>${button('confirm-restart',loc('Сбросить и начать заново', 'Reset and start again'),'primary')}</form>
+  </dialog>
   <footer><span>TIME CAPSULE / AXIOM INVITE</span><span>${loc('Вымышленная архивная система','Fictional archive system')}${saveAvailable?'':loc(' · сохранение недоступно',' · saving unavailable')}</span></footer>
   <div class="sr" role="status">${feedback?t(feedback):''}</div></div>`
   if (focus === 'heading') { const h=app.querySelector<HTMLElement>('h1')!; h.tabIndex=-1; h.focus() }
@@ -229,6 +241,23 @@ app.addEventListener('click', event=>{
   }
   const action=event.target.closest<HTMLElement>('button[data-action]')?.dataset.action
   if (!action) return
+  if (action==='restart') {
+    app.querySelector<HTMLDialogElement>('#restart-dialog')?.showModal()
+    return
+  }
+  if (action==='confirm-restart') {
+    state=newRun(state)
+    terminalOpen=false
+    journalOpen=false
+    archiveMode=false
+    graphView=wideGraph.matches
+    copy='A'
+    object='record'
+    feedback=null
+    store()
+    history.replaceState(null,'','#00')
+    return route()
+  }
   if (action==='language') state.locale=state.locale==='ru'?'en':'ru'
   else if (action==='motion') state.skip=!state.skip
   else if (action==='audio') {state.audio=!state.audio;cue(state.audio,false)}
