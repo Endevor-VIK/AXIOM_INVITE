@@ -11,7 +11,7 @@ The release ZIP contains the static site tree and the original aliases. The side
 3. Exercise pages, reload with stage hashes, fonts and Cyrillic resources under the actual project prefix. Verify status 200 and hashes for all original files and direct links, including percent-encoded Ω. Check the custom 404 behavior for a nonexistent file. For a future Actions deployment, use an explicitly approved workflow and publish from the verified artifact instead of rebuilding with unpinned tools.
 4. Approval gate: public body hashes, actual browser and cache checks, tag/digest match, then publication as a separate operation. Rollback restores the prior artifact and Pages configuration, refreshes the applicable cached URLs, and repeats representative routes plus the full original hash ledger.
 
-Reference: [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+Reference: [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [Sealed release runbook](GITHUB_PAGES_RELEASE.md).
 
 ## Cloudflare Edge plan
 
