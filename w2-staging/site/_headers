@@ -15,6 +15,15 @@
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
+/assets/fallback-CFaCnSFZ.js
+  Content-Type: text/javascript; charset=utf-8
+
+/assets/modulepreload-polyfill-P2Xu9kJm.js
+  Content-Type: text/javascript; charset=utf-8
+
+/assets/reconstruction-DGMogdfb.js
+  Content-Type: text/javascript; charset=utf-8
+
 /r3-assets/*
   Cache-Control: public, max-age=0, must-revalidate
 

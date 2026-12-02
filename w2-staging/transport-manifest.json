@@ -28,9 +28,9 @@
       },
       {
         "path": "_headers",
-        "bytes": 920,
-        "md5": "a1c802ead637468cc8f3eeabee4c4d71",
-        "sha256": "fa0f3fc75b6c6f73a21f3668294b9c5033561e9814bf535d146b45483b003d14",
+        "bytes": 1171,
+        "md5": "ab02a1315b64b2fcb2b150fa37c08c62",
+        "sha256": "8703c0da9fc84c0613d9f1b8bc6678bb4904e731bd304ecd1e20e3f36c51a2ad",
         "content_type": "application/octet-stream"
       },
       {
@@ -45,21 +45,21 @@
         "bytes": 937,
         "md5": "369ab817ad9ef26ad523bcb3d4cd1732",
         "sha256": "67d9512d8a3978babc31bce4381c95a4048a661e4e44a5bc688371934526d5b2",
-        "content_type": "application/javascript+module"
+        "content_type": "text/javascript; charset=utf-8"
       },
       {
         "path": "assets/modulepreload-polyfill-P2Xu9kJm.js",
         "bytes": 670,
         "md5": "8a9a9d0299d14b55a19fb5ccf11c4707",
         "sha256": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f",
-        "content_type": "application/javascript+module"
+        "content_type": "text/javascript; charset=utf-8"
       },
       {
         "path": "assets/reconstruction-DGMogdfb.js",
         "bytes": 48020,
         "md5": "ad0e164fb26f24975137f27dd4726c6c",
         "sha256": "2f2fecff2907161c01b051eada9b861316e20269efbabced4451f5b543b91b3d",
-        "content_type": "application/javascript+module"
+        "content_type": "text/javascript; charset=utf-8"
       },
       {
         "path": "assets/styles-BTglgl7j.css",
