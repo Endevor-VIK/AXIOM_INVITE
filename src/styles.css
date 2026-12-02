@@ -14,3 +14,49 @@ details{margin-top:13px;border-top:1px solid var(--border);padding:9px 0;color:v
 @media (max-width:620px){.mast{align-items:flex-start;flex-wrap:wrap;padding:9px 0}.mast nav{flex-wrap:wrap}.quiet,.primary{padding:8px}.chapter-rail{margin-bottom:17px}.chapter-rail li span span,.chapter-rail li a span{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}.gateway{display:flex;flex-direction:column;min-height:auto}.gateway-image{position:static;width:100%;height:155px;mask-image:linear-gradient(transparent,#000 35%);object-position:50% 45%}.hero-copy{align-self:start;padding:19px 16px 0}.gateway h1{max-width:none}.memory-card{grid-template-columns:1fr}.memory-card img{height:104px}.object-list{grid-template-columns:1fr}.graph button{white-space:normal;max-width:25%;text-align:center;line-height:1.1}.graph{height:245px}footer{flex-direction:column;gap:6px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}[data-motion=off] *,[data-motion=off] *::before,[data-motion=off] *::after{animation:none!important;scroll-behavior:auto!important}
 .signal-image{position:absolute;inset:0 0 0 auto;width:60%;height:100%;object-fit:cover;opacity:.24;mask-image:linear-gradient(to right,transparent,#000);z-index:-1}
+
+/* R4 scene layouts use the R3 shell and its archive and signal colors. */
+.story-panel{scroll-margin-top:7rem}
+.journal-history{max-height:17rem;overflow:auto}
+.dialogue-history{padding-left:1.55rem}
+.dialogue-history li{margin:9px 0}
+.access-form{display:grid;gap:12px;padding:clamp(16px,4vw,36px);border:1px solid #6f6b60;background:repeating-linear-gradient(0deg,#181b19 0 23px,#333934 24px,#181b19 25px);color:var(--green)}
+.access-form span,.verdict small,.access-scene blockquote span{font:700 .72rem var(--mono);letter-spacing:.1em;color:var(--green)}
+.access-form strong{font:800 clamp(1.05rem,3vw,2.1rem)/1.2 var(--mono);border-bottom:1px solid var(--green);padding-bottom:12px}
+.memory-scene .memory-card{background:#24221e;border-color:#706854}
+.memory-scene .archive-tabs button{border-color:#6f6655}
+.graph-scene .graph{background-image:linear-gradient(#0d1516b0,#0d1516cf),url('/r4-assets/projection.webp');background-size:cover;background-position:center}
+.graph svg{stroke-dasharray:none}
+.graph line[data-kind="evidence"]{stroke:#76dac3;stroke-width:2}
+.graph line[data-kind="interpretation"]{stroke:#ff8290;stroke-width:2;stroke-dasharray:8 5}
+.graph line[data-kind="atlas"]{stroke:#e2d9c2;stroke-width:2;stroke-dasharray:2 5}
+.graph line[data-kind="artifact"]{stroke:#96bcfa;stroke-width:2;stroke-dasharray:10 3 2 3}
+.graph-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;padding:0;list-style:none;color:var(--paper);font:500 .71rem/1.35 var(--mono)}
+.graph-legend li{display:flex;align-items:center;gap:7px}
+.graph-legend i{width:24px;flex-shrink:0;border-top:2px solid #76dac3}
+.graph-legend [data-kind="interpretation"] i{border-top:2px dashed #ff8290}
+.graph-legend [data-kind="atlas"] i{border-top:2px dotted #e2d9c2}
+.graph-legend [data-kind="artifact"] i{border-top:3px double #96bcfa}
+.dossier{display:flow-root}
+.dossier .portrait{float:right;width:clamp(84px,22%,140px);margin:0 0 8px 12px;border:1px solid var(--border)}
+.dossier-examine{color:#e1dbcc}
+.relation b{font-weight:550;color:var(--paper)}
+.relation[data-kind="interpretation"]{color:#ff8290}
+.relation[data-kind="atlas"]{color:#e2d9c2}
+.relation[data-kind="artifact"]{color:#96bcfa}
+.threshold-scene{position:relative;isolation:isolate;overflow:hidden}
+.threshold-image{position:absolute;inset:0 0 auto;width:100%;height:min(380px,58%);object-fit:cover;object-position:70% 53%;opacity:.48;mask-image:linear-gradient(#000 14%,transparent);z-index:-1}
+.threshold-scene .lede{max-width:48ch;color:var(--paper)}
+.core-frame{position:relative;isolation:isolate;overflow:hidden;background:#111;border:1px solid var(--border)}
+.core-frame>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.65;z-index:-1}
+.core-frame .signal{background:#10111272;border:0}
+.core-frame .signal-image{display:none}
+.core-scene .choices{margin-top:0}
+.wrap-scene{background:linear-gradient(115deg,#161b18,var(--panel) 70%)}
+.closing-marker{padding:9px 12px;border:1px solid #963e46;background:#2c1619}
+.verdict{padding:clamp(15px,3vw,29px);border:1px solid #739b89;background:#121b17;margin:14px 0}
+.verdict h2{margin:5px 0 10px;font-size:clamp(1.3rem,3.8vw,2.5rem);line-height:1.1}
+.verdict[data-ending="voice"]{border-left:4px solid #ff7680}
+.verdict[data-ending="protocol"]{border-left:4px solid #d5cca7}
+.verdict[data-ending="both"]{border-left:4px solid var(--green)}
+@media(max-width:620px){.graph-legend{grid-template-columns:1fr}.threshold-image{height:250px}.mast nav{gap:5px}}

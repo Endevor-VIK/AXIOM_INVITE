@@ -11,9 +11,9 @@ export const dialogue = {
   },
   world: {
     choice: ['Что произошло с этим миром?', 'What happened to this world?'],
-    reply: ['Следы пережили свой контекст. В открытом атласе есть Глухая, Нексус и Эшелон. Одна карта покажет названия. Чтобы понять, что произошло, понадобятся источники.', 'The traces outlived their context. The public atlas names Gluhaya, Nexus and Echelon. A map can show names. To learn what happened, you will need sources.'],
+    reply: ['В открытом архиве BLACK SUN отмечен как рубеж. До него AXIOM связывал инфраструктуру старого мира. После него людям достались уцелевшие слои, а вместе с ними спор о том, что сохранить.', 'The public archive treats BLACK SUN as a turning point. Before it, AXIOM connected the old world’s infrastructure. Afterward, people inherited the surviving layers and a dispute over what to preserve.'],
     follow: ['Что можно узнать сейчас?', 'What can I learn right now?'],
-    answer: ['Открой карточки мира. Мои предположения останутся в этом сеансе.', 'Open the world dossiers. My suppositions will remain in this session.'],
+    answer: ['Открой карточки Глухой, Нексуса и Эшелона. Сверь карту с архивом BLACK SUN. Происхождение этой записи по ним установить нельзя.', 'Open the Gluhaya, Nexus and Echelon dossiers. Compare the map with the BLACK SUN archive. They cannot establish where this particular record came from.'],
     trace: ['Открыта ссылка на атлас мира.', 'World atlas reference opened.'],
   },
   access: {
@@ -34,21 +34,44 @@ export const dialogue = {
 export type Question = keyof typeof dialogue
 export const questions = Object.keys(dialogue) as Question[]
 export const dossiers = {
-  axi: { name: 'AXIOM', type: ['Голос', 'Voice'], body: ['Голос из художественной архивной копии. Его утверждения можно сверять с машинной записью.', 'The voice of the fictional archive copy. Its claims can be checked against the machine record.'] },
-  viktor: { name: 'VIKTOR KNOX', type: ['Персонаж', 'Character'], body: ['Персонаж публичной витрины мира AXS. Исторический INVITE содержит отдельное досье 2025 года.', 'A character presented in the public AXS world guide. The 2025 INVITE has its own historical dossier.'] },
-  gluhaya: { name: 'GLUHAYA', type: ['Локация', 'Location'], body: ['Станция на открытой карте мира. Публичный атлас предлагает её как точку входа.', 'A station on the public world map. The public atlas presents it as a threshold.'] },
-  nexus: { name: 'NEXUS', type: ['Локация', 'Location'], body: ['Один из узлов публичной карты. В витрине его облик связан с глубиной и куполом.', 'One of the nodes on the public map. The showcase pairs it with depth and a dome.'] },
-  echelon: { name: 'ECHELON', type: ['Локация', 'Location'], body: ['Локация публичного атласа. Вертикальная композиция передаёт структуру власти в представлении витрины.', 'A location in the public atlas. Its vertical composition conveys authority in the public presentation.'] },
-  interruption: { name: 'CORE INTERRUPTION', type: ['Событие · INVITE 2025', 'Event · INVITE 2025'], body: ['В одном из исторических экранов контакт прерывается после появления CREATOR_SIGNATURE. Показанный маркер не устанавливает причину события.', 'In a historical scene contact breaks after the CREATOR_SIGNATURE marker. The displayed marker does not establish a cause.'] },
-  receiver: {name: 'ARCHIVE RECEIVER', type: ['Технология · реконструкция', 'Technology · reconstruction'], body: ['Учебная модель архивного тракта. Машинная копия хранит текст сигнала, а голос даёт собственное прочтение.', 'A fictional model of the archive receiver. The machine copy preserves the signal text; the voice offers its reading.']},
-  record: {name: 'ENTRY_142', type: ['Документ · реконструкция','Document · reconstruction'], body: ['Свидетель указан только в копии A. Поле в копии B пустое.', 'A witness is recorded only in copy A. The field in copy B is empty.'] }
-} satisfies Record<string, {name:string;type:Pair;body:Pair}>
+  axi: { name:'AXIOM', type:['Системный интеллект · публичный контекст','System intelligence · public context'], source:'public',
+    body:['Открытый архив описывает AXIOM как системный интеллект, связывавший инфраструктуру старого мира. После BLACK SUN его целостность была утрачена. В этой реконструкции голос говорит из архивной копии. Связь между ним и конкретным историческим фрагментом остаётся открытой.','The public archive describes AXIOM as the system intelligence that connected the old world’s infrastructure. Its integrity was lost after BLACK SUN. In this reconstruction a voice speaks from an archive copy. Its connection to any particular historical fragment remains open.'],
+    examine:['В главе 02 спроси, почему имя наблюдателя отсутствует. Сверь ответ с полем подписи в 142-B.','In Chapter 02 ask why the observer’s name is absent. Compare the reply with the signature field in 142-B.'] },
+  viktor: { name:'VIKTOR KNOX', type:['Персонаж','Character'], source:'public',
+    body:['Публичная витрина показывает Viktor Knox в разделе персонажей. Оригинальный INVITE 2025 сохранил отдельное досье и визуальный знак. Два материала дают разные способы увидеть одного персонажа: портрет на витрине и документ старого терминала.','The public showcase presents Viktor Knox in its character section. The 2025 INVITE kept a separate dossier and visual seal. The two artifacts present the same character through a portrait and through the old terminal’s documents.'],
+    examine:['Сопоставь подпись под портретом с заголовком исторического досье. В записи 142 имя наблюдателя отсутствует.','Compare the portrait caption with the historical dossier heading. Record 142 leaves the observer unnamed.'] },
+  gluhaya: { name:'GLUHAYA', type:['Локация','Location'], source:'public',
+    body:['В открытом атласе Глухая обозначена как станция и порог. Это первая точка входа для читателя карты. Сам атлас предлагает начать с места и постепенно раскрывать его связи.','The public atlas describes Gluhaya as a station and a threshold. It is the reader’s first point of entry. The atlas begins with a place and gradually opens its surrounding connections.'],
+    examine:['Сравни метку станции с меткой купола Нексуса. Линия между карточками в этом интерфейсе означает соседство в атласе.','Compare the station label to the Nexus dome label. The line between the dossiers here means adjacency in the atlas.'] },
+  nexus: { name:'NEXUS', type:['Локация','Location'], source:'public',
+    body:['В публичном атласе Нексус показан через купол и глубину. Язык описания пространственный: сначала видно сооружение, а дальше возникает вопрос о том, что находится под видимой поверхностью.','The public atlas presents Nexus through the dome motif and depth. Its description is spatial. The structure is visible first, followed by a question about what lies below the visible surface.'],
+    examine:['Сопоставь масштаб купола с вертикальным языком Эшелона. Карта реконструкции показывает темы публичного атласа.','Compare the scale of the dome with the vertical language of Echelon. The reconstruction graph tracks themes in the public atlas.'] },
+  echelon: { name:'ECHELON', type:['Локация','Location'], source:'public',
+    body:['На публичной карте Эшелон обозначен как «вертикальная власть». В этой формулировке локация одновременно задаёт направление взгляда и предлагает тему политической организации мира.','The public map labels Echelon “vertical authority.” The phrase gives the location a direction of view and raises a question about political organization in the world.'],
+    examine:['Проследи, как три карточки меняют масштаб: станция, сооружение, организация пространства. Это маршрут чтения публичной карты.','Follow the change of scale across three dossiers: station, structure, organization of space. This is a reading path through the public map.'] },
+  interruption: { name:'CORE INTERRUPTION', type:['Историческая сцена · INVITE 2025','Historical scene · INVITE 2025'], source:'legacy',
+    body:['В оригинальной главе 07 прямой разговор обрывается после маркера CREATOR_SIGNATURE. Экран сообщает о потере соединения и уходит в затемнение. Исторический источник устанавливает порядок вывода, а причина остаётся открытой.','In the original Chapter 07, direct contact breaks after the CREATOR_SIGNATURE marker. The screen reports loss of connection and fades. The historical source establishes the order of the display. The cause remains open.'],
+    examine:['Открой историческую главу и сравни последний вывод с отметкой в эпилоге. Граница между видимой записью и трактовкой сохранена.','Open the historical chapter and compare its final lines with the epilogue marker. The distinction between the visible record and interpretation is preserved.'] },
+  receiver: {name:'ARCHIVE RECEIVER', type:['Технология · реконструкция','Technology · reconstruction'], source:'reconstruction',
+    body:['Приёмник — художественное устройство этой истории. Он показывает заголовок, голосовой канал и поле свидетеля как отдельные элементы. Заголовок указывает на происхождение копии. Голос читает копию и иногда предлагает собственное толкование.','The receiver is a fictional device in this story. It presents the header, voice channel and witness field as separate elements. The header indicates the copy’s origin. The voice reads the copy and can offer an interpretation.'],
+    examine:['Проследи цепочку «запись → приёмник → голос». Она показывает, где у свидетельства появляется интерпретация.','Follow “record → receiver → voice”. That chain shows where an interpretation enters the testimony.']},
+  record: {name:'ENTRY_142', type:['Документ · реконструкция','Document · reconstruction'], source:'reconstruction',
+    body:['Две архивные копии имеют одну метку. В А присутствует машинное подтверждение свидетеля. В B соответствующее поле пустое. В реконструкции обе копии остались доступны после обрыва канала.','Two archival copies share the same identifier. A includes a machine indication of a witness. B leaves the field blank. In the reconstruction both copies survive the loss of contact.'],
+    examine:['Попробуй прочитать поле B отдельно от версии А. Оно сообщает, какие данные отсутствуют в этой копии.','Read the B field independently of A. It tells you which data is absent in that specific copy.']}
+} satisfies Record<string,{name:string;type:Pair;body:Pair;examine:Pair;source:'public'|'legacy'|'reconstruction'}>
 export type ObjectId = keyof typeof dossiers
-export const relations: [ObjectId, ObjectId, Pair][] = [
-  ['record','receiver',['передано через','relayed through']],
-  ['receiver','axi',['воспроизводит голос','replays the voice']],
-  ['record','axi',['прочитано голосом','read by the voice']],
-  ['gluhaya','nexus',['соседние карточки атласа','adjacent atlas entries']],
-  ['nexus','echelon',['соседние карточки атласа','adjacent atlas entries']],
-  ['viktor','interruption',['два артефакта версии 2025','two artifacts from the 2025 edition']],
+export const relationKinds = {
+  evidence:['Документальная связь внутри истории','Documentary link within the story'],
+  interpretation:['Интерпретация голоса','Voice interpretation'],
+  atlas:['Соседство карточек публичного атласа','Adjacent public atlas entries'],
+  artifact:['Соседство исторических артефактов','Historical artifact association'],
+} satisfies Record<string,Pair>
+export type RelationKind = keyof typeof relationKinds
+export const relations: {from:ObjectId;to:ObjectId;kind:RelationKind;label:Pair}[] = [
+  {from:'record',to:'receiver',kind:'evidence',label:['передано через','relayed through']},
+  {from:'receiver',to:'axi',kind:'evidence',label:['воспроизводит голос','replays the voice']},
+  {from:'record',to:'axi',kind:'interpretation',label:['прочитано голосом','read by the voice']},
+  {from:'gluhaya',to:'nexus',kind:'atlas',label:['следующая карточка','next dossier']},
+  {from:'nexus',to:'echelon',kind:'atlas',label:['следующая карточка','next dossier']},
+  {from:'viktor',to:'interruption',kind:'artifact',label:['представлены в INVITE 2025','appear in INVITE 2025']},
 ]
