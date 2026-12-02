@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "task": "0561",
+  "purpose": "public-safe W2 provider transport only; not a release or Pages source branch",
+  "ui_source_commit": "16499c9d47cce0fbad435e114191089b9f2128a1",
+  "worker_bundle": {
+    "path": "w2-staging/worker/staging-index.js",
+    "bytes": 43833,
+    "sha256": "a9bd4a6669e0912f28ce76598ff03edd87057ebe619eb633606829fd2d814b81"
+  },
+  "site": null
+}
