@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "8.4.1"
+  },
+  "name": "axiom-invite",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node scripts/legacy.mjs",
+    "check": "tsc --noEmit && node scripts/legacy.mjs --source-only",
+    "preview": "vite preview"
+  }
+}

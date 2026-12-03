@@ -1,0 +1,55 @@
+name: Deploy sealed Generation II Pages artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-generation-ii
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out delivery tooling
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+
+      - name: Download sealed R5 release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir release
+          gh release download generation-ii-2026-r5 \
+            --repo Endevor-VIK/AXIOM_INVITE \
+            --pattern AXIOM_INVITE_GENERATION_II_RC2026.zip \
+            --pattern AXIOM_INVITE_GENERATION_II_RC2026.manifest.json \
+            --dir release
+          test -f release/AXIOM_INVITE_GENERATION_II_RC2026.zip
+          test -f release/AXIOM_INVITE_GENERATION_II_RC2026.manifest.json
+
+      - name: Verify and unpack the immutable artifact
+        run: |
+          python3 scripts/verify-release-r5.py \
+            --archive release/AXIOM_INVITE_GENERATION_II_RC2026.zip \
+            --manifest release/AXIOM_INVITE_GENERATION_II_RC2026.manifest.json \
+            --out release/site
+
+      - name: Upload the verified static site
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
+        with:
+          path: release/site
+
+      - name: Deploy the sealed artifact
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e

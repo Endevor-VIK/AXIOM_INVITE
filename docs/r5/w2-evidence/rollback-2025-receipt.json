@@ -1,0 +1,346 @@
+{
+  "status": "PASS",
+  "deployment_id": "4b00d787-b764-4251-b768-4378d612d038",
+  "base": "https://w2-2025-rollback.axiom-invite.pages.dev/",
+  "root": {
+    "status": 200,
+    "sha256": "fa4ac785d7366cf829c714ec87d89b192f9afebb34caac591236aed694218904",
+    "url": "https://w2-2025-rollback.axiom-invite.pages.dev/",
+    "x_robots_tag": "noindex, nofollow"
+  },
+  "files": [
+    {
+      "path": "02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "status": 200,
+      "bytes": 2366169,
+      "sha256": "bb0904c5329520e06ee5956882c9aabf991147f9aa348d64fa7e175e5fff25b6",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "status": 200,
+      "bytes": 2874096,
+      "sha256": "d6e840b9c8c18219ab309d8290e7a9fd2c19e4eed74cb68b9d3176d5a0399a02",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "status": 200,
+      "bytes": 2176042,
+      "sha256": "67d69937b9d79b3569f61cd4c5c46cced5bb5f72c4bb7d6318e09ecf5432c865",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "status": 200,
+      "bytes": 2307991,
+      "sha256": "df498d02286d06b0f249a71cf1dc822cd81f32bc73be58172c0aa93cc4bce3d8",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "status": 200,
+      "bytes": 2220075,
+      "sha256": "fc780ab5fbdf0a085e837459aecb9834c10e64794135c0a8c4ba46764e3d8491",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "status": 200,
+      "bytes": 2421031,
+      "sha256": "d5901667d297710116f893321a83e8ffb5a34a21e4275ab16cdce686d6df3e85",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "02.05.00.r_README.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.05.00.r_README.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/02.05.00.r_README",
+      "status": 200,
+      "bytes": 97673,
+      "sha256": "3a34d2e060d5b0f0baa9328cd78ef66f6d1a1012545aeed1ff75d48c19350423",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "status": 200,
+      "bytes": 2380439,
+      "sha256": "2bfd1eb9f9a25408697786d3b6d6fd731008bf12237c0d5f182b3f4f75e1cda1",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "status": 200,
+      "bytes": 1333112,
+      "sha256": "6e144425858b8cee1fb16eaa9a2ca0f5af0e42c2df88d36ceb4e13484638de15",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "status": 200,
+      "bytes": 2186254,
+      "sha256": "c0443d5279cc887b7af5e48f949b1dd020fd12479697df185061c110d2703622",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "status": 200,
+      "bytes": 2506266,
+      "sha256": "498fb0ecb8093a2f52643e47d5b37c0ca61ecec138930598300ffd3107aa6f57",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "status": 200,
+      "bytes": 3061988,
+      "sha256": "ba80c401f803f39589b03e7d255b8dd812bfee40a74c9c0d0b29cefa4d2db8b0",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "status": 200,
+      "bytes": 2589978,
+      "sha256": "bc7e1adce0a2e3ca191a6a9d6a53cb470bfbc1acc4d060b78f10c4f360258de7",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "status": 200,
+      "bytes": 2099400,
+      "sha256": "448337737684c5d3a5834e044178fe20e53e2032008f81e318d9b292385b036b",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "03.01_VIKTOR.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.01_VIKTOR.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/03.01_VIKTOR",
+      "status": 200,
+      "bytes": 160711,
+      "sha256": "313d5ff431684c4efc34715bf4085d04ca2c1bd508bce0175f8880f073d3e474",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "status": 200,
+      "bytes": 2565604,
+      "sha256": "c9f5a98b3a1c4ba59f53e1754be8dd5b9acd3f7854e5e7b181c6a07cde649e61",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "status": 200,
+      "bytes": 1880416,
+      "sha256": "0a7d7a1c6df04f51c5bd8792650a248ca49b521f86bdaf94e7e095f7bd260340",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "status": 200,
+      "bytes": 2028935,
+      "sha256": "26b34ca52824c654423674d6c05f4474d2ef515e0612b31b8f36a1d192a80e55",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "status": 200,
+      "bytes": 2424930,
+      "sha256": "4c3723bf9e89f1fe848936a547370aef14d469f3a549aa7fcaa3c9bcc4d7c786",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "status": 200,
+      "bytes": 1969434,
+      "sha256": "be0894802f7cd0e540121cf60d0a32a4338891da98306b5efd0e8a7206eca151",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "05.999_Ω_CATALYST.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.999_%CE%A9_CATALYST.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/05.999_%CE%A9_CATALYST",
+      "status": 200,
+      "bytes": 105112,
+      "sha256": "f9f856a017fcb125e4c111648b99ee6dff2829095b5226799ac50afad45fdd09",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/07.00.d.03_AXIOM_RELINK_PROTOCOL",
+      "status": 200,
+      "bytes": 112341,
+      "sha256": "a4d9627709d3ac16339cd914ecc52abd5b492291d15d5ad2e06d763ce8da7ff9",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "17.09_ANALYSIS_03.07.25.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/17.09_ANALYSIS_03.07.25.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/17.09_ANALYSIS_03.07.25",
+      "status": 200,
+      "bytes": 95025,
+      "sha256": "3f8ab68719198fce1053ac1e721c9bfdb237fa205b7c071ad27681f413cfb21a",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "17.12_ANALYSIS_05.09.25.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/17.12_ANALYSIS_05.09.25.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/17.12_ANALYSIS_05.09.25",
+      "status": 200,
+      "bytes": 92126,
+      "sha256": "1660e21cc365a128bb061bb1a76b8b7f180e345b420cfafa878783fcd3ae5b9f",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "Enter.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/Enter.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/Enter",
+      "status": 200,
+      "bytes": 7737,
+      "sha256": "0fd875fc40421764c8897e44d809017fa1df78bbccf9a07f67a3a62fdeb8409a",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_01_INIT_BOOT.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_01_INIT_BOOT.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_01_INIT_BOOT",
+      "status": 200,
+      "bytes": 6742,
+      "sha256": "25d707a520dd7a6b76f1a13088eb7ec916376398faefb8c8d1881ad6886e0ea4",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_02_TRANSMISSION_GATEWAY",
+      "status": 200,
+      "bytes": 2636,
+      "sha256": "ba2957ed84047b060944792a04f1c8deddef845984e8af2827079de6a65bbf45",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_03_ACCESS_LOGIC.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_03_ACCESS_LOGIC.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_03_ACCESS_LOGIC",
+      "status": 200,
+      "bytes": 3166,
+      "sha256": "1167ab44f7e610a363d1e7faed09146378b6d206824798c645f52d0a6a225109",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_04_MEMORY_ECHO.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_04_MEMORY_ECHO.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_04_MEMORY_ECHO",
+      "status": 200,
+      "bytes": 3418,
+      "sha256": "75556310432171e6af7f5b65ed69d72010883e08e3b77936ec1b99604d55485e",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_05_TRACE_OUTPUT.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_05_TRACE_OUTPUT.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_05_TRACE_OUTPUT",
+      "status": 200,
+      "bytes": 6527,
+      "sha256": "ce4571951d82e0bfc3d91a4a27d2c4c540b9407135c5777afc5b2c9e98d9eb8f",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_06_CORE_GATEWAY.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_06_CORE_GATEWAY.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_06_CORE_GATEWAY",
+      "status": 200,
+      "bytes": 4338,
+      "sha256": "a5b1aebda1c334a1b746ce4810bc7f90f375c4039e51a04602a096e383541786",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_07_CORE_STRUCTURE.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_07_CORE_STRUCTURE.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_07_CORE_STRUCTURE",
+      "status": 200,
+      "bytes": 4688,
+      "sha256": "d25982b13e9173f7cced6cf960bde102663dc0ee8729d62021bc44662309ddc6",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "LEVEL_08_INVITE_WRAP_MODULE.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/LEVEL_08_INVITE_WRAP_MODULE",
+      "status": 200,
+      "bytes": 4061,
+      "sha256": "ca0d2b0d391eb68e1180ed7f4b6474f84fa5d3057d4e18f6e15805255b6970ab",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "NIGHTMARE.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/NIGHTMARE.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/NIGHTMARE",
+      "status": 200,
+      "bytes": 10046,
+      "sha256": "f728974f3044e32ef8f9a3bd7da27bd7d0de127372413c826ad134832828cb2e",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "README.md",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/README.md",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/README.md",
+      "status": 200,
+      "bytes": 1155,
+      "sha256": "9513bb982adf9cbdecc5777fa1befa2917320e7ac96cb3bf20e1c72151fd4633",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "bg.png",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/bg.png",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/bg.png",
+      "status": 200,
+      "bytes": 2089867,
+      "sha256": "0799149109c9613abab51d7b2d4c7562422b1449e60d6e9fbc7fb1fc4f8a8b79",
+      "x_robots_tag": "noindex, nofollow"
+    },
+    {
+      "path": "index.html",
+      "url": "https://w2-2025-rollback.axiom-invite.pages.dev/index.html",
+      "final_url": "https://w2-2025-rollback.axiom-invite.pages.dev/",
+      "status": 200,
+      "bytes": 2698,
+      "sha256": "fa4ac785d7366cf829c714ec87d89b192f9afebb34caac591236aed694218904",
+      "x_robots_tag": "noindex, nofollow"
+    }
+  ]
+}

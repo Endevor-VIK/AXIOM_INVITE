@@ -1,0 +1,21 @@
+{
+  "variants": [
+    {
+      "variant": "cloudflare-pages",
+      "archive": "/home/axiom/ENDEAVOR/AXIOM_INVITE-ARTIFACTS/0561-cloudflare-r3-production/AXIOM_INVITE_GENERATION_II_CLOUDFLARE_RC2026.zip",
+      "archive_sha256": "e5a4c3a56309ad3f06493d9d4b1230370b690ff426182c08a8cba10763c00576",
+      "archive_bytes": 593270,
+      "manifest_sha256": "fe292fcb3562c7b066a3522801fc3c6f2369a33d8a763c58db999c9c320c755b",
+      "headers_sha256": "0ad1e52714dbbb01297c8746aa2b7efafa6f4b58ff64676f5cb5425ea15b9158"
+    },
+    {
+      "variant": "cloudflare-pages-staging",
+      "archive": "/home/axiom/ENDEAVOR/AXIOM_INVITE-ARTIFACTS/0561-cloudflare-w2-staging/AXIOM_INVITE_GENERATION_II_CLOUDFLARE_STAGING_RC2026.zip",
+      "archive_sha256": "69aefeb3999433307481ba5edf64bcf9ab9dc093c5be7106da6b40daffb04ca9",
+      "archive_bytes": 593304,
+      "manifest_sha256": "4f6df29a8a674ce90bd35f8e193fcee7d724cfdc636f0037014b0ad3054b76cf",
+      "headers_sha256": "fcad9d24402368a2ad0c166530af284362f50899f3b6be3694a29cd7c7648bd9"
+    }
+  ],
+  "single_cors_line_difference": true
+}

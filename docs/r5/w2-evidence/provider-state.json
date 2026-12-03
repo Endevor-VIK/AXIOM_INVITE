@@ -1,0 +1,67 @@
+{
+  "task": "0561",
+  "phase": "W2",
+  "status": "PASS",
+  "visibility": {
+    "pages_preview": "public; provider X-Robots-Tag noindex; no Access policy added",
+    "worker": "public workers.dev; synthetic fixtures only",
+    "custom_domains": [],
+    "pages_source": null
+  },
+  "pages": {
+    "project": "axiom-invite",
+    "production_branch": "axiom-invite/w2-production-freeze",
+    "production_deployments": [],
+    "remaining_deployments": [
+      {
+        "id": "a61e7011-09a6-4e94-b00c-b3a9bcc467e8",
+        "environment": "preview",
+        "branch": "w2-hosted",
+        "alias": "https://w2-hosted.axiom-invite.pages.dev",
+        "commit": "c545dbb277596f61185d6f6606a88b2f59fc33cd"
+      }
+    ]
+  },
+  "staging_worker": {
+    "script": "axui-invite-staging-0561",
+    "origin": "https://axui-invite-staging-0561.sosaldagrad.workers.dev",
+    "deployment_id": "039ca57a-da9a-44c7-bfc8-69415f34c1fa",
+    "version_id": "bd666bc8-a6a2-4fe3-b406-ad7479b3ac52",
+    "upstream_origin": "https://synthetic.invalid",
+    "synthetic_upstream": "on",
+    "invite_modern_url": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/",
+    "invite_staging_origins": ["https://w2-hosted.axiom-invite.pages.dev"],
+    "secret_bindings": []
+  },
+  "production_unchanged": {
+    "worker": "axui-cloudflare-maintenance-worker",
+    "modified_on": "2026-06-24T10:05:25.718124Z",
+    "deployment_id": "c3c61ee6-8121-432d-9b73-d4b58fa2bc19",
+    "version_id": "5003fd6e-c134-4936-920b-cf6fcdc8b2f8",
+    "maintenance_mode": "off",
+    "upstream_origin": "https://origin.axiomgates.com",
+    "route": {
+      "id": "c04e1e26aa7949459d123fc15c91bc81",
+      "pattern": "axiomgates.com/*"
+    },
+    "dns_record_ids": [
+      "42d619c2be5ab49b94dc7fa08ffaa140",
+      "8a855bf77c2a66304a904168800ba61e",
+      "923a496e5d42eaa8f1bcd151351b4669",
+      "fa8000f5ea4b1e23e5ab434146e2cb82",
+      "4b609d5f7249d940e95767a505362641",
+      "927dcbe8a360e66f880379e42459a17b",
+      "1209aa368e47429f368e4b68cdd56874",
+      "e2ac4a61643b5caa6cee5e8d3ca4bea3"
+    ],
+    "dns_record_count": 8
+  },
+  "github_pages_unchanged": {
+    "source": "main /",
+    "build_type": "legacy",
+    "build_id": "772222666",
+    "commit": "779c02b0f31b30b52b31de1b8b5faf72703ab19b",
+    "https_enforced": true,
+    "live_index_sha256": "fa4ac785d7366cf829c714ec87d89b192f9afebb34caac591236aed694218904"
+  }
+}

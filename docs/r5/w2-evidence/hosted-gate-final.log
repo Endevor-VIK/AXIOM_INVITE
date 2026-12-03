@@ -1,0 +1,79 @@
+200 hosted bytes /reconstruction/
+PASS security headers /reconstruction/
+200 hosted bytes /generation-2026.json
+PASS security headers /generation-2026.json
+200 hosted bytes /legacy/
+PASS security headers /legacy/
+200 hosted bytes /legacy/fallback
+PASS security headers /legacy/fallback
+308 Pages html canonicalization
+404 native 404 /_headers
+404 native 404 /_redirects
+404 native 404 /transport-manifest.json
+404 native 404 /definitely-not-a-page-0561
+200 browser module MIME /assets/reconstruction-DGMogdfb.js
+200 browser module MIME /assets/modulepreload-polyfill-P2Xu9kJm.js
+200 browser module MIME /assets/fallback-CFaCnSFZ.js
+PASS revalidate /r3-assets/film.webp
+PASS revalidate /r4-assets/core.webp
+PASS revalidate /r5-assets/echelon.webp
+PASS CORS allowed
+PASS CORS rejected
+PASS marker HEAD
+404 canonical Pages does not expose candidate /
+404 canonical Pages does not expose candidate /reconstruction/
+404 known live GitHub route remains unavailable /legacy/
+404 known live GitHub route remains unavailable /legacy/fallback.html
+404 known live GitHub route remains unavailable /reconstruction/
+PASS 74 Legacy redirect rules
+PASS 74 hosted redirects incl encoded Unicode
+PASS Legacy manifest 37/37
+PASS Legacy target bodies 37/37
+307 Worker modern route /invite
+307 Worker modern route /invite/
+307 Worker modern route /invite/reconstruction
+307 Worker modern route /invite/reconstruction/
+307 Worker modern route /invite/reconstruction/index.html
+PASS Worker marker route
+PASS Worker invite HEAD
+PASS Worker invite method gate
+PASS Worker unknown invite route
+404 Worker normalized dot path stays synthetic
+400 Worker unsafe encoded slash gate
+PASS Worker encoded Unicode Legacy
+PASS synthetic healthy /__synthetic/healthy
+PASS synthetic healthy /login
+PASS synthetic healthy /api/health
+PASS unrelated path remains synthetic /
+PASS unrelated path remains synthetic /unrelated
+PASS synthetic passthrough 401
+PASS synthetic passthrough 403
+PASS synthetic passthrough 404
+503 maintenance 1033
+503 maintenance 502
+503 maintenance 503
+503 maintenance 504
+503 maintenance 530
+503 maintenance forced
+503 maintenance timeout
+PASS social preview
+PASS synthetic OG image
+PASS security.txt GET
+PASS security.txt HEAD
+PASS synthetic query and cookie not reflected upstream
+PASS Worker fetch options
+PASS marker has no credentials or query
+PASS Worker valid marker 6s CTA without auto-navigation
+PASS Worker verified CTA is manual
+PASS cookie origin isolation
+PASS storage origin isolation
+PASS Reduced Motion verified CTA immediate and manual
+PASS Worker marker invalid failure remains manual
+PASS Worker marker redirect failure remains manual
+PASS Worker marker offline failure remains manual
+PASS Worker marker timeout failure remains manual
+PASS no-JS direct link without auto-navigation
+PASS modern works without archive requests
+PASS wrapper return survives offline archive
+PASS no live AXS browser calls
+W2 hosted receipt PASS /tmp/axs-0561-w2-qa/hosted-gate-final.json
