@@ -14,6 +14,7 @@ from playwright.sync_api import sync_playwright
 parser = argparse.ArgumentParser()
 parser.add_argument("--screenshots", type=Path)
 parser.add_argument("--engine", choices=("chromium","firefox","webkit"), default="chromium")
+parser.add_argument("--hosted-base")
 args = parser.parse_args()
 root = Path("dist").resolve()
 manifest = [row.split("\t") for row in Path("docs/r3/LEGACY_SHA256.tsv").read_text().splitlines()[1:]]
@@ -35,9 +36,14 @@ class MountedSite(SimpleHTTPRequestHandler):
     def log_message(self, *_):
         pass
 
-server = ThreadingHTTPServer(("127.0.0.1",0),lambda *a,**kw:MountedSite(*a,directory=str(root),**kw))
-Thread(target=server.serve_forever,daemon=True).start()
-bases = [f"http://127.0.0.1:{server.server_port}/{prefix}/" for prefix in ("AXIOM_INVITE","invite")]
+server = None
+if args.hosted_base:
+    base = args.hosted_base.rstrip("/") + "/"
+    bases = [base,base]
+else:
+    server = ThreadingHTTPServer(("127.0.0.1",0),lambda *a,**kw:MountedSite(*a,directory=str(root),**kw))
+    Thread(target=server.serve_forever,daemon=True).start()
+    bases = [f"http://127.0.0.1:{server.server_port}/{prefix}/" for prefix in ("AXIOM_INVITE","invite")]
 save = "axiom-invite.r3.v1"
 
 def digest(path, sha, size):
@@ -267,14 +273,15 @@ def fallback(browser):
     assert not cta.is_visible()
     page.clock.run_for(1001)
     cta.wait_for()
-    assert page.url.endswith("fallback.html")
-    assert page.get_by_role("link",name="Legacy / 2025").get_attribute("href")=="./"
+    assert page.url.endswith(("fallback.html","fallback"))
+    expected_legacy = "https://endevor-vik.github.io/AXIOM_INVITE/legacy/" if args.hosted_base else "./"
+    assert page.get_by_role("link",name="Legacy / 2025").get_attribute("href")==expected_legacy
     cta.click();page.wait_for_url("**/reconstruction/#resume")
     page.close()
     page=browser.new_page(reduced_motion="reduce")
     page.goto(bases[1]+"legacy/fallback.html")
     page.locator("#destination").wait_for()
-    assert page.url.endswith("fallback.html")
+    assert page.url.endswith(("fallback.html","fallback"))
     page.close()
     page=browser.new_page(reduced_motion="reduce")
     page.route("**/generation-2026.json", lambda net:net.fulfill(status=200,json={"schema":1,"generation":"2025","entry":"./"}))
@@ -343,7 +350,8 @@ def legacy_play(browser):
     print("Sandboxed Legacy 01–08 route and full-page historical dialog PASS (accelerated frame timers).")
 
 try:
-    parity_checks()
+    if not args.hosted_base:
+        parity_checks()
     with sync_playwright() as pw:
         engine = getattr(pw,args.engine)
         options = {"executable_path":os.environ.get("CHROMIUM_BIN"),"args":["--no-sandbox"]} if args.engine=="chromium" else {}
@@ -359,4 +367,5 @@ try:
         legacy_play(browser)
         browser.close()
 finally:
-    server.shutdown()
+    if server:
+        server.shutdown()

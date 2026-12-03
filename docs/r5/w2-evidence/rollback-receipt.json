@@ -1,0 +1,52 @@
+{
+  "task": "0561",
+  "phase": "W2",
+  "status": "PASS",
+  "worker": {
+    "placeholder_version": "33d59c5f-6d6e-4fc2-a1b6-acdc5446fd8d",
+    "placeholder_deployment": "cc153f35-31c7-4e17-803b-1a26a2a4b68a",
+    "placeholder_observed": {
+      "/invite": "503 AXIOM INVITE STAGING INITIALIZING",
+      "/__synthetic/healthy": "503 AXIOM INVITE STAGING INITIALIZING"
+    },
+    "reviewed_version": "bd666bc8-a6a2-4fe3-b406-ad7479b3ac52",
+    "initial_restore_deployment": "b1c35726-49ea-4590-8ebc-ace1c2d803bf",
+    "final_restore_deployment": "039ca57a-da9a-44c7-bfc8-69415f34c1fa",
+    "final_observed": {
+      "/invite": "307 https://w2-hosted.axiom-invite.pages.dev/reconstruction/",
+      "/__synthetic/healthy": "200"
+    }
+  },
+  "pages_exact_restoration": {
+    "source_deployment": "0f8dea6c-295a-4b47-8ceb-5fbdf7514fad",
+    "retry_api": "NOT_SUPPORTED / 8000055 for Direct Upload",
+    "restored_deployment": "a61e7011-09a6-4e94-b00c-b3a9bcc467e8",
+    "manifest": "same 23 public assets and provider config",
+    "final_gate": "PASS 78/78 in hosted-gate-final.json"
+  },
+  "legacy_2025": {
+    "archive_sha256": "81a47aa066ee70c01ec328f83662693184bd7c300f9d4d0c7393cb8c41db1e9a",
+    "files": 37,
+    "bytes": 44202227,
+    "preview_deployment": "4b00d787-b764-4251-b768-4378d612d038",
+    "preview_alias": "https://w2-2025-rollback.axiom-invite.pages.dev",
+    "verification": "PASS 37/37 hosted bodies plus root index; noindex,nofollow",
+    "deleted_after_verification": true
+  },
+  "temporary_importer": {
+    "final_code_sha256": "c0acf87ea97159d7fcd0ca0fcad4bf7772836265873cafe6da4d0193253cd2ac",
+    "fixed_public_legacy_inputs": 37,
+    "jwt_deleted": true,
+    "synthetic_worker_restored": true
+  },
+  "deleted_task_owned_previews": [
+    "deb7fbb5-9a56-4d44-9d2c-c53834a3ccc2",
+    "df1df0eb-81f4-44e3-a7b4-7727d235139f",
+    "638e02b6-3de7-46d3-843c-74f4607d3808",
+    "6adb5625-f724-403a-b18f-5b8f3091a8c0",
+    "70b42a9e-39b2-49dc-88b8-a2060ec2dea2",
+    "0f8dea6c-295a-4b47-8ceb-5fbdf7514fad",
+    "4b00d787-b764-4251-b768-4378d612d038"
+  ],
+  "remaining_preview": "a61e7011-09a6-4e94-b00c-b3a9bcc467e8"
+}

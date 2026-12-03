@@ -1,0 +1,1119 @@
+{
+  "task": "0561",
+  "phase": "W2",
+  "started_at": "2026-12-03T11:34:31.198562+00:00",
+  "pages": "https://w2-hosted.axiom-invite.pages.dev",
+  "worker": "https://axui-invite-staging-0561.sosaldagrad.workers.dev",
+  "pages_deployment": "a61e7011-09a6-4e94-b00c-b3a9bcc467e8",
+  "worker_version": "bd666bc8-a6a2-4fe3-b406-ad7479b3ac52",
+  "checks": [
+    {
+      "name": "hosted bytes /reconstruction/",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/",
+      "sha256": "6902018756126c61a11b2f7fe32cec3c06393c28c84a45a30454b896abc5a744",
+      "bytes": 570,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "security headers /reconstruction/",
+      "status": "PASS"
+    },
+    {
+      "name": "hosted bytes /generation-2026.json",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/generation-2026.json",
+      "sha256": "db37d89de4b5f9ffdf363d8a5d821cd75738ddca96ee592891749a4bb5f8a704",
+      "bytes": 103,
+      "content_type": "application/json"
+    },
+    {
+      "name": "security headers /generation-2026.json",
+      "status": "PASS"
+    },
+    {
+      "name": "hosted bytes /legacy/",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/legacy/",
+      "sha256": "5fbf55ff03dbe8f053520d26332ebf5f7189ae5427fdee0c08d71ccae3fd6bfc",
+      "bytes": 2319,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "security headers /legacy/",
+      "status": "PASS"
+    },
+    {
+      "name": "hosted bytes /legacy/fallback",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/legacy/fallback",
+      "sha256": "eaaa214416f1f2f544a4806e3e18750ef6920f6c3e515c44e978dcfbf94eccc7",
+      "bytes": 1069,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "security headers /legacy/fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "Pages html canonicalization",
+      "status": 308,
+      "location": "/legacy/fallback"
+    },
+    {
+      "name": "native 404 /_headers",
+      "status": 404,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/_headers",
+      "sha256": "3a7a8f0780125971052f31559a4049bdcd3929d37c101d50a9397138cd53cc02",
+      "bytes": 356,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "native 404 /_redirects",
+      "status": 404,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/_redirects",
+      "sha256": "3a7a8f0780125971052f31559a4049bdcd3929d37c101d50a9397138cd53cc02",
+      "bytes": 356,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "native 404 /transport-manifest.json",
+      "status": 404,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/transport-manifest.json",
+      "sha256": "3a7a8f0780125971052f31559a4049bdcd3929d37c101d50a9397138cd53cc02",
+      "bytes": 356,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "native 404 /definitely-not-a-page-0561",
+      "status": 404,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/definitely-not-a-page-0561",
+      "sha256": "3a7a8f0780125971052f31559a4049bdcd3929d37c101d50a9397138cd53cc02",
+      "bytes": 356,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "name": "browser module MIME /assets/reconstruction-DGMogdfb.js",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/assets/reconstruction-DGMogdfb.js",
+      "sha256": "2f2fecff2907161c01b051eada9b861316e20269efbabced4451f5b543b91b3d",
+      "bytes": 48020,
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    {
+      "name": "browser module MIME /assets/modulepreload-polyfill-P2Xu9kJm.js",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/assets/modulepreload-polyfill-P2Xu9kJm.js",
+      "sha256": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f",
+      "bytes": 670,
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    {
+      "name": "browser module MIME /assets/fallback-CFaCnSFZ.js",
+      "status": 200,
+      "url": "https://w2-hosted.axiom-invite.pages.dev/assets/fallback-CFaCnSFZ.js",
+      "sha256": "67d9512d8a3978babc31bce4381c95a4048a661e4e44a5bc688371934526d5b2",
+      "bytes": 937,
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    {
+      "name": "revalidate /r3-assets/film.webp",
+      "status": "PASS"
+    },
+    {
+      "name": "revalidate /r4-assets/core.webp",
+      "status": "PASS"
+    },
+    {
+      "name": "revalidate /r5-assets/echelon.webp",
+      "status": "PASS"
+    },
+    {
+      "name": "CORS allowed",
+      "status": "PASS",
+      "origin": "https://axui-invite-staging-0561.sosaldagrad.workers.dev",
+      "allow_origin": "https://axui-invite-staging-0561.sosaldagrad.workers.dev"
+    },
+    {
+      "name": "CORS rejected",
+      "status": "PASS",
+      "origin": "https://rejected.invalid",
+      "allow_origin": "https://axui-invite-staging-0561.sosaldagrad.workers.dev"
+    },
+    {
+      "name": "marker HEAD",
+      "status": "PASS"
+    },
+    {
+      "name": "canonical Pages does not expose candidate /",
+      "status": 404
+    },
+    {
+      "name": "canonical Pages does not expose candidate /reconstruction/",
+      "status": 404
+    },
+    {
+      "name": "known live GitHub route remains unavailable /legacy/",
+      "status": 404
+    },
+    {
+      "name": "known live GitHub route remains unavailable /legacy/fallback.html",
+      "status": 404
+    },
+    {
+      "name": "known live GitHub route remains unavailable /reconstruction/",
+      "status": 404
+    },
+    {
+      "name": "74 Legacy redirect rules",
+      "status": "PASS",
+      "count": 74
+    },
+    {
+      "name": "74 hosted redirects incl encoded Unicode",
+      "status": "PASS",
+      "count": 74
+    },
+    {
+      "name": "Legacy manifest 37/37",
+      "status": "PASS",
+      "count": 37
+    },
+    {
+      "name": "Legacy target bodies 37/37",
+      "status": "PASS",
+      "count": 37
+    },
+    {
+      "name": "Worker modern route /invite",
+      "status": 307,
+      "location": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/"
+    },
+    {
+      "name": "Worker modern route /invite/",
+      "status": 307,
+      "location": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/"
+    },
+    {
+      "name": "Worker modern route /invite/reconstruction",
+      "status": 307,
+      "location": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/"
+    },
+    {
+      "name": "Worker modern route /invite/reconstruction/",
+      "status": 307,
+      "location": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/"
+    },
+    {
+      "name": "Worker modern route /invite/reconstruction/index.html",
+      "status": 307,
+      "location": "https://w2-hosted.axiom-invite.pages.dev/reconstruction/"
+    },
+    {
+      "name": "Worker marker route",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker invite HEAD",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker invite method gate",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker unknown invite route",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker normalized dot path stays synthetic",
+      "status": 404
+    },
+    {
+      "name": "Worker unsafe encoded slash gate",
+      "status": 400
+    },
+    {
+      "name": "Worker encoded Unicode Legacy",
+      "status": "PASS",
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.999_%CE%A9_CATALYST.html"
+    },
+    {
+      "name": "synthetic healthy /__synthetic/healthy",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic healthy /login",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic healthy /api/health",
+      "status": "PASS"
+    },
+    {
+      "name": "unrelated path remains synthetic /",
+      "status": "PASS"
+    },
+    {
+      "name": "unrelated path remains synthetic /unrelated",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic passthrough 401",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic passthrough 403",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic passthrough 404",
+      "status": "PASS"
+    },
+    {
+      "name": "maintenance 1033",
+      "status": 503
+    },
+    {
+      "name": "maintenance 502",
+      "status": 503
+    },
+    {
+      "name": "maintenance 503",
+      "status": 503
+    },
+    {
+      "name": "maintenance 504",
+      "status": 503
+    },
+    {
+      "name": "maintenance 530",
+      "status": 503
+    },
+    {
+      "name": "maintenance forced",
+      "status": 503
+    },
+    {
+      "name": "maintenance timeout",
+      "status": 503
+    },
+    {
+      "name": "social preview",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic OG image",
+      "status": "PASS"
+    },
+    {
+      "name": "security.txt GET",
+      "status": "PASS"
+    },
+    {
+      "name": "security.txt HEAD",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic query and cookie not reflected upstream",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker fetch options",
+      "status": "PASS",
+      "options": {
+        "url": "https://w2-hosted.axiom-invite.pages.dev/generation-2026.json",
+        "cache": "no-store",
+        "credentials": "omit",
+        "redirect": "error",
+        "mode": "cors"
+      }
+    },
+    {
+      "name": "marker has no credentials or query",
+      "status": "PASS",
+      "request_headers": {
+        "origin": "https://axui-invite-staging-0561.sosaldagrad.workers.dev",
+        "referer": "https://axui-invite-staging-0561.sosaldagrad.workers.dev/"
+      }
+    },
+    {
+      "name": "Worker valid marker 6s CTA without auto-navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker verified CTA is manual",
+      "status": "PASS"
+    },
+    {
+      "name": "cookie origin isolation",
+      "status": "PASS",
+      "pages": [
+        "w2_pages"
+      ],
+      "worker": [
+        "w2_worker"
+      ]
+    },
+    {
+      "name": "storage origin isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced Motion verified CTA immediate and manual",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker marker invalid failure remains manual",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker marker redirect failure remains manual",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker marker offline failure remains manual",
+      "status": "PASS"
+    },
+    {
+      "name": "Worker marker timeout failure remains manual",
+      "status": "PASS"
+    },
+    {
+      "name": "no-JS direct link without auto-navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "modern works without archive requests",
+      "status": "PASS",
+      "archive_requests": [
+        "https://endevor-vik.github.io/AXIOM_INVITE/index.html"
+      ]
+    },
+    {
+      "name": "wrapper return survives offline archive",
+      "status": "PASS",
+      "archive_requests": [
+        "https://endevor-vik.github.io/AXIOM_INVITE/index.html"
+      ]
+    },
+    {
+      "name": "no live AXS browser calls",
+      "status": "PASS",
+      "live_requests": []
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "ok": true
+    },
+    {
+      "source": "/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "ok": true
+    },
+    {
+      "source": "/02.05.00.r_README.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.05.00.r_README.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.05.00.r_README.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/02.05.00.r_README.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/02.05.00.r_README.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/02.05.00.r_README.html",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "ok": true
+    },
+    {
+      "source": "/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "ok": true
+    },
+    {
+      "source": "/03.01_VIKTOR.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.01_VIKTOR.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.01_VIKTOR.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/03.01_VIKTOR.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/03.01_VIKTOR.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/03.01_VIKTOR.html",
+      "ok": true
+    },
+    {
+      "source": "/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "ok": true
+    },
+    {
+      "source": "/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "ok": true
+    },
+    {
+      "source": "/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "ok": true
+    },
+    {
+      "source": "/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "ok": true
+    },
+    {
+      "source": "/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "ok": true
+    },
+    {
+      "source": "/05.999_%CE%A9_CATALYST.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.999_%CE%A9_CATALYST.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.999_%CE%A9_CATALYST.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/05.999_%CE%A9_CATALYST.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/05.999_%CE%A9_CATALYST.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/05.999_%CE%A9_CATALYST.html",
+      "ok": true
+    },
+    {
+      "source": "/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "ok": true
+    },
+    {
+      "source": "/17.09_ANALYSIS_03.07.25.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/17.09_ANALYSIS_03.07.25.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/17.09_ANALYSIS_03.07.25.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/17.09_ANALYSIS_03.07.25.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/17.09_ANALYSIS_03.07.25.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/17.09_ANALYSIS_03.07.25.html",
+      "ok": true
+    },
+    {
+      "source": "/17.12_ANALYSIS_05.09.25.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/17.12_ANALYSIS_05.09.25.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/17.12_ANALYSIS_05.09.25.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/17.12_ANALYSIS_05.09.25.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/17.12_ANALYSIS_05.09.25.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/17.12_ANALYSIS_05.09.25.html",
+      "ok": true
+    },
+    {
+      "source": "/Enter.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/Enter.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/Enter.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/Enter.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/Enter.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/Enter.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_01_INIT_BOOT.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_01_INIT_BOOT.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_01_INIT_BOOT.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_01_INIT_BOOT.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_01_INIT_BOOT.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_01_INIT_BOOT.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_03_ACCESS_LOGIC.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_03_ACCESS_LOGIC.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_03_ACCESS_LOGIC.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_03_ACCESS_LOGIC.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_03_ACCESS_LOGIC.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_03_ACCESS_LOGIC.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_04_MEMORY_ECHO.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_04_MEMORY_ECHO.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_04_MEMORY_ECHO.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_04_MEMORY_ECHO.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_04_MEMORY_ECHO.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_04_MEMORY_ECHO.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_05_TRACE_OUTPUT.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_05_TRACE_OUTPUT.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_05_TRACE_OUTPUT.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_05_TRACE_OUTPUT.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_05_TRACE_OUTPUT.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_05_TRACE_OUTPUT.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_06_CORE_GATEWAY.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_06_CORE_GATEWAY.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_06_CORE_GATEWAY.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_06_CORE_GATEWAY.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_06_CORE_GATEWAY.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_06_CORE_GATEWAY.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_07_CORE_STRUCTURE.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_07_CORE_STRUCTURE.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_07_CORE_STRUCTURE.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_07_CORE_STRUCTURE.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_07_CORE_STRUCTURE.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_07_CORE_STRUCTURE.html",
+      "ok": true
+    },
+    {
+      "source": "/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "ok": true
+    },
+    {
+      "source": "/NIGHTMARE.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/NIGHTMARE.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/NIGHTMARE.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/NIGHTMARE.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/NIGHTMARE.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/NIGHTMARE.html",
+      "ok": true
+    },
+    {
+      "source": "/README.md",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/README.md",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/README.md",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/README.md",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/README.md",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/README.md",
+      "ok": true
+    },
+    {
+      "source": "/bg.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/bg.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/bg.png",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/bg.png",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/bg.png",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/bg.png",
+      "ok": true
+    },
+    {
+      "source": "/index.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/index.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/index.html",
+      "ok": true
+    },
+    {
+      "source": "/legacy/2025/index.html",
+      "target": "https://endevor-vik.github.io/AXIOM_INVITE/index.html",
+      "status": 307,
+      "location": "https://endevor-vik.github.io/AXIOM_INVITE/index.html",
+      "ok": true
+    }
+  ],
+  "legacy_bodies": [
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.01_omega_0_v0.0.png",
+      "bytes": 2366169,
+      "sha256": "bb0904c5329520e06ee5956882c9aabf991147f9aa348d64fa7e175e5fff25b6"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02.01_omega_0_v0.1.png",
+      "bytes": 2874096,
+      "sha256": "d6e840b9c8c18219ab309d8290e7a9fd2c19e4eed74cb68b9d3176d5a0399a02"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.02_omega_0_v0.0.png",
+      "bytes": 2176042,
+      "sha256": "67d69937b9d79b3569f61cd4c5c46cced5bb5f72c4bb7d6318e09ecf5432c865"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.03_omega_0_v0.0.png",
+      "bytes": 2307991,
+      "sha256": "df498d02286d06b0f249a71cf1dc822cd81f32bc73be58172c0aa93cc4bce3d8"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.04_omega_0_v0.0.png",
+      "bytes": 2220075,
+      "sha256": "fc780ab5fbdf0a085e837459aecb9834c10e64794135c0a8c4ba46764e3d8491"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.02.00.v_VISUAL/02.02.00.v.05_omega_0_v0.0.png",
+      "bytes": 2421031,
+      "sha256": "d5901667d297710116f893321a83e8ffb5a34a21e4275ab16cdce686d6df3e85"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/02.05.00.r_README.html",
+      "bytes": 97673,
+      "sha256": "3a34d2e060d5b0f0baa9328cd78ef66f6d1a1012545aeed1ff75d48c19350423"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.01_VIKTOR_KNOX.png",
+      "bytes": 2380439,
+      "sha256": "2bfd1eb9f9a25408697786d3b6d6fd731008bf12237c0d5f182b3f4f75e1cda1"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.02_AXS.png",
+      "bytes": 1333112,
+      "sha256": "6e144425858b8cee1fb16eaa9a2ca0f5af0e42c2df88d36ceb4e13484638de15"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.03_LIZA.png",
+      "bytes": 2186254,
+      "sha256": "c0443d5279cc887b7af5e48f949b1dd020fd12479697df185061c110d2703622"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.04_TOMMY.png",
+      "bytes": 2506266,
+      "sha256": "498fb0ecb8093a2f52643e47d5b37c0ca61ecec138930598300ffd3107aa6f57"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.05_eva_dream_entity.png",
+      "bytes": 3061988,
+      "sha256": "ba80c401f803f39589b03e7d255b8dd812bfee40a74c9c0d0b29cefa4d2db8b0"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.06_eva_dream_entity.png",
+      "bytes": 2589978,
+      "sha256": "bc7e1adce0a2e3ca191a6a9d6a53cb470bfbc1acc4d060b78f10c4f360258de7"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.00.v_VISUAL/03.00.v.07_VIKTOR_KNOX.png",
+      "bytes": 2099400,
+      "sha256": "448337737684c5d3a5834e044178fe20e53e2032008f81e318d9b292385b036b"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/03.01_VIKTOR.html",
+      "bytes": 160711,
+      "sha256": "313d5ff431684c4efc34715bf4085d04ca2c1bd508bce0175f8880f073d3e474"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.01_NIGHTMARE_BENCHMARK_v3.7.png",
+      "bytes": 2565604,
+      "sha256": "c9f5a98b3a1c4ba59f53e1754be8dd5b9acd3f7854e5e7b181c6a07cde649e61"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.02_SPECTR_GT_V0.png",
+      "bytes": 1880416,
+      "sha256": "0a7d7a1c6df04f51c5bd8792650a248ca49b521f86bdaf94e7e095f7bd260340"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.03_SPECTR_GT_V1.7.png",
+      "bytes": 2028935,
+      "sha256": "26b34ca52824c654423674d6c05f4474d2ef515e0612b31b8f36a1d192a80e55"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.04_CREATOR_FORM_V1.9.png",
+      "bytes": 2424930,
+      "sha256": "4c3723bf9e89f1fe848936a547370aef14d469f3a549aa7fcaa3c9bcc4d7c786"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/05.00.v_VISUAL/05.00.v.05CATALYST_V.0.png",
+      "bytes": 1969434,
+      "sha256": "be0894802f7cd0e540121cf60d0a32a4338891da98306b5efd0e8a7206eca151"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/05.999_%CE%A9_CATALYST.html",
+      "bytes": 105112,
+      "sha256": "f9f856a017fcb125e4c111648b99ee6dff2829095b5226799ac50afad45fdd09"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/07.00.d.03_AXIOM_RELINK_PROTOCOL.html",
+      "bytes": 112341,
+      "sha256": "a4d9627709d3ac16339cd914ecc52abd5b492291d15d5ad2e06d763ce8da7ff9"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/17.09_ANALYSIS_03.07.25.html",
+      "bytes": 95025,
+      "sha256": "3f8ab68719198fce1053ac1e721c9bfdb237fa205b7c071ad27681f413cfb21a"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/17.12_ANALYSIS_05.09.25.html",
+      "bytes": 92126,
+      "sha256": "1660e21cc365a128bb061bb1a76b8b7f180e345b420cfafa878783fcd3ae5b9f"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/Enter.html",
+      "bytes": 7737,
+      "sha256": "0fd875fc40421764c8897e44d809017fa1df78bbccf9a07f67a3a62fdeb8409a"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_01_INIT_BOOT.html",
+      "bytes": 6742,
+      "sha256": "25d707a520dd7a6b76f1a13088eb7ec916376398faefb8c8d1881ad6886e0ea4"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_02_TRANSMISSION_GATEWAY.html",
+      "bytes": 2636,
+      "sha256": "ba2957ed84047b060944792a04f1c8deddef845984e8af2827079de6a65bbf45"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_03_ACCESS_LOGIC.html",
+      "bytes": 3166,
+      "sha256": "1167ab44f7e610a363d1e7faed09146378b6d206824798c645f52d0a6a225109"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_04_MEMORY_ECHO.html",
+      "bytes": 3418,
+      "sha256": "75556310432171e6af7f5b65ed69d72010883e08e3b77936ec1b99604d55485e"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_05_TRACE_OUTPUT.html",
+      "bytes": 6527,
+      "sha256": "ce4571951d82e0bfc3d91a4a27d2c4c540b9407135c5777afc5b2c9e98d9eb8f"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_06_CORE_GATEWAY.html",
+      "bytes": 4338,
+      "sha256": "a5b1aebda1c334a1b746ce4810bc7f90f375c4039e51a04602a096e383541786"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_07_CORE_STRUCTURE.html",
+      "bytes": 4688,
+      "sha256": "d25982b13e9173f7cced6cf960bde102663dc0ee8729d62021bc44662309ddc6"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/LEVEL_08_INVITE_WRAP_MODULE.html",
+      "bytes": 4061,
+      "sha256": "ca0d2b0d391eb68e1180ed7f4b6474f84fa5d3057d4e18f6e15805255b6970ab"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/NIGHTMARE.html",
+      "bytes": 10046,
+      "sha256": "f728974f3044e32ef8f9a3bd7da27bd7d0de127372413c826ad134832828cb2e"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/README.md",
+      "bytes": 1155,
+      "sha256": "9513bb982adf9cbdecc5777fa1befa2917320e7ac96cb3bf20e1c72151fd4633"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/bg.png",
+      "bytes": 2089867,
+      "sha256": "0799149109c9613abab51d7b2d4c7562422b1449e60d6e9fbc7fb1fc4f8a8b79"
+    },
+    {
+      "url": "https://endevor-vik.github.io/AXIOM_INVITE/index.html",
+      "bytes": 2698,
+      "sha256": "fa4ac785d7366cf829c714ec87d89b192f9afebb34caac591236aed694218904"
+    }
+  ],
+  "browser": {
+    "engine": "chromium",
+    "version": "149.0.7827.55"
+  },
+  "status": "PASS",
+  "finished_at": "2026-12-03T11:35:18.917321+00:00"
+}

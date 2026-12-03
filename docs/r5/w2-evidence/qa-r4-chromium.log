@@ -1,0 +1,10 @@
+chromium 149.0.7827.55
+R5: cancel button, Escape, confirmed reset, re-entry and scoped preferences PASS
+desktop ru: 00–08, both, keyboard/motion/persistence, sources and network PASS
+mobile en: 00–08, protocol, keyboard/motion/persistence, sources and network PASS
+desktop en: 00–08, voice, keyboard/motion/persistence, sources and network PASS
+mobile ru: 00–08, both, keyboard/motion/persistence, sources and network PASS
+R3-05/06: 4 line styles, 4 meanings, all 8 expanded dossiers PASS
+R3-01/02 + R5: verified marker, automatic fallback, timing, manual navigation, modern destination and separate Legacy PASS
+R3-03/04: persistent ordered log/transcript and explicit R3 migration; storage denial, 320px graph PASS
+Sandboxed Legacy 01–08 route and full-page historical dialog PASS (accelerated frame timers).

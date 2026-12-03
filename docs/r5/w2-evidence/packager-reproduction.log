@@ -1,0 +1,22 @@
+test_staging_changes_only_exact_marker_cors_header (scripts.cloudflare-maintenance-worker.tests.invite_pages_packager_test.DeliverySiteTest.test_staging_changes_only_exact_marker_cors_header) ... ok
+test_supported_redirects_native_404_and_revalidating_year_assets (scripts.cloudflare-maintenance-worker.tests.invite_pages_packager_test.DeliverySiteTest.test_supported_redirects_native_404_and_revalidating_year_assets) ... ok
+test_exact_default_port_workers_dev_origin (scripts.cloudflare-maintenance-worker.tests.invite_pages_packager_test.StagingOriginTest.test_exact_default_port_workers_dev_origin) ... ok
+test_rejects_wildcard_untrusted_port_path_and_malformed_origins (scripts.cloudflare-maintenance-worker.tests.invite_pages_packager_test.StagingOriginTest.test_rejects_wildcard_untrusted_port_path_and_malformed_origins) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+{
+  "site_files": 25,
+  "archive_sha256": "e5a4c3a56309ad3f06493d9d4b1230370b690ff426182c08a8cba10763c00576",
+  "archive_bytes": 593270,
+  "manifest_sha256": "fe292fcb3562c7b066a3522801fc3c6f2369a33d8a763c58db999c9c320c755b"
+}
+{
+  "site_files": 25,
+  "archive_sha256": "69aefeb3999433307481ba5edf64bcf9ab9dc093c5be7106da6b40daffb04ca9",
+  "archive_bytes": 593304,
+  "manifest_sha256": "4c6f03a928c623dc06a5954e5c293ce7012750a5567b46a19219a77a525d0881"
+}
+Deterministic production/staging ZIP parity PASS
